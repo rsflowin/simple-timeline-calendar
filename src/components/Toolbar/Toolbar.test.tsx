@@ -294,3 +294,19 @@ describe('Toolbar menu', () => {
     expect(screen.getByText('2026')).toBeInTheDocument();
   });
 });
+
+describe('Toolbar view controls', () => {
+  it('Multi view keeps the timeline zoom (with Year) and adds a direction switch', async () => {
+    const user = userEvent.setup();
+    usePrefs.setState({ view: 'timeline', zoom: 'week', multiVertical: false });
+    render(<Toolbar onToday={() => {}} onStep={() => {}} />);
+    expect(screen.queryByRole('group', { name: 'Direction' })).toBeNull();
+    await user.click(screen.getByRole('button', { name: 'Multi' }));
+    expect(usePrefs.getState().view).toBe('multi');
+    await user.click(screen.getByRole('button', { name: 'Year' }));
+    expect(usePrefs.getState().zoom).toBe('year');
+    const direction = screen.getByRole('group', { name: 'Direction' });
+    await user.click(within(direction).getByRole('button', { name: 'Vertical' }));
+    expect(usePrefs.getState().multiVertical).toBe(true);
+  });
+});

@@ -43,7 +43,7 @@ const BAR_INSET = (ROW_HEIGHT - BAR_HEIGHT) / 2;
 /** Tag header above each tag's rows (when group labels are on). */
 const GROUP_HEAD = 24;
 /** Days ‹ › moves the timeline, per zoom. */
-const STEP_DAYS = { day: 7, week: 28, month: 91 } as const;
+const STEP_DAYS = { day: 7, week: 28, month: 91, year: 365 } as const;
 
 export interface TimelineHandle {
   scrollToDay(day: DayIndex): void;

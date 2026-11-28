@@ -17,7 +17,7 @@ plan and from tests, so each behaviour can be traced to the code that does it.
 | Area | What ships |
 |---|---|
 | Views | Horizontal timeline; Calendar (Week / Month / Year); Agenda (today's tasks) side panel; task preview side panel |
-| Timeline zoom | Daily, Weekly, Monthly |
+| Timeline zoom | Daily, Weekly, Monthly, Yearly |
 | Tasks | Title, details, start date, end date, tags; create / edit / move / resize / delete |
 | Row packing | Non-overlapping tasks share a row, grouped by primary tag (Dedicated or Compact); user can turn it off |
 | Tags | Notion-style: type to filter, Enter to create, colour per tag; tag manager (add, rename, recolour, reorder, delete) |
@@ -131,10 +131,12 @@ Tags belong to one calendar: each calendar has its own tag list.
   | Daily | Month + year (`Jan 2026`) | day — day of month (`1`, `2`, … `31`) |
   | Weekly | Month + year, grouped by ISO-Thursday rule | ISO week — `W1`, `W2`, … |
   | Monthly | Year (`2026`) | month — `Jan`, `Feb`, … |
+  | Yearly | Year (`2026`) | month — `Jan`, `Feb`, … (narrow: for long timelines) |
 
 - **TL-3** Bars are placed by day in every zoom level: a task from Jan 3 to
   Jan 9 starts 2 days into January even in Monthly zoom. Zoom only changes how
-  many pixels one day takes (Daily 32 px, Weekly 16 px, Monthly 4 px).
+  many pixels one day takes (Daily 32 px, Weekly 16 px, Monthly 4 px, Yearly 1.5 px).
+  Short tasks may be only a few pixels wide in Yearly zoom; that is accepted.
 - **TL-4** A vertical line marks today. Weekends are shaded in Daily zoom.
 - **TL-5** Changing zoom keeps the date at the centre of the screen at the
   centre.
@@ -174,6 +176,29 @@ Tags belong to one calendar: each calendar has its own tag list.
 A finished move or resize is **one** undo step.
 
 ---
+
+### 3.4 Multi Calendar view
+
+A third view (toolbar `Timeline / Calendar / Multi`) for comparing calendars
+side by side, e.g. to assemble a new calendar from several others.
+
+- **MC-1** One lane per visible calendar (show/hide as CALS), named with its
+  colour dot. Inside a lane, tasks are packed into rows by date (TL-8 rules,
+  no tag grouping).
+- **MC-2** The date axis (the TL-2 header) sits **between** the lanes, not on
+  top; lanes before it are above, lanes after it below. It stays on screen
+  while the lanes scroll.
+- **MC-3** Dragging a lane's grip (or Up/Down on it) moves the **whole lane**;
+  moving it past the axis switches its side. The order is a view preference
+  (local, not shared, does not change the calendar list order). Newly shown
+  calendars go last; with no saved order, the axis splits the lanes in half.
+- **MC-4** Zoom, `‹ Today ›`, title, filters, and the TL-11…TL-16 gestures work
+  as on the Timeline. Creating in a lane puts the task in that lane's calendar
+  (quick-create and its More options). Moving a task to another calendar is
+  done in the Task dialog, not by dragging between lanes.
+- **MC-5** Direction `Horizontal / Vertical`: Vertical runs the days down the
+  middle with lanes to the left and right (Left/Right moves a lane). Switching
+  keeps the centre day. Remembered.
 
 ## 4. Calendar view
 
@@ -290,7 +315,7 @@ Keyboard shortcuts (ignored while typing in a field):
 | `A` | Toggle the Agenda panel |
 | `Enter` | Edit the focused task |
 | `?` | Show keyboard shortcuts |
-| `1` / `2` / `3` | Timeline zoom Day / Week / Month |
+| `1` / `2` / `3` / `4` | Timeline zoom Day / Week / Month / Year |
 | `Ctrl+Z` | Undo |
 | `Ctrl+Shift+Z`, `Ctrl+Y` | Redo |
 | `Delete` / `Backspace` | Delete the selected task |

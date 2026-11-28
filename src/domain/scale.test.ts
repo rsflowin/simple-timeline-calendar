@@ -41,6 +41,12 @@ describe('headerRows', () => {
       ['2027', 31],
     ]);
   });
+
+  it('yearly: the same month cells as monthly, on a narrower scale', () => {
+    const from = d('2026-01-01');
+    const to = d('2027-02-01');
+    expect(headerRows('year', from, to)).toEqual(headerRows('month', from, to));
+  });
 });
 
 describe('timelineRange', () => {
@@ -64,5 +70,6 @@ describe('unitRange', () => {
     expect(unitRange('day', fri).map(f)).toEqual(['2026-11-13', '2026-11-13']);
     expect(unitRange('week', fri).map(f)).toEqual(['2026-11-09', '2026-11-15']);
     expect(unitRange('month', fri).map(f)).toEqual(['2026-11-01', '2026-11-30']);
+    expect(unitRange('year', fri).map(f)).toEqual(['2026-11-01', '2026-11-30']);
   });
 });

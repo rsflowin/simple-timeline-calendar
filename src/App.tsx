@@ -14,6 +14,7 @@ import { useRoadmap } from './store/roadmapStore';
 import { useUi } from './store/uiStore';
 import { CalendarView, type CalendarHandle } from './views/calendar/CalendarView';
 import { stepCursor } from './views/calendar/nav';
+import { MultiCalendarView } from './views/multi/MultiCalendarView';
 import { TimelineView, type TimelineHandle } from './views/timeline/TimelineView';
 import styles from './App.module.css';
 
@@ -44,7 +45,7 @@ const goToToday = () => {
 };
 const step = (dir: 1 | -1) => {
   const { view, calendarMode, cursor } = usePrefs.getState();
-  if (view === 'timeline') timeline.current?.step(dir);
+  if (view !== 'calendar') timeline.current?.step(dir);
   else setPrefs({ cursor: fromDayIndex(stepCursor(calendarMode, toDayIndex(cursor), dir)) });
 };
 const showShortcuts = () => ui.setShortcutsOpen(true);
@@ -61,6 +62,7 @@ const SHORTCUTS: Record<string, () => void> = {
   '1': () => setPrefs({ zoom: 'day' }),
   '2': () => setPrefs({ zoom: 'week' }),
   '3': () => setPrefs({ zoom: 'month' }),
+  '4': () => setPrefs({ zoom: 'year' }),
   '?': showShortcuts,
   'shift+?': showShortcuts,
   escape: () => {
@@ -81,7 +83,13 @@ export default function App() {
       <StatusBanner />
       <div className={styles.row}>
         <main className={styles.body}>
-          {view === 'timeline' ? <TimelineView ref={timeline} /> : <CalendarView ref={calendar} />}
+          {view === 'calendar' ? (
+            <CalendarView ref={calendar} />
+          ) : view === 'multi' ? (
+            <MultiCalendarView ref={timeline} />
+          ) : (
+            <TimelineView ref={timeline} />
+          )}
         </main>
         {peekId ? <TaskPeek id={peekId} onDeleted={focusView} /> : agendaOpen && <TodayPanel />}
       </div>

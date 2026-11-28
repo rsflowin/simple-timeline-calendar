@@ -65,7 +65,13 @@ export function TaskDialog({ onDeleted }: { onDeleted?(): void }) {
   return (
     <dialog ref={ref} className={styles.dialog} aria-label={label} onClose={close}>
       {initial && (
-        <TaskForm key={editId ?? 'new'} id={editId} initial={initial} onDeleted={onDeleted}>
+        <TaskForm
+          key={editId ?? 'new'}
+          id={editId}
+          initial={initial}
+          calendarId={editing?.mode === 'new' ? editing.calendarId : undefined}
+          onDeleted={onDeleted}
+        >
           <h2 className={styles.heading}>{label}</h2>
         </TaskForm>
       )}
@@ -78,6 +84,7 @@ export function TaskDialog({ onDeleted }: { onDeleted?(): void }) {
 export function TaskForm({
   id,
   initial,
+  calendarId: presetCalendar,
   inline,
   children,
   onClose,
@@ -85,6 +92,8 @@ export function TaskForm({
 }: {
   id?: string;
   initial: TaskInput;
+  /** New task: the calendar it starts in (default: the default calendar). */
+  calendarId?: string;
   inline?: boolean;
   /** Header, above the fields. */
   children?: ReactNode;
@@ -97,7 +106,7 @@ export function TaskForm({
   // a new task starts in the default calendar; an edited one in its own
   const [calendarId, setCalendarId] = useState(() =>
     id === undefined
-      ? defaultCalendarId()
+      ? (presetCalendar ?? defaultCalendarId())
       : (calendarOfTask(useRoadmap.getState().history.present, id) ?? defaultCalendarId()),
   );
   const closeDialog = useUi((s) => s.close);

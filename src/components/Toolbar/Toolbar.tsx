@@ -44,12 +44,19 @@ function Segmented<T extends string>({ label, options, value, onChange }: Segmen
 const VIEWS: readonly (readonly [ViewMode, string])[] = [
   ['timeline', 'Timeline'],
   ['calendar', 'Calendar'],
+  ['multi', 'Multi'],
+];
+
+const DIRECTIONS: readonly (readonly ['h' | 'v', string])[] = [
+  ['h', 'Horizontal'],
+  ['v', 'Vertical'],
 ];
 
 const ZOOMS: readonly (readonly [Zoom, string])[] = [
   ['day', 'Day'],
   ['week', 'Week'],
   ['month', 'Month'],
+  ['year', 'Year'],
 ];
 
 const MODES: readonly (readonly [CalendarMode, string])[] = [
@@ -315,6 +322,7 @@ interface ToolbarProps {
 export function Toolbar({ onToday, onStep }: ToolbarProps) {
   const view = usePrefs((s) => s.view);
   const zoom = usePrefs((s) => s.zoom);
+  const multiVertical = usePrefs((s) => s.multiVertical);
   const mode = usePrefs((s) => s.calendarMode);
   const cursor = toDayIndex(usePrefs((s) => s.cursor));
   const timelineTitle = useUi((s) => s.timelineTitle);
@@ -394,7 +402,15 @@ export function Toolbar({ onToday, onStep }: ToolbarProps) {
       <div className={styles.spacer} />
       {/* What you see */}
       <div className={styles.group}>
-        {view === 'timeline' ? (
+        {view === 'multi' && (
+          <Segmented
+            label="Direction"
+            options={DIRECTIONS}
+            value={multiVertical ? 'v' : 'h'}
+            onChange={(d) => setPrefs({ multiVertical: d === 'v' })}
+          />
+        )}
+        {view !== 'calendar' ? (
           <Segmented
             label="Zoom"
             options={ZOOMS}

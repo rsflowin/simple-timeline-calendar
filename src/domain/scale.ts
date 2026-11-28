@@ -10,10 +10,10 @@ import {
   startOfWeek,
 } from './dates';
 
-export type Zoom = 'day' | 'week' | 'month';
+export type Zoom = 'day' | 'week' | 'month' | 'year';
 
 /** One linear scale for every zoom: x = (day - rangeStart) * PX_PER_DAY[zoom]. */
-export const PX_PER_DAY: Record<Zoom, number> = { day: 32, week: 16, month: 4 };
+export const PX_PER_DAY: Record<Zoom, number> = { day: 32, week: 16, month: 4, year: 1.5 };
 
 export interface HeaderCell {
   key: string;
@@ -30,6 +30,12 @@ interface Unit {
 
 const byMonth = (first: DayIndex) => ({ key: `m${first}`, label: formatMonthYear(first) });
 
+const MONTHS: Unit = {
+  next: nextMonthStart,
+  label: formatMonth,
+  group: (d) => ({ key: `y${parts(d).year}`, label: String(parts(d).year) }),
+};
+
 const UNITS: Record<Zoom, Unit> = {
   day: {
     next: (d) => d + 1,
@@ -44,11 +50,9 @@ const UNITS: Record<Zoom, Unit> = {
       return byMonth(dayOf(w.year, w.month));
     },
   },
-  month: {
-    next: nextMonthStart,
-    label: formatMonth,
-    group: (d) => ({ key: `y${parts(d).year}`, label: String(parts(d).year) }),
-  },
+  month: MONTHS,
+  // same cells as Month, just narrower: years at a glance
+  year: MONTHS,
 };
 
 /** Two header rows for [from, to). `from` must be a unit boundary (use timelineRange). */

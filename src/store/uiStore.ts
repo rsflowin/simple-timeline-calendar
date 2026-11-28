@@ -3,13 +3,15 @@ import { isValidISODate, todayISO, toDayIndex, type DayIndex, type ISODate } fro
 import type { TaskInput } from '../domain/doc';
 import { usePrefs } from './prefsStore';
 
-type Editing = { mode: 'new'; draft: TaskInput } | { mode: 'edit'; id: string } | null;
+type Editing =
+  { mode: 'new'; draft: TaskInput; calendarId?: string } | { mode: 'edit'; id: string } | null;
 
 /** Transient UI state: not persisted, not undoable. */
 interface UiState {
   editing: Editing;
   selectedId: string | null;
-  quickCreate: { start: ISODate; end: ISODate; anchor: DOMRect } | null;
+  /** `calendarId`: where the task goes (a Multi view lane); else the default calendar. */
+  quickCreate: { start: ISODate; end: ISODate; anchor: DOMRect; calendarId?: string } | null;
   /** Task shown in the side peek: a click on a bar previews it there. */
   peekId: string | null;
   /** Bar under the mouse, for the hover card. */
@@ -20,8 +22,8 @@ interface UiState {
   /** Day shown in the Agenda briefing panel. Not persisted: the app opens on today. */
   agendaDate: ISODate;
   /** Opens the Task dialog for a new task; dates default to today – today (TD-2), tags to the
-   * active filter so the task doesn't vanish on save. */
-  openNew(draft?: Partial<TaskInput>): void;
+   * active filter so the task doesn't vanish on save. `calendarId` presets the Calendar field. */
+  openNew(draft?: Partial<TaskInput>, calendarId?: string): void;
   openEdit(id: string): void;
   close(): void;
   select(id: string | null): void;
@@ -44,7 +46,7 @@ export const useUi = create<UiState>()((set, get) => ({
   timelineTitle: '',
   shortcutsOpen: false,
   agendaDate: todayISO(),
-  openNew: (draft = {}) => {
+  openNew: (draft = {}, calendarId) => {
     const today = todayISO();
     set({
       editing: {
@@ -57,6 +59,7 @@ export const useUi = create<UiState>()((set, get) => ({
           tagIds: usePrefs.getState().tagFilter,
           ...draft,
         },
+        calendarId,
       },
     });
   },
@@ -74,7 +77,11 @@ export const useUi = create<UiState>()((set, get) => ({
   },
   openAgendaFor: (agendaDate) => {
     if (!isValidISODate(agendaDate)) return;
-    if (usePrefs.getState().agendaOpen && get().peekId === null && get().agendaDate === agendaDate) {
+    if (
+      usePrefs.getState().agendaOpen &&
+      get().peekId === null &&
+      get().agendaDate === agendaDate
+    ) {
       usePrefs.getState().set({ agendaOpen: false });
       return;
     }

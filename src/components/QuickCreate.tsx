@@ -19,10 +19,12 @@ function QuickCreateForm({
   start,
   end,
   anchor,
+  calendarId: lane,
 }: {
   start: ISODate;
   end: ISODate;
   anchor: DOMRect;
+  calendarId?: string;
 }) {
   const commit = useRoadmap((s) => s.commit);
   const closeQuickCreate = useUi((s) => s.closeQuickCreate);
@@ -37,7 +39,7 @@ function QuickCreateForm({
       try {
         // the active filter's tags, so the new task doesn't vanish
         const tagIds = usePrefs.getState().tagFilter;
-        const calendarId = defaultCalendarId();
+        const calendarId = lane ?? defaultCalendarId();
         commit(calendarId, (d) => addTask(d, { title, details: '', start, end, tagIds }));
         showCalendar(calendarId);
         flushAutosave();
@@ -75,7 +77,7 @@ function QuickCreateForm({
           className={styles.more}
           onClick={() => {
             closeQuickCreate();
-            openNew({ title, start, end });
+            openNew({ title, start, end }, lane);
           }}
         >
           More options

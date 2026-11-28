@@ -275,3 +275,62 @@
 .dayCell:hover {
   background: var(--color-hover);
 }
+
+/* Vertical header (Multi view): the two rows become two columns, cells placed by top/height */
+.header.vertical {
+  display: flex;
+  border-bottom: none;
+}
+
+.vertical .headerRow {
+  width: 48px;
+  height: auto;
+}
+
+.vertical .cell {
+  left: 0;
+  right: 0;
+  height: auto;
+  border-left: none;
+  border-top: 1px solid var(--color-grid-line);
+  text-align: center;
+}
+
+.vertical .stickyLabel {
+  top: 4px;
+  left: auto;
+}
+
+.vertical .hoverTip {
+  top: auto;
+  left: calc(100% + 2px);
+  transform: translateY(-50%);
+}
+
+/* Vertical bars (Multi view): resize from the top and bottom edges, titles wrap */
+.scroller[data-vertical] .handle {
+  top: auto;
+  bottom: auto;
+  left: 0;
+  right: 0;
+  width: auto;
+  height: min(6px, 25%);
+  cursor: ns-resize;
+}
+
+.scroller[data-vertical] .handleStart {
+  top: 0;
+}
+
+.scroller[data-vertical] .handleEnd {
+  bottom: 0;
+}
+
+.scroller[data-vertical] .bar {
+  line-height: 18px;
+}
+
+.scroller[data-vertical] .barLabel {
+  padding: 3px 6px;
+  white-space: normal;
+}

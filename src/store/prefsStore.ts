@@ -4,7 +4,7 @@ import { todayISO, type ISODate } from '../domain/dates';
 import type { TagRowMode } from '../domain/packRows';
 import type { Zoom } from '../domain/scale';
 
-export type ViewMode = 'timeline' | 'calendar';
+export type ViewMode = 'timeline' | 'calendar' | 'multi';
 export type CalendarMode = 'week' | 'month' | 'year';
 export type DragBehavior = 'none' | 'scroll' | 'task';
 /** Bar colour source: the task's first tag, or its calendar. */
@@ -29,6 +29,10 @@ interface Prefs {
   dragBehavior: DragBehavior;
   /** Today's tasks side panel. */
   agendaOpen: boolean;
+  /** Multi view: lane order, calendar ids with MULTI_AXIS where the date axis sits. */
+  multiOrder: string[];
+  /** Multi view: dates run down the middle, calendars left and right. */
+  multiVertical: boolean;
   set(patch: Partial<Omit<Prefs, 'set'>>): void;
 }
 
@@ -48,6 +52,8 @@ export const usePrefs = create<Prefs>()(
       clickCreate: true,
       dragBehavior: 'task',
       agendaOpen: false,
+      multiOrder: [],
+      multiVertical: false,
       set: (patch) => set(patch),
     }),
     {
@@ -65,6 +71,8 @@ export const usePrefs = create<Prefs>()(
         clickCreate,
         dragBehavior,
         agendaOpen,
+        multiOrder,
+        multiVertical,
       }) => ({
         view,
         zoom,
@@ -78,6 +86,8 @@ export const usePrefs = create<Prefs>()(
         clickCreate,
         dragBehavior,
         agendaOpen,
+        multiOrder,
+        multiVertical,
       }),
     },
   ),
