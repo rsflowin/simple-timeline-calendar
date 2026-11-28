@@ -13,10 +13,10 @@ import {
 import { visibleSpans } from '../domain/spans';
 import type { Tag, Task } from '../domain/types';
 import { usePrefs } from '../store/prefsStore';
-import { useDoc, useVisible } from '../store/roadmapStore';
+import { useDoc } from '../store/roadmapStore';
 import { useUi } from '../store/uiStore';
 import { editTask } from '../views/openTask';
-import { taskColor } from '../views/taskColor';
+import { useTaskColor } from '../views/taskColor';
 import { Icon } from './Icon';
 import { TagChip } from './TagChip';
 import { TaskForm } from './TaskDialog/TaskDialog';
@@ -50,10 +50,10 @@ function TaskSummary({
   tags: readonly Tag[];
 }) {
   const tagsById = new Map(tags.map((t) => [t.id, t]));
-  const { calendarOf } = useVisible();
+  const taskColor = useTaskColor();
   const p = progress(start, end, day);
   return (
-    <div className={styles.item} style={{ borderLeftColor: taskColor(task, calendarOf).color }}>
+    <div className={styles.item} style={{ borderLeftColor: taskColor(task).color }}>
       <button type="button" className={styles.title} onClick={() => editTask(task.id)}>
         {task.title}
       </button>

@@ -199,8 +199,13 @@ describe('Toolbar menu', () => {
     expect(screen.getByRole('dialog', { name: 'Manage tags' })).toBeInTheDocument();
   });
 
-  it('Display sets Pack rows, tag rows and tag headers', async () => {
-    usePrefs.setState({ packRows: true, tagRowMode: 'dedicated', groupLabels: true });
+  it('Display sets Pack rows, tag rows, tag headers and bar colour', async () => {
+    usePrefs.setState({
+      packRows: true,
+      tagRowMode: 'dedicated',
+      groupLabels: true,
+      colorBy: 'tag',
+    });
     const user = userEvent.setup();
     render(<Toolbar onToday={() => {}} onStep={() => {}} />);
 
@@ -222,6 +227,10 @@ describe('Toolbar menu', () => {
     expect(usePrefs.getState().packRows).toBe(false);
     expect(perTag).toBeDisabled();
     expect(screen.getByText('Tag headers need Pack rows and One row per tag.')).toBeInTheDocument();
+
+    expect(screen.getByRole('radio', { name: /Tag colour/ })).toBeChecked();
+    await user.click(screen.getByRole('radio', { name: /Calendar colour/ }));
+    expect(usePrefs.getState().colorBy).toBe('calendar');
   });
 
   it('configures click-to-create and drag behavior in Mouse & drag submenu', async () => {

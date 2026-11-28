@@ -15,7 +15,7 @@ import type { TaskSpan } from '../../domain/spans';
 import { usePrefs } from '../../store/prefsStore';
 import { useVisible } from '../../store/roadmapStore';
 import { useAgendaDay, useUi } from '../../store/uiStore';
-import { taskColor } from '../taskColor';
+import { useTaskColor } from '../taskColor';
 import {
   DATE_HEIGHT,
   LANE_HEIGHT,
@@ -57,7 +57,8 @@ export function WeekRow({
 }: Props) {
   const pack = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
-  const { doc, calendarOf } = useVisible();
+  const { doc } = useVisible();
+  const taskColor = useTaskColor();
   const tags = doc.tags;
   const tagOrder = useMemo(() => tags.map((t) => t.id), [tags]);
   const selectedId = useUi((s) => s.selectedId);
@@ -144,7 +145,7 @@ export function WeekRow({
               className={cls.filter(Boolean).join(' ')}
               data-starts-here={seg.startsHere || undefined}
               data-ends-here={seg.endsHere || undefined}
-              style={{ ...box, ...taskColor(s.task, calendarOf) }}
+              style={{ ...box, ...taskColor(s.task) }}
               aria-label={label}
               {...hoverProps(s.id)}
               onPointerDown={(e) => {
@@ -225,7 +226,7 @@ export function DayTasks({
   spans: readonly CalSpan[];
   onPick(id: string): void;
 }) {
-  const { calendarOf } = useVisible();
+  const taskColor = useTaskColor();
   return (
     <ul className={styles.dayTasks}>
       {spans
@@ -234,7 +235,7 @@ export function DayTasks({
           <li key={s.id}>
             <button
               type="button"
-              style={taskColor(s.task, calendarOf)}
+              style={taskColor(s.task)}
               title={`${s.task.title}, ${formatRange(s.start, s.end)}`}
               onClick={() => onPick(s.id)}
             >

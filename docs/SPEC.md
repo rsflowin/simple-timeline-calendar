@@ -98,8 +98,9 @@ Tags belong to one calendar: each calendar has its own tag list.
 - **CALS-2** Calendar settings (show/hide, colour, name, add, delete) are saved on
   the server, so every device sees the same list, and are **not** undoable.
   Deleting a calendar removes it from undo history too.
-- **CALS-3** A task bar is drawn in its **calendar's** colour; tag colours show on
-  tag chips only.
+- **CALS-3** `Display → Bar colour` picks the task bar colour: **Tag colour**
+  (default; the first tag's colour, grey with no tags) or **Calendar colour**
+  (the task's calendar). Saved per browser with the other display options.
 - **CALS-4** Calendars are isolated: an edit, a save conflict, an unreadable file
   or an import in one calendar never changes or blocks another. Task ids are
   unique across calendars (an import re-ids clashes).

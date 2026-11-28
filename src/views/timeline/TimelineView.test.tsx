@@ -53,6 +53,7 @@ describe('TimelineView', () => {
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: false,
+      colorBy: 'tag',
       tagFilter: [],
       clickCreate: true,
       dragBehavior: 'task',
@@ -120,11 +121,13 @@ describe('TimelineView', () => {
     expect(tops(['a', 'b', 'c', 'd'])).toEqual(['36px', '4px', '36px', '68px']);
   });
 
-  it('colours a bar by its calendar, not its tag', () => {
+  it('colours a bar by its first tag, or by its calendar when Colour by is calendar', () => {
     render(<TimelineView />);
-    expect(screen.getByRole('button', { name: /^Task a,/ }).style.background).toBe(
-      'var(--tag-blue-bg)',
-    );
+    const bg = (id: string) =>
+      screen.getByRole('button', { name: new RegExp(`^Task ${id},`) }).style.background;
+    expect([bg('a'), bg('b')]).toEqual(['var(--tag-red-bg)', 'var(--tag-gray-bg)']);
+    act(() => usePrefs.setState({ colorBy: 'calendar' }));
+    expect([bg('a'), bg('b')]).toEqual(['var(--tag-blue-bg)', 'var(--tag-blue-bg)']);
   });
 
   it('shows the tasks of every visible calendar and none of a hidden one', () => {
@@ -133,6 +136,7 @@ describe('TimelineView', () => {
       default: doc,
       work: { tags: [], tasks: [task('w', 0, 1)] },
     });
+    usePrefs.setState({ colorBy: 'calendar' });
     render(<TimelineView />);
     expect(screen.queryByRole('button', { name: /^Task a,/ })).toBeNull();
     expect(screen.getByRole('button', { name: /^Task w,/ }).style.background).toBe(

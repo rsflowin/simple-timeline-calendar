@@ -11,8 +11,8 @@ All notable changes to this project are listed here. The format is based on
 - **Multiple calendars**: a **Calendars** toolbar popover to show/hide each
   calendar (or all), set its colour, rename, add and delete. Each calendar keeps
   its own tasks and tags in its own file (`data/calendars/<id>.json`, list in
-  `data/calendars.json`), saves and conflicts on its own, and colours its task
-  bars. The task dialog, tag manager, Import and Export pick a calendar. Existing
+  `data/calendars.json`), saves and conflicts on its own. `Display → Bar colour`
+  colours task bars by first tag (default) or by calendar. The task dialog, tag manager, Import and Export pick a calendar. Existing
   `data/roadmap.json` migrates to the **Default** calendar on first start; the
   API moves from `/api/roadmap` to `/api/calendars/…`.
 - **Server-backed storage**: tasks and tags persist to `data/roadmap.json` via

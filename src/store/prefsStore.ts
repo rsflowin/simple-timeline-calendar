@@ -7,6 +7,8 @@ import type { Zoom } from '../domain/scale';
 export type ViewMode = 'timeline' | 'calendar';
 export type CalendarMode = 'week' | 'month' | 'year';
 export type DragBehavior = 'none' | 'scroll' | 'task';
+/** Bar colour source: the task's first tag, or its calendar. */
+export type ColorBy = 'tag' | 'calendar';
 
 interface Prefs {
   view: ViewMode;
@@ -18,6 +20,7 @@ interface Prefs {
   tagRowMode: TagRowMode;
   /** Timeline: a header above each tag's rows (with Pack rows on, one row per tag). */
   groupLabels: boolean;
+  colorBy: ColorBy;
   tagFilter: string[];
   clickCreate: boolean;
   dragBehavior: DragBehavior;
@@ -36,6 +39,7 @@ export const usePrefs = create<Prefs>()(
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: true,
+      colorBy: 'tag',
       tagFilter: [],
       clickCreate: true,
       dragBehavior: 'task',
@@ -51,6 +55,7 @@ export const usePrefs = create<Prefs>()(
         packRows,
         tagRowMode,
         groupLabels,
+        colorBy,
         tagFilter,
         clickCreate,
         dragBehavior,
@@ -62,6 +67,7 @@ export const usePrefs = create<Prefs>()(
         packRows,
         tagRowMode,
         groupLabels,
+        colorBy,
         tagFilter,
         clickCreate,
         dragBehavior,

@@ -5,6 +5,7 @@ import type { Zoom } from '../../domain/scale';
 import {
   usePrefs,
   type CalendarMode,
+  type ColorBy,
   type DragBehavior,
   type ViewMode,
 } from '../../store/prefsStore';
@@ -67,6 +68,11 @@ const TAG_ROW_OPTIONS: readonly { value: TagRowMode; label: string; description:
     label: 'Pack tags together',
     description: "Tags whose tasks don't overlap share rows, to save space.",
   },
+];
+
+const COLOR_BY_OPTIONS: readonly { value: ColorBy; label: string; description: string }[] = [
+  { value: 'tag', label: 'Tag colour', description: "Bars use their first tag's colour." },
+  { value: 'calendar', label: 'Calendar colour', description: "Bars use their calendar's colour." },
 ];
 
 const DRAG_BEHAVIOR_OPTIONS: readonly {
@@ -180,9 +186,11 @@ function Option({
   );
 }
 
-/** Toolbar "Display" popover: how tasks are laid out in rows. */
+/** Toolbar "Display" popover: how tasks are laid out in rows and coloured. */
 function DisplayButton() {
   const view = usePrefs((s) => s.view);
+  const colorBy = usePrefs((s) => s.colorBy);
+  const colorGroupId = useId();
   const packRows = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
   const groupLabels = usePrefs((s) => s.groupLabels);
@@ -249,6 +257,23 @@ function DisplayButton() {
             {headersApply && view === 'calendar' && (
               <p className={styles.note}>Tag headers show on the Timeline.</p>
             )}
+            <hr className={styles.sep} />
+            <div id={colorGroupId} className={styles.sectionLabel}>
+              Bar colour
+            </div>
+            <div role="radiogroup" aria-labelledby={colorGroupId} className={styles.radioGroup}>
+              {COLOR_BY_OPTIONS.map((opt) => (
+                <Option
+                  key={opt.value}
+                  type="radio"
+                  name="colorBy"
+                  checked={colorBy === opt.value}
+                  label={opt.label}
+                  description={opt.description}
+                  onChange={() => setPrefs({ colorBy: opt.value })}
+                />
+              ))}
+            </div>
           </div>
         </Popover>
       )}

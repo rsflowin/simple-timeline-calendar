@@ -29,7 +29,7 @@ import { useRoadmap, useVisible } from '../../store/roadmapStore';
 import { useStatus } from '../../store/statusStore';
 import { useAgendaDay, useUi } from '../../store/uiStore';
 import { openTask } from '../openTask';
-import { taskColor } from '../taskColor';
+import { useTaskColor } from '../taskColor';
 import { TagChip } from '../../components/TagChip';
 import { centreDay, dayAt } from './layout';
 import { TaskBar } from './TaskBar';
@@ -53,7 +53,8 @@ export interface TimelineHandle {
 }
 
 export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
-  const { doc, calendarOf } = useVisible();
+  const { doc } = useVisible();
+  const taskColor = useTaskColor();
   const zoom = usePrefs((s) => s.zoom);
   const pack = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
@@ -321,7 +322,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
                   left={x(start)}
                   width={(end - start + 1) * px}
                   top={layout.tops[r] + BAR_INSET}
-                  color={taskColor(s.task, calendarOf)}
+                  color={taskColor(s.task)}
                   selected={s.id === selectedId}
                   canDrag={dragBehavior === 'task'}
                   tip={p === preview ? formatRange(p.start, p.end) : undefined}
