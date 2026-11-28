@@ -1,0 +1,4364 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//roadmap_carbon//timeline-calendar import//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:roadmap_carbon 06 택일: 길일·흉일
+X-WR-CALDESC:2027~2036 택일 마스터 캘린더: 화성 역행(5)·금성
+  역행(6)·수성 역행(32)·일월식(45)·연도별 슈퍼 길일. 태
+ 그 영역:택일.
+X-RC-CALENDAR:06
+X-RC-SOURCE:06_Electional_Auspicious_Blackout_2027_2036.md
+BEGIN:VEVENT
+UID:rc06-20270101-20361231-11bf08a7
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20370101
+SUMMARY:[택일] 산출 기준 & 기간 유형별 실전 행동 매뉴얼 (
+ SOP)
+DESCRIPTION:■ 흉일(Blackout) 판정 기준\n- ① 수성 역행(32회) 
+ + 정지(Station ±2일)\n- ② 금성 역행(6회)\n- ③ 화성 역행(5
+ 회)\n- ④ 일·월식(45회\, 전후 ±7일 식 통로)\n- ⑤ 토성·
+ 화성이 내담자 태양·달·ASC를 정면 타격하는 날\n\n■ 길
+ 일(Golden Window) 판정 기준\n수성·금성·화성 모두 순행 + 
+ 식 기간 외 + 상현 구간(Waxing Moon) 우대 + 카지미(태양 심
+ 장부 0°17'~0°30' 결합) 및 길성(목성·금성)이 내담자 태
+ 양(19°48' Aqu)·목성(20°32' Ari)·출생 MC(04°22' Gem)·팔로알
+ 토 MC(22°40' Vir)·금성/수성에 정확한 합·트라인을 형성
+ 하는 날.\n\n■ ① 수성 역행기 DON'T\n- 신규 법인 설립\, M&
+ A 본계약·텀시트 최종 서명\n- SaaS 메이저 버전(v1.0\, v2.0)
+  신규 런칭 및 과금체계 전격 개편\n- 퀀트 실전 프로덕
+ 션 코드 대규모 수정·배포 (숨은 엣지케이스 버그 필발)
+ \n- 고가 장비·서버·차량·부동산 신규 매매 계약\n\n■ 
+ ① 수성 역행기 DO\n- 리팩토링\, 기술 부채 청산\, 보안 
+ 감사(Audit)\, 백테스트 검증\n- 과거 이탈 고객 재접촉\, 
+ 기존 투자자·지인 안부 미팅\n- 계약서 초안 검토·실사(
+ Due Diligence) 오류 색출 (서명은 순행 전환 3일 후!)\n\n■ 
+ ② 금성 역행기 DON'T\n- 기업 매각(M&A) 밸류에이션 확정\, 
+ 투자 유치 가격 협상 (제값을 못 받거나 상대의 자금 사
+ 정에 허수가 있음)\n- 브랜드 로고·UI/UX 전면 리브랜딩 
+ 런칭\, 고가 미술품·사치재·부동산 매입\n- 신규 핵심 
+ 동업자(Co-founder) 영입\n\n■ ② 금성 역행기 DO\n- 수익성 
+ 낮은 플랜·불량 거래처 정리\, 가격 탄력성 내부 테스트
+ \n- 브랜드 디자인 시안 내부 연구 및 레거시 자산 재평
+ 가\n\n■ ③ 화성 역행기 DON'T\n- 선제적 소송 제기\, 경쟁
+ 사와의 가격 출혈 전쟁\, 공격적 대규모 마케팅 집행 (화
+ 성 역행기에 먼저 전쟁을 건 쪽이 반드시 패배한다는 것
+ 이 고전 호라리·택일의 철칙)\n- 무리한 레버리지 베팅\,
+  비응급 외과 수술\, 위험 스포츠\n\n■ ③ 화성 역행기 DO
+ \n- 시스템 부하 테스트(Stress Test)\, 방어적 보안 패치\, 
+ 비용 구조 다이어트\n- 기존 제품의 성능 최적화(Latency 
+ 단축) 및 체력 회복 루틴\n\n■ ④ 일·월식 통로 DON'T\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ ④ 일·
+ 월식 통로 DO\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ ⑤ 슈퍼 길일 DON'T\n- 완벽주의로 
+ 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기
+ \n\n■ ⑤ 슈퍼 길일 DO\n- 법인 설립·정관 등기\, SaaS 정식
+  런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본
+ 계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 
+ 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 실무 팁\n수
+ 성 역행 시작 3일 전부터 종료 후 3일 뒤까지를 계약·배
+ 포 블랙아웃 버퍼로 설정하라. 중요 일정은 슈퍼 길일에
+  맞춰 역산(Back-schedule)하라.\n\n■ 날짜\n2027-01-01 ~ 2036-12-3
+ 1\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 서두
+  / §1
+CATEGORIES:신호:중립,영역:택일,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:국면
+X-RC-SIGNAL:중립
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270110-20270401-13853135
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270402
+SUMMARY:[화성 역행 1/5] 공격적 확장·소송·수술·무리한 마
+ 케팅 금지
+DESCRIPTION:■ 요약\n출생 1하우스(신체·자아) ↔ 12하우스 
+ 왕복. 체력 안배 및 백엔드 내실 집중!\n\n■ 천문\n화성 
+ 역행 10°26' Virgo → 20°56' Leo [81.1일]\n\n■ 절대 금지 (DON'T
+ )\n- 선제적 소송 제기\, 경쟁사와의 가격 출혈 전쟁\, 공
+ 격적 대규모 마케팅 집행 (화성 역행기에 먼저 전쟁을 
+ 건 쪽이 반드시 패배한다는 것이 고전 호라리·택일의 
+ 철칙)\n- 무리한 레버리지 베팅\, 비응급 외과 수술\, 위
+ 험 스포츠\n\n■ 하면 대길 (DO)\n- 시스템 부하 테스트(Stre
+ ss Test)\, 방어적 보안 패치\, 비용 구조 다이어트\n- 기존 
+ 제품의 성능 최적화(Latency 단축) 및 체력 회복 루틴\n\n■
+  날짜\n2027-01-10 ~ 2027-04-01\n\n■ 출처\n06_Electional_Auspicious_B
+ lackout_2027_2036.md — §2.1 화성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MarsRx-1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270130-20270227-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270228
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2027-02-06\, 2027-02-20.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2027-01-30 ~ 2027-02-27\n
+ 원문 표기 「식 당일 2027-02-06\, 2027-02-20 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270206-20270206-db39de47
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:[금환일식 1/45] 17°38' Aqu — 출생 태양 2° 합! (전후 
+ ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n금환일식 @ 17°38' Aqu — 출생 태양 2° 
+ 합!.\n\n■ 식 통로\n2027-01-30 ~ 2027-02-13 (식 당일 전후 ±7일
+ )\n\n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 
+ 결정 (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨
+ 진 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 
+ 위험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버
+ 슈팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\,
+  불필요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2027-0
+ 2-06\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3
+  일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270209-20270303-672a2349
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270304
+SUMMARY:[수성 역행 1/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2027-02-09 (05°56' Pis) ~ 2027-03-03
+  (20°56' Aqu).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2027-02-06 ~ 2027
+ -03-06 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2027-03-06)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2027-02-09 ~ 2027-03-03\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270220-20270220-a3937c9e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:[반영월식 2/45] 02°06' Vir (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n반영월식 @ 02°06' Vir.\n\n■ 식 통로\n2027
+ -02-13 ~ 2027-02-27 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2027-02-20\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270610-20270704-bd1a5ddd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270705
+SUMMARY:[수성 역행 2/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2027-06-10 (06°20' Can) ~ 2027-07-04
+  (27°30' Gem).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2027-06-07 ~ 2027
+ -07-07 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2027-07-07)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2027-06-10 ~ 2027-07-04\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270726-20270809-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270810
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2027-08-02.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2027-07-26 ~ 2027-08-09\n원문 표
+ 기 「식 당일 2027-08-02 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270802-20270802-0fd64c94
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:[개기일식 3/45] 09°55' Leo (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n개기일식 @ 09°55' Leo.\n\n■ 식 통로\n2027
+ -07-26 ~ 2027-08-09 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2027-08-02\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270811-20270815-1976cd21
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270816
+SUMMARY:[길일 103점] SaaS 정식 런칭·브랜드 발표·투자/파트
+ 너십 체결 1순위
+DESCRIPTION:■ 요약\n길일 스코어 103점.\n\n■ 천문\n금성 순
+ 행 카지미(Venus Superior Cazimi @ 19°~20° Leo) + 태양·금성 △ 
+ 출생 목성(20°32' Ari)\n\n■ 최적 활용\n2027.08.12~13: SaaS 정
+ 식 런칭\, 브랜드 발표\, 투자/파트너십 체결 1순위!\n\n■
+  절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기
+ \, 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 
+ 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가
+ 격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터
+ 프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및
+  자본 증액 투입\n\n■ 날짜\n2027-08-11 ~ 2027-08-15\n\n■ 출처
+ \n06_Electional_Auspicious_Blackout_2027_2036.md — §4 2027
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270812-20270812-5e5e7bfa
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:[길일 피크] 2027 SaaS 런칭·브랜드 발표 (103점)
+DESCRIPTION:■ 요약\n2027 SaaS 런칭·브랜드 발표 (103점) — 피
+ 크일.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타
+ 이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 
+ 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발
+ 표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\,
+  대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕
+ 션 배포 및 자본 증액 투입\n\n■ 날짜\n2027-08-12\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 2027
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20270813-20270813-5e5e7bfa
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:[길일 피크] 2027 SaaS 런칭·브랜드 발표 (103점)
+DESCRIPTION:■ 요약\n2027 SaaS 런칭·브랜드 발표 (103점) — 피
+ 크일.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타
+ 이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 
+ 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발
+ 표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\,
+  대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕
+ 션 배포 및 자본 증액 투입\n\n■ 날짜\n2027-08-13\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 2027
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20271007-20271028-2bcc0989
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271029
+SUMMARY:[수성 역행 3/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2027-10-07 (04°54' Sco) ~ 2027-10-28
+  (19°21' Lib).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2027-10-04 ~ 2027
+ -10-31 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2027-10-31)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2027-10-07 ~ 2027-10-28\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20271116-20271118-33cc9c1d
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271119
+SUMMARY:[길일 73점] B2B 엔터프라이즈 계약
+DESCRIPTION:■ 요약\n길일 스코어 73점.\n\n■ 천문\n목성 ☌ 
+ 팔로알토 MC(22°40' Vir) + 태양 * 목성\n\n■ 최적 활용\n2027.
+ 11.16~17 & 12.12: B2B 엔터프라이즈 계약 및 연말 퀀트 리밸
+ 런싱.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타
+ 이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 
+ 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발
+ 표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\,
+  대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕
+ 션 배포 및 자본 증액 투입\n\n■ 날짜\n2027-11-16 ~ 2027-11-18
+ \n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 202
+ 7
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20271212-20271212-dfcdce6c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:[길일 86점] B2B 엔터프라이즈 계약·연말 퀀트 리밸
+ 런싱
+DESCRIPTION:■ 요약\n길일 스코어 86점.\n\n■ 천문\n수성 순
+ 행 카지미 + 금성 △ 팔로알토 MC\n\n■ 최적 활용\n2027.11.1
+ 6~17 & 12.12: B2B 엔터프라이즈 계약 및 연말 퀀트 리밸런싱
+ .\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 
+ 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (
+ DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵
+ 심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 
+ 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배
+ 포 및 자본 증액 투입\n\n■ 날짜\n2027-12-12\n\n■ 출처\n06_E
+ lectional_Auspicious_Blackout_2027_2036.md — §4 2027
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280105-20280202-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280105
+DTEND;VALUE=DATE:20280203
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2028-01-12\, 2028-01-26.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2028-01-05 ~ 2028-02-02\n
+ 원문 표기 「식 당일 2028-01-12\, 2028-01-26 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280112-20280112-3d5ca353
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:[반영월식 4/45] 21°27' Can (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n반영월식 @ 21°27' Can.\n\n■ 식 통로\n2028
+ -01-05 ~ 2028-01-19 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2028-01-12\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280124-20280214-183bbe62
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280124
+DTEND;VALUE=DATE:20280215
+SUMMARY:[수성 역행 4/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2028-01-24 (19°41' Aqu — 출생 
+ 태양 위 정지!) ~ 2028-02-14 (04°00' Aqu).\n\n■ 블랙아웃 버퍼
+  (실무 팁)\n2028-01-21 ~ 2028-02-17 — 시작 3일 전부터 종료 3
+ 일 뒤까지 계약·배포 금지. 정지(Station) 전후 ±2일도 흉
+ 일 판정.\n\n■ 서명 재개\n순행 전환 3일 후(2028-02-17)부터
+  서명.\n\n■ 절대 금지 (DON'T)\n- 신규 법인 설립\, M&A 본계
+ 약·텀시트 최종 서명\n- SaaS 메이저 버전(v1.0\, v2.0) 신규 
+ 런칭 및 과금체계 전격 개편\n- 퀀트 실전 프로덕션 코드
+  대규모 수정·배포 (숨은 엣지케이스 버그 필발)\n- 고가
+  장비·서버·차량·부동산 신규 매매 계약\n\n■ 하면 대
+ 길 (DO)\n- 리팩토링\, 기술 부채 청산\, 보안 감사(Audit)\, 
+ 백테스트 검증\n- 과거 이탈 고객 재접촉\, 기존 투자자·
+ 지인 안부 미팅\n- 계약서 초안 검토·실사(Due Diligence) 오
+ 류 색출 (서명은 순행 전환 3일 후!)\n\n■ 날짜\n2028-01-24 ~
+  2028-02-14\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md 
+ — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280126-20280126-f4fca8c2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:[금환일식 5/45] 06°11' Aqu (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n금환일식 @ 06°11' Aqu.\n\n■ 식 통로\n2028
+ -01-19 ~ 2028-02-02 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2028-01-26\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280325-20280329-50d0dce4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280325
+DTEND;VALUE=DATE:20280330
+SUMMARY:[길일 69점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 69점.\n\n■ 천문\n목성 ☌ 
+ 팔로알토 MC + 금성 △ 팔로알토 MC\n\n■ 최적 활용\n2028.04
+ .08~12: 방어 체제 전환 완료\, 중요 법무·세무 계약 체결.
+  / 2028.11.20: 핵심 B2B 연간 계약 갱신.\n\n■ 절대 금지 (DON'
+ T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사소한 잡무
+ 로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관
+  등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M
+ &A 텀시트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체
+ 결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n
+ \n■ 날짜\n2028-03-25 ~ 2028-03-29\n\n■ 출처\n06_Electional_Auspici
+ ous_Blackout_2027_2036.md — §4 2028
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280408-20280412-157bbc77
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280413
+SUMMARY:[길일 82점] 방어 체제 전환 완료·중요 법무·세무 
+ 계약 체결
+DESCRIPTION:■ 요약\n길일 스코어 82점.\n\n■ 천문\n태양 ☌ 
+ 출생 목성 + 금성 ☌ 출생 달·MC + 수성 순행 카지미(04/12)
+ \n\n■ 최적 활용\n2028.04.08~12: 방어 체제 전환 완료\, 중요
+  법무·세무 계약 체결.\n\n■ 절대 금지 (DON'T)\n- 완벽주
+ 의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소
+ 비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS
+  정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·
+ SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 
+ 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n
+ 2028-04-08 ~ 2028-04-12\n\n■ 출처\n06_Electional_Auspicious_Blackout_2
+ 027_2036.md — §4 2028
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280408-20280408-ed43b5e9
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280408
+DTEND;VALUE=DATE:20280409
+SUMMARY:[길일 피크] 2028 법무·세무 계약 (82점)
+DESCRIPTION:■ 요약\n2028 법무·세무 계약 (82점) — 피크일.\n
+ \n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓
+ 치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)
+ \n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 
+ 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔
+ 터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 
+ 및 자본 증액 투입\n\n■ 날짜\n2028-04-08\n\n■ 출처\n06_Elect
+ ional_Auspicious_Blackout_2027_2036.md — §4 2028
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280412-20280412-25bbc5dd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280412
+DTEND;VALUE=DATE:20280413
+SUMMARY:[길일 피크] 2028 법무·세무 계약 (82점\, 수성 순행 
+ 카지미)
+DESCRIPTION:■ 요약\n2028 법무·세무 계약 (82점\, 수성 순행 
+ 카지미) — 피크일.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 
+ 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기
+ \n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 
+ 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본
+ 계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 
+ 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2028-04
+ -12\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 
+ 2028
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280501-20280630-a353ea06
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280701
+SUMMARY:[금지] 2028년 5~6월 런칭 절대 금지
+DESCRIPTION:■ 요약\n금성 역행(05-10~06-22)과 수성 역행(05-21~0
+ 6-14)이 완전 중첩.\n\n■ 날짜\n2028-05-01 ~ 2028-06-30\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §2.2 ①
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280510-20280622-82abf51c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280510
+DTEND;VALUE=DATE:20280623
+SUMMARY:[금성 역행 1/6] M&A 밸류에이션 확정·리브랜딩·고
+ 가 자산 매입 금지
+DESCRIPTION:■ 요약\n출생 10하우스(커리어·간판) 역행! (05/2
+ 1~06/14 수성 역행과 완전 중첩 — 2028년 5~6월은 런칭 절대
+  금지!)\n\n■ 천문\n금성 역행 19°40' Gemini → 03°12' Gemini [
+ 43일]\n\n■ 절대 금지 (DON'T)\n- 기업 매각(M&A) 밸류에이션 
+ 확정\, 투자 유치 가격 협상 (제값을 못 받거나 상대의 
+ 자금 사정에 허수가 있음)\n- 브랜드 로고·UI/UX 전면 리
+ 브랜딩 런칭\, 고가 미술품·사치재·부동산 매입\n- 신규
+  핵심 동업자(Co-founder) 영입\n\n■ 하면 대길 (DO)\n- 수익
+ 성 낮은 플랜·불량 거래처 정리\, 가격 탄력성 내부 테
+ 스트\n- 브랜드 디자인 시안 내부 연구 및 레거시 자산 
+ 재평가\n\n■ 날짜\n2028-05-10 ~ 2028-06-22\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §2.2 금성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:VenusRx-1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280521-20280614-92c3e1f2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280615
+SUMMARY:[수성 역행 5/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2028-05-21 (16°19' Gem) ~ 2028-06-14
+  (07°46' Gem).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2028-05-18 ~ 2028
+ -06-17 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2028-06-17)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2028-05-21 ~ 2028-06-14\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280626-20280627-75f82f53
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280626
+DTEND;VALUE=DATE:20280628
+SUMMARY:[길일 75점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 75점.\n\n■ 천문\n금성·수
+ 성 순행 복귀 직후 목성 ☌ 팔로알토 MC\n\n■ 최적 활용\n
+ 2028.04.08~12: 방어 체제 전환 완료\, 중요 법무·세무 계약 
+ 체결. / 2028.11.20: 핵심 B2B 연간 계약 갱신.\n\n■ 절대 금
+ 지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사소
+ 한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설
+ 립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 
+ 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이즈 
+ 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 증
+ 액 투입\n\n■ 날짜\n2028-06-26 ~ 2028-06-27\n\n■ 출처\n06_Electi
+ onal_Auspicious_Blackout_2027_2036.md — §4 2028
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280629-20280713-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280629
+DTEND;VALUE=DATE:20280714
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2028-07-06.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2028-06-29 ~ 2028-07-13\n원문 표
+ 기 「식 당일 2028-07-06 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280706-20280706-a52859ab
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:[부분월식 6/45] 15°11' Cap (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n부분월식 @ 15°11' Cap.\n\n■ 식 통로\n2028
+ -06-29 ~ 2028-07-13 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2028-07-06\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-6
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280715-20280729-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280730
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2028-07-22.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2028-07-15 ~ 2028-07-29\n원문 표
+ 기 「식 당일 2028-07-22 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280722-20280722-25bf5eb1
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:[개기일식 7/45] 29°51' Can (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n개기일식 @ 29°51' Can.\n\n■ 식 통로\n2028
+ -07-15 ~ 2028-07-29 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2028-07-22\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-7
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20280919-20281011-41fa3d11
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20281012
+SUMMARY:[수성 역행 6/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2028-09-19 (18°34' Lib) ~ 2028-10-11
+  (03°30' Lib).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2028-09-16 ~ 2028
+ -10-14 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2028-10-14)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2028-09-19 ~ 2028-10-11\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-6
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20281120-20281120-588efe84
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281121
+SUMMARY:[길일 67점] 핵심 B2B 연간 계약 갱신
+DESCRIPTION:■ 요약\n길일 스코어 67점.\n\n■ 천문\n수성 순
+ 행 카지미 + 목성 △ 출생 태양\n\n■ 최적 활용\n2028.11.20:
+  핵심 B2B 연간 계약 갱신.\n\n■ 절대 금지 (DON'T)\n- 완벽
+ 주의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 
+ 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, S
+ aaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시
+ 트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신
+ 규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날
+ 짜\n2028-11-20\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §4 2028
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20281224-20290121-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20290122
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2028-12-31\, 2029-01-14.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2028-12-24 ~ 2029-01-21\n
+ 원문 표기 「식 당일 2028-12-31\, 2029-01-14 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20281231-20281231-98ae2f90
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:[개기월식 8/45] 10°33' Can (전후 ±7일 중대 결정 보류
+ )
+DESCRIPTION:■ 요약\n개기월식 @ 10°33' Can.\n\n■ 식 통로\n2028
+ -12-24 ~ 2029-01-07 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2028-12-31\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-8
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290107-20290127-d869130c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290107
+DTEND;VALUE=DATE:20290128
+SUMMARY:[수성 역행 7/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2029-01-07 (03°37' Aqu) ~ 2029-01-27
+  (17°35' Cap).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2029-01-04 ~ 2029
+ -01-30 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2029-01-30)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2029-01-07 ~ 2029-01-27\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-7
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290114-20290114-13b4a3cf
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:[부분일식 9/45] 24°50' Cap — 출생 수성 합! (전후 ±7
+ 일 중대 결정 보류)
+DESCRIPTION:■ 요약\n부분일식 @ 24°50' Cap — 출생 수성 합!.\
+ n\n■ 식 통로\n2029-01-07 ~ 2029-01-21 (식 당일 전후 ±7일)\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2029-01-14\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-9
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290214-20290505-ca69b471
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290506
+SUMMARY:[화성 역행 2/5] 공격적 확장·소송·수술·무리한 마
+ 케팅 금지
+DESCRIPTION:■ 요약\n출생 2하우스(재물궁) ↔ 1하우스 왕복!
+  무리한 투자·고정비 지출 절대 금지.\n\n■ 천문\n화성 
+ 역행 13°55' Libra → 24°56' Virgo [80.5일]\n\n■ 절대 금지 (DON
+ 'T)\n- 선제적 소송 제기\, 경쟁사와의 가격 출혈 전쟁\, 
+ 공격적 대규모 마케팅 집행 (화성 역행기에 먼저 전쟁을
+  건 쪽이 반드시 패배한다는 것이 고전 호라리·택일의 
+ 철칙)\n- 무리한 레버리지 베팅\, 비응급 외과 수술\, 위
+ 험 스포츠\n\n■ 하면 대길 (DO)\n- 시스템 부하 테스트(Stre
+ ss Test)\, 방어적 보안 패치\, 비용 구조 다이어트\n- 기존 
+ 제품의 성능 최적화(Latency 단축) 및 체력 회복 루틴\n\n■
+  날짜\n2029-02-14 ~ 2029-05-05\n\n■ 출처\n06_Electional_Auspicious_B
+ lackout_2027_2036.md — §2.1 화성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MarsRx-2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290501-20290525-d1922129
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290526
+SUMMARY:[수성 역행 8/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2029-05-01 (26°38' Tau) ~ 2029-05-25
+  (17°35' Tau).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2029-04-28 ~ 2029
+ -05-28 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2029-05-28)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2029-05-01 ~ 2029-05-25\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-8
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290605-20290718-85eb503f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290605
+DTEND;VALUE=DATE:20290719
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (3회)
+DESCRIPTION:■ 요약\n식 당일: 2029-06-12\, 2029-06-26\, 2029-07-11.\n
+ \n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결
+ 정 (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 
+ 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위
+ 험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈
+ 팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 
+ 불필요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2029-06
+ -05 ~ 2029-07-18\n원문 표기 「식 당일 2029-06-12\, 2029-06-26\, 20
+ 29-07-11 전후 ±7일 (겹치는 통로 병합)」 → 문맥상 가장 
+ 가까운 날짜로 환산\n\n■ 출처\n06_Electional_Auspicious_Blackou
+ t_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290612-20290612-f169a028
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290612
+DTEND;VALUE=DATE:20290613
+SUMMARY:[일식 10/45] 21°29' Gem (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 21°29' Gem.\n\n■ 식 통로\n2029-06-05
+  ~ 2029-06-19 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2029-06-12\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-10
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290626-20290626-a4dc52fb
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290626
+DTEND;VALUE=DATE:20290627
+SUMMARY:[개기월식 11/45] 04°50' Cap (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기월식 @ 04°50' Cap.\n\n■ 식 통로\n2029
+ -06-19 ~ 2029-07-03 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2029-06-26\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-11
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290711-20290711-ad43efcb
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290711
+DTEND;VALUE=DATE:20290712
+SUMMARY:[일식 12/45] 19°38' Can (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 19°38' Can.\n\n■ 식 통로\n2029-07-04
+  ~ 2029-07-18 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2029-07-11\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-12
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290811-20290818-b6d8b00c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290811
+DTEND;VALUE=DATE:20290819
+SUMMARY:[길일 66점] 독점적 B2B 계약·특허/IP 등록·핵심 아
+ 키텍처 배포
+DESCRIPTION:■ 요약\n길일 스코어 66점.\n\n■ 천문\n목성 △ 
+ 출생 태양(19°48' Aqu) + 금성 ☌ 팔로알토 MC + 태양 △ 출
+ 생 목성\n\n■ 최적 활용\n매크로 불황기 속 독점적 B2B 계
+ 약·특허/IP 등록·핵심 아키텍처 배포.\n\n■ 절대 금지 (D
+ ON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사소한 잡
+ 무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정
+ 관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n
+ - M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 
+ 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 증액 투
+ 입\n\n■ 날짜\n2029-08-11 ~ 2029-08-18\n\n■ 출처\n06_Electional_Au
+ spicious_Blackout_2027_2036.md — §4 2029
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290815-20290815-8c94fdf8
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290815
+DTEND;VALUE=DATE:20290816
+SUMMARY:[길일 피크] 2029 B2B 계약·IP 등록 (66점)
+DESCRIPTION:■ 요약\n2029 B2B 계약·IP 등록 (66점) — 피크일.\n
+ \n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓
+ 치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)
+ \n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 
+ 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔
+ 터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 
+ 및 자본 증액 투입\n\n■ 날짜\n2029-08-15\n\n■ 출처\n06_Elect
+ ional_Auspicious_Blackout_2027_2036.md — §4 2029
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290818-20290818-8c94fdf8
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290818
+DTEND;VALUE=DATE:20290819
+SUMMARY:[길일 피크] 2029 B2B 계약·IP 등록 (66점)
+DESCRIPTION:■ 요약\n2029 B2B 계약·IP 등록 (66점) — 피크일.\n
+ \n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓
+ 치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)
+ \n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 
+ 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔
+ 터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 
+ 및 자본 증액 투입\n\n■ 날짜\n2029-08-18\n\n■ 출처\n06_Elect
+ ional_Auspicious_Blackout_2027_2036.md — §4 2029
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20290902-20290925-fd9c7554
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290902
+DTEND;VALUE=DATE:20290926
+SUMMARY:[수성 역행 9/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2029-09-02 (01°49' Lib) ~ 2029-09-25
+  (17°27' Vir).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2029-08-30 ~ 2029
+ -09-28 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2029-09-28)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2029-09-02 ~ 2029-09-25\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-9
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20291031-20291031-48cb9c13
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291031
+DTEND;VALUE=DATE:20291101
+SUMMARY:[길일 72점] ★ 희귀 3중 카지미: 독점 B2B 계약·특허
+ /IP·아키텍처 배포 최강
+DESCRIPTION:■ 요약\n길일 스코어 72점.\n\n■ 천문\n태양-목
+ 성-수성 3중 카지미 합(@ 07°51' Scorpio) — 희귀!\n\n■ 최적
+  활용\n매크로 불황기 속 독점적 B2B 계약·특허/IP 등록·
+ 핵심 아키텍처 배포에 최강.\n\n■ 절대 금지 (DON'T)\n- 완
+ 벽주의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루
+  소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, 
+ SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시
+ 트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신
+ 규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날
+ 짜\n2029-10-31\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §4 2029
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20291128-20291227-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291128
+DTEND;VALUE=DATE:20291228
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2029-12-05\, 2029-12-20.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2029-11-28 ~ 2029-12-27\n
+ 원문 표기 「식 당일 2029-12-05\, 2029-12-20 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20291205-20291205-163ed32c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291205
+DTEND;VALUE=DATE:20291206
+SUMMARY:[일식 13/45] 13°46' Sag (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 13°46' Sag.\n\n■ 식 통로\n2029-11-28
+  ~ 2029-12-12 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2029-12-05\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-13
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20291216-20300126-7c3fa7d3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291216
+DTEND;VALUE=DATE:20300127
+SUMMARY:[금성 역행 2/6] M&A 밸류에이션 확정·리브랜딩·고
+ 가 자산 매입 금지
+DESCRIPTION:■ 요약\n팔로알토 2하우스(재물궁\, 출생 금성 1
+ 7°23' Cap 위를 직접 밟고 지나감!) + 수성 역행(29.12.22~30.01
+ .11) 중첩! 재무 구조 재점검기.\n\n■ 천문\n금성 역행 24°
+ 01' Capricorn → 08°39' Capricorn [40.9일]\n\n■ 절대 금지 (DON'T)
+ \n- 기업 매각(M&A) 밸류에이션 확정\, 투자 유치 가격 협
+ 상 (제값을 못 받거나 상대의 자금 사정에 허수가 있음)\
+ n- 브랜드 로고·UI/UX 전면 리브랜딩 런칭\, 고가 미술품·
+ 사치재·부동산 매입\n- 신규 핵심 동업자(Co-founder) 영입\
+ n\n■ 하면 대길 (DO)\n- 수익성 낮은 플랜·불량 거래처 정
+ 리\, 가격 탄력성 내부 테스트\n- 브랜드 디자인 시안 내
+ 부 연구 및 레거시 자산 재평가\n\n■ 날짜\n2029-12-16 ~ 2030
+ -01-26\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 
+ §2.2 금성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:VenusRx-2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20291220-20291220-1fd0ebb3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291220
+DTEND;VALUE=DATE:20291221
+SUMMARY:[개기월식 14/45] 29°21' Gem (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기월식 @ 29°21' Gem.\n\n■ 식 통로\n2029
+ -12-13 ~ 2029-12-27 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2029-12-20\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-14
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20291222-20300111-780e262d
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291222
+DTEND;VALUE=DATE:20300112
+SUMMARY:[수성 역행 10/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2029-12-22 (17°42' Cap) ~ 2030-01-11
+  (01°26' Cap (2030년 연초까지 역행 지속)).\n\n■ 블랙아웃 
+ 버퍼 (실무 팁)\n2029-12-19 ~ 2030-01-14 — 시작 3일 전부터 종
+ 료 3일 뒤까지 계약·배포 금지. 정지(Station) 전후 ±2일도
+  흉일 판정.\n\n■ 서명 재개\n순행 전환 3일 후(2030-01-14)
+ 부터 서명.\n\n■ 절대 금지 (DON'T)\n- 신규 법인 설립\, M&A 
+ 본계약·텀시트 최종 서명\n- SaaS 메이저 버전(v1.0\, v2.0) 
+ 신규 런칭 및 과금체계 전격 개편\n- 퀀트 실전 프로덕션
+  코드 대규모 수정·배포 (숨은 엣지케이스 버그 필발)\n-
+  고가 장비·서버·차량·부동산 신규 매매 계약\n\n■ 하
+ 면 대길 (DO)\n- 리팩토링\, 기술 부채 청산\, 보안 감사(Aud
+ it)\, 백테스트 검증\n- 과거 이탈 고객 재접촉\, 기존 투
+ 자자·지인 안부 미팅\n- 계약서 초안 검토·실사(Due Dilige
+ nce) 오류 색출 (서명은 순행 전환 3일 후!)\n\n■ 날짜\n2029
+ -12-22 ~ 2030-01-11\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_
+ 2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-10
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300408-20300410-e93d3595
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300408
+DTEND;VALUE=DATE:20300411
+SUMMARY:[길일 64+점] 퀀트 초공격 시스템 가동·엔터프라이
+ 즈 티어 출시
+DESCRIPTION:■ 요약\n길일 스코어 64+점.\n\n■ 천문\n태양 ☌ 
+ 출생 목성 + 토성 △ 출생 팔로알토 MC (수성 역행 04/13 직
+ 전 완료 필수!)\n\n■ 최적 활용\n2030.04.08~10: 퀀트 초공격(
+ Risk-On #2) 시스템 가동 및 엔터프라이즈 티어 출시! (04/13 
+ 수성 역행 전 완료)\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 
+ 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기
+ \n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 
+ 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본
+ 계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 
+ 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2030-04
+ -08 ~ 2030-04-10\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_203
+ 6.md — §4 2030
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300413-20300506-a99d205a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300413
+DTEND;VALUE=DATE:20300507
+SUMMARY:[수성 역행 11/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2030-04-13 (07°48' Tau) ~ 2030-05-06
+  (27°28' Ari).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2030-04-10 ~ 2030
+ -05-09 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2030-05-09)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2030-04-13 ~ 2030-05-06\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-11
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300525-20300622-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300525
+DTEND;VALUE=DATE:20300623
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2030-06-01\, 2030-06-15.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2030-05-25 ~ 2030-06-22\n
+ 원문 표기 「식 당일 2030-06-01\, 2030-06-15 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300601-20300601-56ffeb18
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300601
+DTEND;VALUE=DATE:20300602
+SUMMARY:[금환일식 15/45] 10°50' Gem (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n금환일식 @ 10°50' Gem.\n\n■ 식 통로\n2030
+ -05-25 ~ 2030-06-08 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2030-06-01\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-15
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300615-20300615-283fcbbc
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300615
+DTEND;VALUE=DATE:20300616
+SUMMARY:[부분월식 16/45] 24°43' Sag (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n부분월식 @ 24°43' Sag.\n\n■ 식 통로\n2030
+ -06-08 ~ 2030-06-22 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2030-06-15\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-16
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300710-20300712-f67a4df4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300710
+DTEND;VALUE=DATE:20300713
+SUMMARY:[길일 62점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 62점.\n\n■ 천문\n천왕성 
+ △ 출생 태양 + 천왕성 * 출생 목성\n\n■ 최적 활용\n2030.0
+ 4.08~10: 퀀트 초공격(Risk-On #2) 시스템 가동 및 엔터프라이
+ 즈 티어 출시!\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루
+ 다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n
+ ■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런
+ 칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계
+ 약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전
+ 략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2030-07-10
+  ~ 2030-07-12\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.m
+ d — §4 2030
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20300816-20300908-9ab7ecc6
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300816
+DTEND;VALUE=DATE:20300909
+SUMMARY:[수성 역행 12/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2030-08-16 (14°30' Vir) ~ 2030-09-08
+  (01°07' Vir).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2030-08-13 ~ 2030
+ -09-11 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2030-09-11)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2030-08-16 ~ 2030-09-08\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-12
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20301108-20301111-f26e1610
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301108
+DTEND;VALUE=DATE:20301112
+SUMMARY:[길일 65점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고) — 식 이전
+DESCRIPTION:■ 요약\n길일 스코어 65점.\n\n■ 천문\n목성 사
+ 수 진입 초기 탄력 (식 이전)\n\n■ 최적 활용\n2030.04.08~10:
+  퀀트 초공격(Risk-On #2) 시스템 가동 및 엔터프라이즈 티
+ 어 출시!\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 
+ 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하
+ 면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 
+ 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서
+ 명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프
+ 로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2030-11-08 ~ 2030
+ -11-11\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 
+ §4 2030
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20301118-20301216-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301118
+DTEND;VALUE=DATE:20301217
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2030-11-25\, 2030-12-09.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2030-11-18 ~ 2030-12-16\n
+ 원문 표기 「식 당일 2030-11-25\, 2030-12-09 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20301125-20301125-c901916a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301125
+DTEND;VALUE=DATE:20301126
+SUMMARY:[개기일식 17/45] 03°02' Sag (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기일식 @ 03°02' Sag.\n\n■ 식 통로\n2030
+ -11-18 ~ 2030-12-02 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2030-11-25\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-17
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20301206-20301225-248f818f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301206
+DTEND;VALUE=DATE:20301226
+SUMMARY:[수성 역행 13/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2030-12-06 (01°52' Cap) ~ 2030-12-25
+  (15°37' Sag).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2030-12-03 ~ 2030
+ -12-28 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2030-12-28)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2030-12-06 ~ 2030-12-25\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-13
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20301209-20301209-12aa0384
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301209
+DTEND;VALUE=DATE:20301210
+SUMMARY:[반영월식 18/45] 17°54' Gem (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n반영월식 @ 17°54' Gem.\n\n■ 식 통로\n2030
+ -12-02 ~ 2030-12-16 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2030-12-09\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-18
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310326-20310418-0851cefd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310326
+DTEND;VALUE=DATE:20310419
+SUMMARY:[수성 역행 14/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2031-03-26 (19°45' Ari) ~ 2031-04-18
+  (07°51' Ari).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2031-03-23 ~ 2031
+ -04-21 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2031-04-21)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2031-03-26 ~ 2031-04-18\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-14
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310329-20310613-4fd91637
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310329
+DTEND;VALUE=DATE:20310614
+SUMMARY:[화성 역행 3/5] 공격적 확장·소송·수술·무리한 마
+ 케팅 금지
+DESCRIPTION:■ 요약\n출생 3하우스(이동·계약·통신) 역행! 
+ 교통안전 및 보안 사고 경계.\n\n■ 천문\n화성 역행 21°38
+ ' Scorpio → 04°26' Scorpio [76.5일]\n\n■ 절대 금지 (DON'T)\n- 
+ 선제적 소송 제기\, 경쟁사와의 가격 출혈 전쟁\, 공격적
+  대규모 마케팅 집행 (화성 역행기에 먼저 전쟁을 건 쪽
+ 이 반드시 패배한다는 것이 고전 호라리·택일의 철칙)\n
+ - 무리한 레버리지 베팅\, 비응급 외과 수술\, 위험 스포
+ 츠\n\n■ 하면 대길 (DO)\n- 시스템 부하 테스트(Stress Test)\,
+  방어적 보안 패치\, 비용 구조 다이어트\n- 기존 제품의 
+ 성능 최적화(Latency 단축) 및 체력 회복 루틴\n\n■ 날짜\n2
+ 031-03-29 ~ 2031-06-13\n\n■ 출처\n06_Electional_Auspicious_Blackout_20
+ 27_2036.md — §2.1 화성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MarsRx-3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310430-20310528-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310430
+DTEND;VALUE=DATE:20310529
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2031-05-07\, 2031-05-21.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2031-04-30 ~ 2031-05-28\n
+ 원문 표기 「식 당일 2031-05-07\, 2031-05-21 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310507-20310507-f840d605
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310507
+DTEND;VALUE=DATE:20310508
+SUMMARY:[반영월식 19/45] 16°25' Sco (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n반영월식 @ 16°25' Sco.\n\n■ 식 통로\n2031
+ -04-30 ~ 2031-05-14 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2031-05-07\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-19
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310521-20310521-e2a07157
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310521
+DTEND;VALUE=DATE:20310522
+SUMMARY:[금환일식 20/45] 00°04' Gem — 출생 달 합! (전후 ±7일
+  중대 결정 보류)
+DESCRIPTION:■ 요약\n금환일식 @ 00°04' Gem — 출생 달 합!.\n\n
+ ■ 식 통로\n2031-05-14 ~ 2031-05-28 (식 당일 전후 ±7일)\n\n■ 
+ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식
+  기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가
+  폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 
+ 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(
+ 퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 
+ 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2031-05-21\n\n■ 
+ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-20
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310601-20310831-9c4c2b94
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310601
+DTEND;VALUE=DATE:20310901
+SUMMARY:[금지] 2031년 여름 딜 클로징 회피 → 9월 하순으로 
+ 이월
+DESCRIPTION:■ 요약\n금성 역행(07-20~09-01)과 수성 역행(07-29~0
+ 8-22) 동시 중첩. 딜 클로징은 9월 하순으로.\n\n■ 날짜\n20
+ 31-06-01 ~ 2031-08-31\n\n■ 출처\n06_Electional_Auspicious_Blackout_202
+ 7_2036.md — §2.2 ③
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310714-20310715-a989b488
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310714
+DTEND;VALUE=DATE:20310716
+SUMMARY:[길일 58점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 58점.\n\n■ 천문\n원문에 
+ 이 날짜의 천문 근거 별도 미기재\n\n■ 최적 활용\n2031.09
+ .24~26: 대규모 전략적 제휴\, 글로벌 세일즈 확장\, M&A 자
+ 문사(IB) 선임 최적일!\n\n■ 절대 금지 (DON'T)\n- 완벽주의
+ 로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비
+ 하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 
+ 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·S
+ PA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 
+ 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n
+ 2031-07-14 ~ 2031-07-15\n\n■ 출처\n06_Electional_Auspicious_Blackout_2
+ 027_2036.md — §4 2031
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310720-20310901-686a8b68
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310720
+DTEND;VALUE=DATE:20310902
+SUMMARY:[금성 역행 3/6] M&A 밸류에이션 확정·리브랜딩·고
+ 가 자산 매입 금지
+DESCRIPTION:■ 요약\n수성 역행(07/29~08/22) 동시 중첩! 2031년 
+ 여름은 딜 클로징을 피하고 9월 하순으로 넘길 것.\n\n■ 
+ 천문\n금성 역행 26°25' Leo → 10°02' Leo [43일]\n\n■ 절대 
+ 금지 (DON'T)\n- 기업 매각(M&A) 밸류에이션 확정\, 투자 유
+ 치 가격 협상 (제값을 못 받거나 상대의 자금 사정에 허
+ 수가 있음)\n- 브랜드 로고·UI/UX 전면 리브랜딩 런칭\, 고
+ 가 미술품·사치재·부동산 매입\n- 신규 핵심 동업자(Co-f
+ ounder) 영입\n\n■ 하면 대길 (DO)\n- 수익성 낮은 플랜·불
+ 량 거래처 정리\, 가격 탄력성 내부 테스트\n- 브랜드 디
+ 자인 시안 내부 연구 및 레거시 자산 재평가\n\n■ 날짜\n
+ 2031-07-20 ~ 2031-09-01\n\n■ 출처\n06_Electional_Auspicious_Blackout_2
+ 027_2036.md — §2.2 금성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:VenusRx-3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310729-20310822-a04a4f2a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310729
+DTEND;VALUE=DATE:20310823
+SUMMARY:[수성 역행 15/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2031-07-29 (26°25' Leo) ~ 2031-08-22
+  (14°18' Leo).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2031-07-26 ~ 2031
+ -08-25 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2031-08-25)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2031-07-29 ~ 2031-08-22\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-15
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310921-20310930-d2bcb83e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310921
+DTEND;VALUE=DATE:20311001
+SUMMARY:[권장] 딜 클로징 이월 목표 (2031년 9월 하순)
+DESCRIPTION:■ 요약\n2031년 여름에 피한 딜 클로징을 넘길 
+ 목표 구간. 같은 시기 슈퍼 길일(09-22~09-29\, 98점)과 겹친
+ 다.\n\n■ 날짜\n2031-09-21 ~ 2031-09-30\n원문 표기 「9월 하순
+ 」 → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Elec
+ tional_Auspicious_Blackout_2027_2036.md — §2.2 ③
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310922-20310929-ae61ce4c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310922
+DTEND;VALUE=DATE:20310930
+SUMMARY:[길일 98점] 대규모 전략적 제휴·글로벌 세일즈 확
+ 장·M&A 자문사(IB) 선임
+DESCRIPTION:■ 요약\n길일 스코어 98점.\n\n■ 천문\n09-24 수성
+  순행 카지미 + 목성(사수 21°) △ 출생 목성(양 20°32') + 
+ 금성(사자 19°) △ 출생 목성 (불의 그랜드 트라인 완성!)
+  + 태양 △ 출생 달·MC\n\n■ 최적 활용\n2031.09.24~26: 대규
+ 모 전략적 제휴\, 글로벌 세일즈 확장\, M&A 자문사(IB) 선
+ 임 최적일!\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다
+ 가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 
+ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·P
+ R 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서
+ 명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프
+ 로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2031-09-22 ~ 2031
+ -09-29\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 
+ §4 2031
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310924-20310924-ba55d0e0
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310924
+DTEND;VALUE=DATE:20310925
+SUMMARY:[길일 피크] 2031 전략적 제휴·IB 선임 (98점\, 수성 
+ 순행 카지미)
+DESCRIPTION:■ 요약\n2031 전략적 제휴·IB 선임 (98점\, 수성 
+ 순행 카지미) — 피크일.\n\n■ 절대 금지 (DON'T)\n- 완벽주
+ 의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소
+ 비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS
+  정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·
+ SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 
+ 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n
+ 2031-09-24\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md 
+ — §4 2031
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20310926-20310926-d12b8b35
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310926
+DTEND;VALUE=DATE:20310927
+SUMMARY:[길일 피크] 2031 전략적 제휴·IB 선임 (98점)
+DESCRIPTION:■ 요약\n2031 전략적 제휴·IB 선임 (98점) — 피크
+ 일.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이
+ 밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 대
+ 길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\,
+  핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대
+ 형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 
+ 배포 및 자본 증액 투입\n\n■ 날짜\n2031-09-26\n\n■ 출처\n0
+ 6_Electional_Auspicious_Blackout_2027_2036.md — §4 2031
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20311107-20311121-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20311107
+DTEND;VALUE=DATE:20311122
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2031-11-14.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2031-11-07 ~ 2031-11-21\n원문 표
+ 기 「식 당일 2031-11-14 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20311114-20311114-5077db7a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20311114
+DTEND;VALUE=DATE:20311115
+SUMMARY:[개기일식 21/45] 22°17' Sco (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기일식 @ 22°17' Sco.\n\n■ 식 통로\n2031
+ -11-07 ~ 2031-11-21 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2031-11-14\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-21
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20311119-20311209-d5eab535
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20311119
+DTEND;VALUE=DATE:20311210
+SUMMARY:[수성 역행 16/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2031-11-19 (16°00' Sag) ~ 2031-12-09
+  (29°51' Sco).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2031-11-16 ~ 2031
+ -12-12 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2031-12-12)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2031-11-19 ~ 2031-12-09\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-16
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320307-20320330-1d6185b2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320307
+DTEND;VALUE=DATE:20320331
+SUMMARY:[수성 역행 17/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2032-03-07 (02°21' Ari) ~ 2032-03-30
+  (19°03' Pis).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2032-03-04 ~ 2032
+ -04-02 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2032-04-02)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2032-03-07 ~ 2032-03-30\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-17
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320418-20320516-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320418
+DTEND;VALUE=DATE:20320517
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2032-04-25\, 2032-05-09.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2032-04-18 ~ 2032-05-16\n
+ 원문 표기 「식 당일 2032-04-25\, 2032-05-09 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320425-20320425-3a1ad40d
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320425
+DTEND;VALUE=DATE:20320426
+SUMMARY:[개기월식 22/45] 05°58' Sco (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기월식 @ 05°58' Sco.\n\n■ 식 통로\n2032
+ -04-18 ~ 2032-05-02 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2032-04-25\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-22
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320509-20320509-77399df3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320509
+DTEND;VALUE=DATE:20320510
+SUMMARY:[금환일식 23/45] 19°29' Tau (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n금환일식 @ 19°29' Tau.\n\n■ 식 통로\n2032
+ -05-02 ~ 2032-05-16 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2032-05-09\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-23
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320520-20320526-f8bc899b
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320520
+DTEND;VALUE=DATE:20320527
+SUMMARY:[길일 172 (10년 전체 1위!)점] ★★ 10년 최고 황제 길
+ 일: SaaS 매각 텀시트/본계약 서명·최대 자본 회수
+DESCRIPTION:■ 요약\n길일 스코어 172 (10년 전체 1위!)점.\n\n
+ ■ 천문\n2032-05-23: 수성 순행 카지미(02°26' Gem) ☌ 출생 
+ 달·MC + 목성(02°08' Aqu) △ 태양·수성·출생 달·출생 MC + 
+ 금성 ☌ 출생 달·MC\n\n■ 최적 활용\nSaaS 매각(M&A) 텀시트
+ /본계약 서명\, 최대 규모 자본 회수\, 평생의 중대 계약 
+ 1순위 날짜!\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다
+ 가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 
+ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·P
+ R 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서
+ 명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프
+ 로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2032-05-20 ~ 2032
+ -05-26\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 
+ §4 2032
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320523-20320523-f894248b
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320523
+DTEND;VALUE=DATE:20320524
+SUMMARY:[길일 피크] ★★ 10년 최고 황제 길일 (172점)
+DESCRIPTION:■ 요약\n★★ 10년 최고 황제 길일 (172점) — 피
+ 크일.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타
+ 이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 
+ 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발
+ 표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\,
+  대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕
+ 션 배포 및 자본 증액 투입\n\n■ 날짜\n2032-05-23\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 2032
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20320710-20320803-2bc32c53
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320710
+DTEND;VALUE=DATE:20320804
+SUMMARY:[수성 역행 18/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2032-07-10 (07°33' Leo) ~ 2032-08-03
+  (26°49' Can).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2032-07-07 ~ 2032
+ -08-06 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2032-08-06)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2032-07-10 ~ 2032-08-03\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-18
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321011-20321025-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321011
+DTEND;VALUE=DATE:20321026
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2032-10-18.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2032-10-11 ~ 2032-10-25\n원문 표
+ 기 「식 당일 2032-10-18 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321018-20321018-118c6745
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321018
+DTEND;VALUE=DATE:20321019
+SUMMARY:[개기월식 24/45] 25°57' Ari (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기월식 @ 25°57' Ari.\n\n■ 식 통로\n2032
+ -10-11 ~ 2032-10-25 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2032-10-18\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-24
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321027-20321110-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321027
+DTEND;VALUE=DATE:20321111
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2032-11-03.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2032-10-27 ~ 2032-11-10\n원문 표
+ 기 「식 당일 2032-11-03 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321102-20321122-35fe4a9f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321102
+DTEND;VALUE=DATE:20321123
+SUMMARY:[수성 역행 19/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2032-11-02 (00°12' Sag) ~ 2032-11-22
+  (14°10' Sco).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2032-10-30 ~ 2032
+ -11-25 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2032-11-25)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2032-11-02 ~ 2032-11-22\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-19
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321103-20321103-5f7aa052
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321103
+DTEND;VALUE=DATE:20321104
+SUMMARY:[부분일식 25/45] 11°21' Sco (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n부분일식 @ 11°21' Sco.\n\n■ 식 통로\n2032
+ -10-27 ~ 2032-11-10 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2032-11-03\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-25
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321210-20321213-7693deb4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321210
+DTEND;VALUE=DATE:20321214
+SUMMARY:[길일 109점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 109점.\n\n■ 천문\n물병자
+ 리 목성·금성 동반 △ 출생 달·MC\n\n■ 최적 활용\n2032-05
+ -20 ~ 05-26은 10년 중 단연 최고의 황제 길일(172점)! SaaS 매
+ 각(M&A) 텀시트/본계약 서명\, 최대 규모 자본 회수\, 평생
+ 의 중대 계약 1순위 날짜!\n\n■ 절대 금지 (DON'T)\n- 완벽
+ 주의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 
+ 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, S
+ aaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시
+ 트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신
+ 규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날
+ 짜\n2032-12-10 ~ 2032-12-13\n\n■ 출처\n06_Electional_Auspicious_Black
+ out_2027_2036.md — §4 2032
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321210-20321210-8369932c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321210
+DTEND;VALUE=DATE:20321211
+SUMMARY:[길일 피크] 2032 슈퍼 길일 (109점)
+DESCRIPTION:■ 요약\n2032 슈퍼 길일 (109점) — 피크일.\n\n■ 
+ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\
+ , 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법
+ 인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 
+ 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라
+ 이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자
+ 본 증액 투입\n\n■ 날짜\n2032-12-10\n\n■ 출처\n06_Electional_A
+ uspicious_Blackout_2027_2036.md — §4 2032
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20321212-20321212-8369932c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321212
+DTEND;VALUE=DATE:20321213
+SUMMARY:[길일 피크] 2032 슈퍼 길일 (109점)
+DESCRIPTION:■ 요약\n2032 슈퍼 길일 (109점) — 피크일.\n\n■ 
+ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\
+ , 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법
+ 인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 
+ 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라
+ 이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자
+ 본 증액 투입\n\n■ 날짜\n2032-12-12\n\n■ 출처\n06_Electional_A
+ uspicious_Blackout_2027_2036.md — §4 2032
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330113-20330113-b8e89e84
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330113
+DTEND;VALUE=DATE:20330114
+SUMMARY:[길일 67점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 67점.\n\n■ 천문\n수성 순
+ 행 카지미 + 태양 △ 팔로알토 MC\n\n■ 최적 활용\n2033.02.0
+ 2~04: 메가 Exit 최종 클로징 및 주식 대고점 현금화 완료(0
+ 2/18 수성 역행 전 끝낼 것!). / 2033.12.23~24: 방어 자산 리밸
+ 런싱·법인 구조 정비.\n\n■ 절대 금지 (DON'T)\n- 완벽주의
+ 로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비
+ 하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 
+ 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·S
+ PA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 
+ 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n
+ 2033-01-13\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md 
+ — §4 2033
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330202-20330204-884fece7
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330202
+DTEND;VALUE=DATE:20330205
+SUMMARY:[길일 67+점] 메가 Exit 최종 클로징·주식 대고점 현
+ 금화 완료 (데드라인 02-10)
+DESCRIPTION:■ 요약\n길일 스코어 67+점.\n\n■ 천문\n태양-목
+ 성 카지미 합(14° Aqu) + 목성 ☌ 명왕성(02/04)\n\n■ 최적 
+ 활용\n2033.02.02~04: 메가 Exit 최종 클로징 및 주식 대고점 
+ 현금화 완료 (02/18 수성 역행 전 끝낼 것!).\n\n■ 절대 금
+ 지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사소
+ 한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설
+ 립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 
+ 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이즈 
+ 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 증
+ 액 투입\n\n■ 날짜\n2033-02-02 ~ 2033-02-04\n\n■ 출처\n06_Electi
+ onal_Auspicious_Blackout_2027_2036.md — §4 2033
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330210-20330210-02012605
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330210
+DTEND;VALUE=DATE:20330211
+SUMMARY:[데드라인] 1차 메가 Exit 클로징 완료 (2033-02-10 이전
+ )
+DESCRIPTION:■ 요약\n2033-02-18 수성 역행\, 2033-02-27 금성 역행
+  시작 전 모든 법적 서명·클로징 완료.\n\n■ 날짜\n2033-02
+ -10\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §2.
+ 2 ④ / §4 2033
+CATEGORIES:신호:위험,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330218-20330313-7165ea45
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330218
+DTEND;VALUE=DATE:20330314
+SUMMARY:[수성 역행 20/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2033-02-18 (15°30' Pis) ~ 2033-03-13
+  (01°02' Pis).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2033-02-15 ~ 2033
+ -03-16 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2033-03-16)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2033-02-18 ~ 2033-03-13\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-20
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330227-20330410-63312583
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330227
+DTEND;VALUE=DATE:20330411
+SUMMARY:[금성 역행 4/6] M&A 밸류에이션 확정·리브랜딩·고
+ 가 자산 매입 금지
+DESCRIPTION:■ 요약\n중요: 1차 메가 Exit 클로징을 왜 2033년 2
+ 월 10일 이전에 끝내야 하는지 보여주는 결정적 근거!\n\n
+ ■ 천문\n금성 역행 08°31' Aries → 22°22' Pisces [42일]\n\n■ 
+ 절대 금지 (DON'T)\n- 기업 매각(M&A) 밸류에이션 확정\, 투
+ 자 유치 가격 협상 (제값을 못 받거나 상대의 자금 사정
+ 에 허수가 있음)\n- 브랜드 로고·UI/UX 전면 리브랜딩 런
+ 칭\, 고가 미술품·사치재·부동산 매입\n- 신규 핵심 동
+ 업자(Co-founder) 영입\n\n■ 하면 대길 (DO)\n- 수익성 낮은 
+ 플랜·불량 거래처 정리\, 가격 탄력성 내부 테스트\n- 브
+ 랜드 디자인 시안 내부 연구 및 레거시 자산 재평가\n\n
+ ■ 날짜\n2033-02-27 ~ 2033-04-10\n\n■ 출처\n06_Electional_Auspiciou
+ s_Blackout_2027_2036.md — §2.2 금성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:VenusRx-4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330323-20330506-85eb503f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330323
+DTEND;VALUE=DATE:20330507
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (3회)
+DESCRIPTION:■ 요약\n식 당일: 2033-03-30\, 2033-04-14\, 2033-04-29.\n
+ \n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결
+ 정 (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 
+ 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위
+ 험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈
+ 팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 
+ 불필요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2033-03
+ -23 ~ 2033-05-06\n원문 표기 「식 당일 2033-03-30\, 2033-04-14\, 20
+ 33-04-29 전후 ±7일 (겹치는 통로 병합)」 → 문맥상 가장 
+ 가까운 날짜로 환산\n\n■ 출처\n06_Electional_Auspicious_Blackou
+ t_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330330-20330330-602bd64e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330330
+DTEND;VALUE=DATE:20330331
+SUMMARY:[개기일식 26/45] 10°21' Ari (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기일식 @ 10°21' Ari.\n\n■ 식 통로\n2033
+ -03-23 ~ 2033-04-06 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2033-03-30\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-26
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330414-20330414-97a8c51a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330414
+DTEND;VALUE=DATE:20330415
+SUMMARY:[개기월식 27/45] 25°09' Lib (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기월식 @ 25°09' Lib.\n\n■ 식 통로\n2033
+ -04-07 ~ 2033-04-21 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2033-04-14\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-27
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330429-20330429-cfa36d17
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330429
+DTEND;VALUE=DATE:20330430
+SUMMARY:[일식 28/45] 09°07' Tau (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 09°07' Tau.\n\n■ 식 통로\n2033-04-22
+  ~ 2033-05-06 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2033-04-29\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-28
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330526-20330801-acc75165
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330526
+DTEND;VALUE=DATE:20330802
+SUMMARY:[화성 역행 4/5] 공격적 확장·소송·수술·무리한 마
+ 케팅 금지
+DESCRIPTION:■ 요약\n팔로알토 2하우스(재물) ↔ 1하우스 왕
+ 복. 매각 이후 자본 보전 모드.\n\n■ 천문\n화성 역행 12°
+ 30' Capricorn → 29°48' Sagittarius [66.6일]\n\n■ 절대 금지 (DON'
+ T)\n- 선제적 소송 제기\, 경쟁사와의 가격 출혈 전쟁\, 공
+ 격적 대규모 마케팅 집행 (화성 역행기에 먼저 전쟁을 
+ 건 쪽이 반드시 패배한다는 것이 고전 호라리·택일의 
+ 철칙)\n- 무리한 레버리지 베팅\, 비응급 외과 수술\, 위
+ 험 스포츠\n\n■ 하면 대길 (DO)\n- 시스템 부하 테스트(Stre
+ ss Test)\, 방어적 보안 패치\, 비용 구조 다이어트\n- 기존 
+ 제품의 성능 최적화(Latency 단축) 및 체력 회복 루틴\n\n■
+  날짜\n2033-05-26 ~ 2033-08-01\n\n■ 출처\n06_Electional_Auspicious_B
+ lackout_2027_2036.md — §2.1 화성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MarsRx-4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330621-20330715-5ac5706f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330621
+DTEND;VALUE=DATE:20330716
+SUMMARY:[수성 역행 21/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2033-06-21 (17°56' Can) ~ 2033-07-15
+  (08°32' Can).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2033-06-18 ~ 2033
+ -07-18 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2033-07-18)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2033-06-21 ~ 2033-07-15\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-21
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330916-20331030-85eb503f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330916
+DTEND;VALUE=DATE:20331031
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (3회)
+DESCRIPTION:■ 요약\n식 당일: 2033-09-23\, 2033-10-08\, 2033-10-23.\n
+ \n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결
+ 정 (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 
+ 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위
+ 험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈
+ 팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 
+ 불필요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2033-09
+ -16 ~ 2033-10-30\n원문 표기 「식 당일 2033-09-23\, 2033-10-08\, 20
+ 33-10-23 전후 ±7일 (겹치는 통로 병합)」 → 문맥상 가장 
+ 가까운 날짜로 환산\n\n■ 출처\n06_Electional_Auspicious_Blackou
+ t_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20330923-20330923-ac1d62e6
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330923
+DTEND;VALUE=DATE:20330924
+SUMMARY:[일식 29/45] 00°51' Lib (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 00°51' Lib.\n\n■ 식 통로\n2033-09-16
+  ~ 2033-09-30 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2033-09-23\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-29
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20331008-20331008-fa5f3b87
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20331008
+DTEND;VALUE=DATE:20331009
+SUMMARY:[개기월식 30/45] 15°29' Ari (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기월식 @ 15°29' Ari.\n\n■ 식 통로\n2033
+ -10-01 ~ 2033-10-15 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2033-10-08\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-30
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20331016-20331106-a1cab640
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20331016
+DTEND;VALUE=DATE:20331107
+SUMMARY:[수성 역행 22/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2033-10-16 (14°13' Sco) ~ 2033-11-06
+  (28°29' Lib).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2033-10-13 ~ 2033
+ -11-09 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2033-11-09)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2033-10-16 ~ 2033-11-06\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-22
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20331023-20331023-2f4c246e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20331023
+DTEND;VALUE=DATE:20331024
+SUMMARY:[일식 31/45] 00°12' Sco (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 00°12' Sco.\n\n■ 식 통로\n2033-10-16
+  ~ 2033-10-30 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2033-10-23\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-31
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20331223-20331226-a6de56c6
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20331223
+DTEND;VALUE=DATE:20331227
+SUMMARY:[길일 103점] 방어 자산 리밸런싱·법인 구조 정비
+DESCRIPTION:■ 요약\n길일 스코어 103점.\n\n■ 천문\n12-24 수
+ 성 순행 카지미 + 태양·수성 * 목성\n\n■ 최적 활용\n2033.
+ 12.23~24: 방어 자산 리밸런싱·법인 구조 정비.\n\n■ 절대 
+ 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사
+ 소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 
+ 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인
+ 상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이
+ 즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 
+ 증액 투입\n\n■ 날짜\n2033-12-23 ~ 2033-12-26\n\n■ 출처\n06_Ele
+ ctional_Auspicious_Blackout_2027_2036.md — §4 2033
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20331224-20331224-a6023f75
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20331224
+DTEND;VALUE=DATE:20331225
+SUMMARY:[길일 피크] 2033 방어 자산 리밸런싱·법인 구조 정
+ 비 (103점)
+DESCRIPTION:■ 요약\n2033 방어 자산 리밸런싱·법인 구조 정
+ 비 (103점) — 피크일.\n\n■ 절대 금지 (DON'T)\n- 완벽주의
+ 로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비
+ 하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 
+ 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·S
+ PA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 
+ 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n
+ 2033-12-24\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md 
+ — §4 2033
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340103-20340103-b8e89e84
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340103
+DTEND;VALUE=DATE:20340104
+SUMMARY:[길일 67점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 67점.\n\n■ 천문\n01-03 금성
+  순행 카지미\n\n■ 최적 활용\n제2차 토성 회귀 해의 안
+ 정적 자산 재배치\, R&D 특허 출원\, 하반기 공격 전환 사
+ 전 준비(08-04).\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루
+ 다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n
+ ■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런
+ 칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계
+ 약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전
+ 략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2034-01-03
+ \n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 203
+ 4
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340122-20340122-b8e89e84
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340122
+DTEND;VALUE=DATE:20340123
+SUMMARY:[길일 67점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 67점.\n\n■ 천문\n원문에 
+ 이 날짜의 천문 근거 별도 미기재\n\n■ 최적 활용\n제2차
+  토성 회귀 해의 안정적 자산 재배치\, R&D 특허 출원\, 하
+ 반기 공격 전환 사전 준비(08-04).\n\n■ 절대 금지 (DON'T)\n-
+  완벽주의로 미루다가 타이밍 놓치기\, 사소한 잡무로 
+ 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등
+ 기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 
+ 텀시트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\
+ n- 신규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n
+ ■ 날짜\n2034-01-22\n\n■ 출처\n06_Electional_Auspicious_Blackout_20
+ 27_2036.md — §4 2034
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340202-20340223-c8fb8c54
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340202
+DTEND;VALUE=DATE:20340224
+SUMMARY:[수성 역행 23/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2034-02-02 (29°06' Aqu) ~ 2034-02-23
+  (13°48' Aqu — 태양 역행 관통!).\n\n■ 블랙아웃 버퍼 (실
+ 무 팁)\n2034-01-30 ~ 2034-02-26 — 시작 3일 전부터 종료 3일 
+ 뒤까지 계약·배포 금지. 정지(Station) 전후 ±2일도 흉일 
+ 판정.\n\n■ 서명 재개\n순행 전환 3일 후(2034-02-26)부터 서
+ 명.\n\n■ 절대 금지 (DON'T)\n- 신규 법인 설립\, M&A 본계약
+ ·텀시트 최종 서명\n- SaaS 메이저 버전(v1.0\, v2.0) 신규 런
+ 칭 및 과금체계 전격 개편\n- 퀀트 실전 프로덕션 코드 
+ 대규모 수정·배포 (숨은 엣지케이스 버그 필발)\n- 고가 
+ 장비·서버·차량·부동산 신규 매매 계약\n\n■ 하면 대
+ 길 (DO)\n- 리팩토링\, 기술 부채 청산\, 보안 감사(Audit)\, 
+ 백테스트 검증\n- 과거 이탈 고객 재접촉\, 기존 투자자·
+ 지인 안부 미팅\n- 계약서 초안 검토·실사(Due Diligence) 오
+ 류 색출 (서명은 순행 전환 3일 후!)\n\n■ 날짜\n2034-02-02 ~
+  2034-02-23\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md 
+ — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-23
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340310-20340311-859789ef
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340310
+DTEND;VALUE=DATE:20340312
+SUMMARY:[길일 64점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 64점.\n\n■ 천문\n03-10 태양
+ -목성 카지미 합\n\n■ 최적 활용\n제2차 토성 회귀 해의 
+ 안정적 자산 재배치\, R&D 특허 출원\, 하반기 공격 전환 
+ 사전 준비(08-04).\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미
+ 루다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\
+ n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런
+ 칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계
+ 약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전
+ 략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2034-03-10
+  ~ 2034-03-11\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.m
+ d — §4 2034
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340313-20340410-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340313
+DTEND;VALUE=DATE:20340411
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2034-03-20\, 2034-04-03.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2034-03-13 ~ 2034-04-10\n
+ 원문 표기 「식 당일 2034-03-20\, 2034-04-03 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340320-20340320-53c99051
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340320
+DTEND;VALUE=DATE:20340321
+SUMMARY:[개기일식 32/45] 29°52' Pis (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n개기일식 @ 29°52' Pis.\n\n■ 식 통로\n2034
+ -03-13 ~ 2034-03-27 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2034-03-20\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-32
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340403-20340403-b81a3827
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340403
+DTEND;VALUE=DATE:20340404
+SUMMARY:[반영월식 33/45] 14°06' Lib (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n반영월식 @ 14°06' Lib.\n\n■ 식 통로\n2034
+ -03-27 ~ 2034-04-10 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2034-04-03\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-33
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340426-20340426-50d0dce4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340426
+DTEND;VALUE=DATE:20340427
+SUMMARY:[길일 69점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 69점.\n\n■ 천문\n04-26 금성
+  ☌ 출생 달·MC\n\n■ 최적 활용\n제2차 토성 회귀 해의 안
+ 정적 자산 재배치\, R&D 특허 출원\, 하반기 공격 전환 사
+ 전 준비(08-04).\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루
+ 다가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n
+ ■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런
+ 칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계
+ 약 서명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전
+ 략 프로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2034-04-26
+ \n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §4 203
+ 4
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340602-20340626-153320ab
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340602
+DTEND;VALUE=DATE:20340627
+SUMMARY:[수성 역행 24/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2034-06-02 (27°55' Gem) ~ 2034-06-26
+  (19°17' Gem).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2034-05-30 ~ 2034
+ -06-29 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2034-06-29)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2034-06-02 ~ 2034-06-26\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-24
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340804-20340804-c6399f6c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340804
+DTEND;VALUE=DATE:20340805
+SUMMARY:[길일 69점] 하반기 공격 전환 사전 준비
+DESCRIPTION:■ 요약\n길일 스코어 69점.\n\n■ 천문\n08-04 수성
+  순행 카지미 + 태양 △ 목성\n\n■ 최적 활용\n제2차 토성
+  회귀 해의 안정적 자산 재배치\, R&D 특허 출원\, 하반기 
+ 공격 전환 사전 준비(08-04).\n\n■ 절대 금지 (DON'T)\n- 완벽
+ 주의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 
+ 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, S
+ aaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시
+ 트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신
+ 규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날
+ 짜\n2034-08-04\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §4 2034
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340905-20340919-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340905
+DTEND;VALUE=DATE:20340920
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2034-09-12.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2034-09-05 ~ 2034-09-19\n원문 표
+ 기 「식 당일 2034-09-12 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340912-20340912-77ed6712
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340912
+DTEND;VALUE=DATE:20340913
+SUMMARY:[금환일식 34/45] 19°59' Vir — 팔로알토 MC 합! (전후 
+ ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n금환일식 @ 19°59' Vir — 팔로알토 MC 합!
+ .\n\n■ 식 통로\n2034-09-05 ~ 2034-09-19 (식 당일 전후 ±7일)\n\
+ n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정
+  (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2034-09-12\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-34
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340921-20341005-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340921
+DTEND;VALUE=DATE:20341006
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2034-09-28.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2034-09-21 ~ 2034-10-05\n원문 표
+ 기 「식 당일 2034-09-28 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340928-20340928-c66e50de
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340928
+DTEND;VALUE=DATE:20340929
+SUMMARY:[반영월식 35/45] 05°04' Ari (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n반영월식 @ 05°04' Ari.\n\n■ 식 통로\n2034
+ -09-21 ~ 2034-10-05 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2034-09-28\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-35
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340930-20341111-e1d71ebd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340930
+DTEND;VALUE=DATE:20341112
+SUMMARY:[금성 역행 5/6] M&A 밸류에이션 확정·리브랜딩·고
+ 가 자산 매입 금지
+DESCRIPTION:■ 요약\n수성 역행(09/30~10/21)과 정확히 같은 날 
+ 시작! 2034년 10월은 모든 신규 계약 동결.\n\n■ 천문\n금
+ 성 역행 06°07' Scorpio → 20°28' Libra [41.8일]\n\n■ 절대 금
+ 지 (DON'T)\n- 기업 매각(M&A) 밸류에이션 확정\, 투자 유치 
+ 가격 협상 (제값을 못 받거나 상대의 자금 사정에 허수
+ 가 있음)\n- 브랜드 로고·UI/UX 전면 리브랜딩 런칭\, 고가
+  미술품·사치재·부동산 매입\n- 신규 핵심 동업자(Co-foun
+ der) 영입\n\n■ 하면 대길 (DO)\n- 수익성 낮은 플랜·불량 
+ 거래처 정리\, 가격 탄력성 내부 테스트\n- 브랜드 디자
+ 인 시안 내부 연구 및 레거시 자산 재평가\n\n■ 날짜\n203
+ 4-09-30 ~ 2034-11-11\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027
+ _2036.md — §2.2 금성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:VenusRx-5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20340930-20341021-e3753fb2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340930
+DTEND;VALUE=DATE:20341022
+SUMMARY:[수성 역행 25/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2034-09-30 (28°07' Lib) ~ 2034-10-21
+  (12°43' Lib).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2034-09-27 ~ 2034
+ -10-24 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2034-10-24)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2034-09-30 ~ 2034-10-21\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-25
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20341001-20341031-54c307c8
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20341001
+DTEND;VALUE=DATE:20341101
+SUMMARY:[동결] 2034년 10월 모든 신규 계약 동결
+DESCRIPTION:■ 요약\n금성 역행(09-30~11-11)과 수성 역행(09-30~1
+ 0-21)이 같은 날 시작.\n\n■ 날짜\n2034-10-01 ~ 2034-10-31\n\n■ 
+ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §2.2 ⑤
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350117-20350207-e5cface4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350117
+DTEND;VALUE=DATE:20350208
+SUMMARY:[수성 역행 26/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2035-01-17 (12°56' Aqu) ~ 2035-02-07
+  (27°02' Cap).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2035-01-14 ~ 2035
+ -02-10 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2035-02-10)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2035-01-17 ~ 2035-02-07\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-26
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350215-20350316-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350215
+DTEND;VALUE=DATE:20350317
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2035-02-22\, 2035-03-09.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2035-02-15 ~ 2035-03-16\n
+ 원문 표기 「식 당일 2035-02-22\, 2035-03-09 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350222-20350222-a2495463
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350222
+DTEND;VALUE=DATE:20350223
+SUMMARY:[반영월식 36/45] 03°33' Vir (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n반영월식 @ 03°33' Vir.\n\n■ 식 통로\n2035
+ -02-15 ~ 2035-03-01 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2035-02-22\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-36
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350309-20350309-0501cffa
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350309
+DTEND;VALUE=DATE:20350310
+SUMMARY:[금환일식 37/45] 19°12' Pis (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n금환일식 @ 19°12' Pis.\n\n■ 식 통로\n2035
+ -03-02 ~ 2035-03-16 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2035-03-09\n\n■ 출처\n06_Electio
+ nal_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-37
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350317-20350319-bfd3af07
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350317
+DTEND;VALUE=DATE:20350320
+SUMMARY:[길일 74점] 2차 사업 지분 매각·프리미엄 브랜드 
+ 결실·투자 수익 실현
+DESCRIPTION:■ 요약\n길일 스코어 74점.\n\n■ 천문\n목성 ☌ 
+ 출생 목성(제5차 목성 회귀!) + 금성 ☌ 출생 태양(19°48' A
+ qu)\n\n■ 최적 활용\n2035.03.17~19 & 04.16~18: 2차 사업 지분 매
+ 각\, 프리미엄 브랜드 결실\, 투자 수익 실현.\n\n■ 절대 
+ 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사
+ 소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 
+ 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인
+ 상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이
+ 즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 
+ 증액 투입\n\n■ 날짜\n2035-03-17 ~ 2035-03-19\n\n■ 출처\n06_Ele
+ ctional_Auspicious_Blackout_2027_2036.md — §4 2035
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350416-20350418-9d2761ff
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350416
+DTEND;VALUE=DATE:20350419
+SUMMARY:[길일 67점] 2차 사업 지분 매각·투자 수익 실현
+DESCRIPTION:■ 요약\n길일 스코어 67점.\n\n■ 천문\n태양-목
+ 성 카지미 합(26° Ari)\n\n■ 최적 활용\n2035.03.17~19 & 04.16~18
+ : 2차 사업 지분 매각\, 프리미엄 브랜드 결실\, 투자 수
+ 익 실현.\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 
+ 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하
+ 면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 
+ 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서
+ 명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프
+ 로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2035-04-16 ~ 2035
+ -04-18\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 
+ §4 2035
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350513-20350606-5b13d67b
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350513
+DTEND;VALUE=DATE:20350607
+SUMMARY:[수성 역행 27/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2035-05-13 (07°58' Gem) ~ 2035-06-06
+  (29°19' Tau).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2035-05-10 ~ 2035
+ -06-09 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2035-06-09)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2035-05-13 ~ 2035-06-06\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-27
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350808-20350811-d923cfc0
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350808
+DTEND;VALUE=DATE:20350812
+SUMMARY:[길일 91점] ⚠ 대폭풍 진입 전 모든 위험자산 현금
+ 화 완료 데드라인
+DESCRIPTION:■ 요약\n길일 스코어 91점.\n\n■ 천문\n08-11 금성
+  순행 카지미(18° Leo) △ 출생 목성\n\n■ 최적 활용\n2035.0
+ 8.08~11: 2035~2036 대폭풍 진입 전 모든 위험자산 현금화 완
+ 료 데드라인! (08-15 화성 역행 직전 최종 청산용)\n\n■ 절
+ 대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 
+ 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법
+ 인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 
+ 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라
+ 이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자
+ 본 증액 투입\n\n■ 날짜\n2035-08-08 ~ 2035-08-11\n\n■ 출처\n06
+ _Electional_Auspicious_Blackout_2027_2036.md — §4 2035
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350811-20350811-32551d30
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350811
+DTEND;VALUE=DATE:20350812
+SUMMARY:[길일 피크] 2035 위험자산 최종 청산 (91점\, 08-15 화
+ 성 역행 직전)
+DESCRIPTION:■ 요약\n2035 위험자산 최종 청산 (91점\, 08-15 화
+ 성 역행 직전) — 피크일.\n\n■ 절대 금지 (DON'T)\n- 완벽
+ 주의로 미루다가 타이밍 놓치기\, 사소한 잡무로 하루 
+ 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·정관 등기\, S
+ aaS 정식 런칭·PR 발표\, 핵심 가격 인상 공지\n- M&A 텀시
+ 트·SPA 본계약 서명\, 대형 엔터프라이즈 계약 체결\n- 신
+ 규 퀀트 전략 프로덕션 배포 및 자본 증액 투입\n\n■ 날
+ 짜\n2035-08-11\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §4 2035
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350812-20350909-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350812
+DTEND;VALUE=DATE:20350910
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2035-08-19\, 2035-09-02.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2035-08-12 ~ 2035-09-09\n
+ 원문 표기 「식 당일 2035-08-19\, 2035-09-02 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350815-20351015-d302dcf0
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350815
+DTEND;VALUE=DATE:20351016
+SUMMARY:[화성 역행 5/5] 공격적 확장·소송·수술·무리한 마
+ 케팅 금지
+DESCRIPTION:■ 요약\n출생 7하우스(파트너·대외계약) 역행. 
+ 분쟁·소송 개시 엄금.\n\n■ 천문\n화성 역행 28°26' Pisces 
+ → 17°45' Pisces [60.9일]\n\n■ 절대 금지 (DON'T)\n- 선제적 소
+ 송 제기\, 경쟁사와의 가격 출혈 전쟁\, 공격적 대규모 
+ 마케팅 집행 (화성 역행기에 먼저 전쟁을 건 쪽이 반드
+ 시 패배한다는 것이 고전 호라리·택일의 철칙)\n- 무리
+ 한 레버리지 베팅\, 비응급 외과 수술\, 위험 스포츠\n\n
+ ■ 하면 대길 (DO)\n- 시스템 부하 테스트(Stress Test)\, 방어
+ 적 보안 패치\, 비용 구조 다이어트\n- 기존 제품의 성능 
+ 최적화(Latency 단축) 및 체력 회복 루틴\n\n■ 날짜\n2035-08-
+ 15 ~ 2035-10-15\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §2.1 화성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MarsRx-5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350819-20350819-941930a3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350819
+DTEND;VALUE=DATE:20350820
+SUMMARY:[부분월식 38/45] 25°55' Aqu (전후 ±7일 중대 결정 보
+ 류)
+DESCRIPTION:■ 요약\n부분월식 @ 25°55' Aqu.\n\n■ 식 통로\n2035
+ -08-12 ~ 2035-08-26 (식 당일 전후 ±7일)\n\n■ 의료\n보름달·
+ 월식 전후 ±7일은 비응급 수술·시술 절대 회피 (RC05).\n\n
+ ■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 
+ (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변
+ 수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 
+ 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 
+ 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필
+ 요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2035-08-19\n\
+ n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·
+ 월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-38
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350902-20350902-4f7616b4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350902
+DTEND;VALUE=DATE:20350903
+SUMMARY:[개기일식 39/45] 09°28' Vir — 출생 ASC 합! (전후 ±7일
+  중대 결정 보류)
+DESCRIPTION:■ 요약\n개기일식 @ 09°28' Vir — 출생 ASC 합!.\n\n
+ ■ 식 통로\n2035-08-26 ~ 2035-09-09 (식 당일 전후 ±7일)\n\n■ 
+ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식
+  기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가
+  폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 
+ 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(
+ 퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 
+ 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2035-09-02\n\n■ 
+ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-39
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20350913-20351005-5be59dde
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350913
+DTEND;VALUE=DATE:20351006
+SUMMARY:[수성 역행 28/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2035-09-13 (11°37' Lib) ~ 2035-10-05
+  (26°47' Vir).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2035-09-10 ~ 2035
+ -10-08 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2035-10-08)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2035-09-13 ~ 2035-10-05\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-28
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360101-20360121-019a2213
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360122
+SUMMARY:[수성 역행 29/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2036-01-01 (26°56' Cap) ~ 2036-01-21
+  (10°45' Cap).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2035-12-29 ~ 2036
+ -01-24 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2036-01-24)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2036-01-01 ~ 2036-01-21\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-29
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360121-20360218-498ce32e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360121
+DTEND;VALUE=DATE:20360219
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (2회)
+DESCRIPTION:■ 요약\n식 당일: 2036-01-28\, 2036-02-11.\n\n■ 절대 
+ 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결정 (식 기간
+ 에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로
+ 됨)\n- 대규모 자금 집행\, 비응급 수술\, 위험 지역 이동\
+ n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 
+ 시스템 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계
+ 와 프로젝트 손절(Release)\n\n■ 날짜\n2036-01-21 ~ 2036-02-18\n
+ 원문 표기 「식 당일 2036-01-28\, 2036-02-11 전후 ±7일 (겹치
+ 는 통로 병합)」 → 문맥상 가장 가까운 날짜로 환산\n\n
+ ■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — §1 ④ / 
+ §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360128-20360128-9fb976b7
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360128
+DTEND;VALUE=DATE:20360129
+SUMMARY:[일식 40/45] 08°03' Aqu (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 08°03' Aqu.\n\n■ 식 통로\n2036-01-21
+  ~ 2036-02-04 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2036-01-28\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-40
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360211-20360211-4f27ce03
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360211
+DTEND;VALUE=DATE:20360212
+SUMMARY:[개기월식 41/45] 22°45' Leo — 태양 충! (전후 ±7일 중
+ 대 결정 보류)
+DESCRIPTION:■ 요약\n개기월식 @ 22°45' Leo — 태양 충!.\n\n■ 
+ 식 통로\n2036-02-04 ~ 2036-02-18 (식 당일 전후 ±7일)\n\n■ 의
+ 료\n보름달·월식 전후 ±7일은 비응급 수술·시술 절대 
+ 회피 (RC05).\n\n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의
+  즉흥적 결정 (식 기간에는 정보가 가려져 있어 3~6개월 
+ 뒤 숨겨진 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 
+ 수술\, 위험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패
+ 닉/오버슈팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상
+ ·휴식\, 불필요한 관계와 프로젝트 손절(Release)\n\n■ 날
+ 짜\n2036-02-11\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-41
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360220-20360305-3ab9e10f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360220
+DTEND;VALUE=DATE:20360306
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (1회)
+DESCRIPTION:■ 요약\n식 당일: 2036-02-27.\n\n■ 절대 금지 (DON'T
+ )\n- 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보
+ 가 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대
+ 규모 자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하
+ 면 대길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 
+ 자동 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로
+ 젝트 손절(Release)\n\n■ 날짜\n2036-02-20 ~ 2036-03-05\n원문 표
+ 기 「식 당일 2036-02-27 전후 ±7일 (겹치는 통로 병합)」 
+ → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n06_Election
+ al_Auspicious_Blackout_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360227-20360227-f201e8eb
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360227
+DTEND;VALUE=DATE:20360228
+SUMMARY:[일식 42/45] 08°10' Pis (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 08°10' Pis.\n\n■ 식 통로\n2036-02-20
+  ~ 2036-03-05 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2036-02-27\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-42
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360407-20360412-ea216be5
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360407
+DTEND;VALUE=DATE:20360413
+SUMMARY:[길일 94점] 연도 슈퍼 길일 (최적 활용: 연간 항목 
+ 참고)
+DESCRIPTION:■ 요약\n길일 스코어 94점.\n\n■ 천문\n태양 ☌ 
+ 출생 목성 + 목성 △ 팔로알토 MC + 금성 ☌ 출생 달·MC\n\n
+ ■ 최적 활용\n2036.09.25 & 10.22: 용광로 종료 직후\, 인생 
+ 제2막 홀딩스 출범 및 차세대 10년 대세장 포트폴리오 공
+ 식 런칭일!\n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다
+ 가 타이밍 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 
+ 하면 대길 (DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·P
+ R 발표\, 핵심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서
+ 명\, 대형 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프
+ 로덕션 배포 및 자본 증액 투입\n\n■ 날짜\n2036-04-07 ~ 2036
+ -04-12\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md — 
+ §4 2036
+CATEGORIES:신호:기회,영역:택일,단위:구간,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360408-20360408-b69bc9c2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360408
+DTEND;VALUE=DATE:20360409
+SUMMARY:[길일 피크] 2036 길일 (94점)
+DESCRIPTION:■ 요약\n2036 길일 (94점) — 피크일.\n\n■ 절대 
+ 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사
+ 소한 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 
+ 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인
+ 상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이
+ 즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 
+ 증액 투입\n\n■ 날짜\n2036-04-08\n\n■ 출처\n06_Electional_Auspi
+ cious_Blackout_2027_2036.md — §4 2036
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360423-20360517-7c924404
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360423
+DTEND;VALUE=DATE:20360518
+SUMMARY:[수성 역행 30/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2036-04-23 (18°37' Tau) ~ 2036-05-17
+  (09°03' Tau).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2036-04-20 ~ 2036
+ -05-20 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2036-05-20)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2036-04-23 ~ 2036-05-17\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-30
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360508-20360620-9f7620ee
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360508
+DTEND;VALUE=DATE:20360621
+SUMMARY:[금성 역행 6/6] M&A 밸류에이션 확정·리브랜딩·고
+ 가 자산 매입 금지
+DESCRIPTION:■ 요약\n출생 10하우스 역행 (04/23~05/17 수성 역
+ 행과 연쇄).\n\n■ 천문\n금성 역행 17°31' Gemini → 01°02' Ge
+ mini [42.9일]\n\n■ 절대 금지 (DON'T)\n- 기업 매각(M&A) 밸류
+ 에이션 확정\, 투자 유치 가격 협상 (제값을 못 받거나 
+ 상대의 자금 사정에 허수가 있음)\n- 브랜드 로고·UI/UX 
+ 전면 리브랜딩 런칭\, 고가 미술품·사치재·부동산 매입
+ \n- 신규 핵심 동업자(Co-founder) 영입\n\n■ 하면 대길 (DO)\n
+ - 수익성 낮은 플랜·불량 거래처 정리\, 가격 탄력성 내
+ 부 테스트\n- 브랜드 디자인 시안 내부 연구 및 레거시 
+ 자산 재평가\n\n■ 날짜\n2036-05-08 ~ 2036-06-20\n\n■ 출처\n06_
+ Electional_Auspicious_Blackout_2027_2036.md — §2.2 금성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:VenusRx-6
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360716-20360828-85eb503f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360716
+DTEND;VALUE=DATE:20360829
+SUMMARY:[식 통로] 일·월식 전후 ±7일 — 중대 결정·대규모
+  자금·비응급 수술·위험 이동 보류 (3회)
+DESCRIPTION:■ 요약\n식 당일: 2036-07-23\, 2036-08-07\, 2036-08-21.\n
+ \n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의 즉흥적 결
+ 정 (식 기간에는 정보가 가려져 있어 3~6개월 뒤 숨겨진 
+ 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 수술\, 위
+ 험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패닉/오버슈
+ 팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상·휴식\, 
+ 불필요한 관계와 프로젝트 손절(Release)\n\n■ 날짜\n2036-07
+ -16 ~ 2036-08-28\n원문 표기 「식 당일 2036-07-23\, 2036-08-07\, 20
+ 36-08-21 전후 ±7일 (겹치는 통로 병합)」 → 문맥상 가장 
+ 가까운 날짜로 환산\n\n■ 출처\n06_Electional_Auspicious_Blackou
+ t_2027_2036.md — §1 ④ / §3
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360723-20360723-95860112
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360723
+DTEND;VALUE=DATE:20360724
+SUMMARY:[일식 43/45] 01°09' Leo (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 01°09' Leo.\n\n■ 식 통로\n2036-07-16
+  ~ 2036-07-30 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2036-07-23\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-43
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360807-20360807-83d6811e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360807
+DTEND;VALUE=DATE:20360808
+SUMMARY:[개기월식 44/45] 15°12' Aqu — 태양 합! (전후 ±7일 중
+ 대 결정 보류)
+DESCRIPTION:■ 요약\n개기월식 @ 15°12' Aqu — 태양 합!.\n\n■ 
+ 식 통로\n2036-07-31 ~ 2036-08-14 (식 당일 전후 ±7일)\n\n■ 의
+ 료\n보름달·월식 전후 ±7일은 비응급 수술·시술 절대 
+ 회피 (RC05).\n\n■ 절대 금지 (DON'T)\n- 중대한 인생·사업의
+  즉흥적 결정 (식 기간에는 정보가 가려져 있어 3~6개월 
+ 뒤 숨겨진 변수가 폭로됨)\n- 대규모 자금 집행\, 비응급 
+ 수술\, 위험 지역 이동\n\n■ 하면 대길 (DO)\n- 시장의 패
+ 닉/오버슈팅 관찰(퀀트 시스템 자동 대응만 유지)\, 명상
+ ·휴식\, 불필요한 관계와 프로젝트 손절(Release)\n\n■ 날
+ 짜\n2036-08-07\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036
+ .md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-44
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360821-20360821-a823757e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360821
+DTEND;VALUE=DATE:20360822
+SUMMARY:[일식 45/45] 29°14' Leo (전후 ±7일 중대 결정 보류)
+DESCRIPTION:■ 요약\n일식 @ 29°14' Leo.\n\n■ 식 통로\n2036-08-14
+  ~ 2036-08-28 (식 당일 전후 ±7일)\n\n■ 절대 금지 (DON'T)\n- 
+ 중대한 인생·사업의 즉흥적 결정 (식 기간에는 정보가 
+ 가려져 있어 3~6개월 뒤 숨겨진 변수가 폭로됨)\n- 대규모
+  자금 집행\, 비응급 수술\, 위험 지역 이동\n\n■ 하면 대
+ 길 (DO)\n- 시장의 패닉/오버슈팅 관찰(퀀트 시스템 자동 
+ 대응만 유지)\, 명상·휴식\, 불필요한 관계와 프로젝트 
+ 손절(Release)\n\n■ 날짜\n2036-08-21\n\n■ 출처\n06_Electional_Aus
+ picious_Blackout_2027_2036.md — §3 일·월식
+CATEGORIES:신호:위험,영역:택일,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:Eclipse-45
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360825-20360917-0fde6808
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360825
+DTEND;VALUE=DATE:20360918
+SUMMARY:[수성 역행 31/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2036-08-25 (24°36' Vir — 팔로알
+ 토 MC 위 정지!) ~ 2036-09-17 (10°41' Vir).\n\n■ 블랙아웃 버퍼
+  (실무 팁)\n2036-08-22 ~ 2036-09-20 — 시작 3일 전부터 종료 3
+ 일 뒤까지 계약·배포 금지. 정지(Station) 전후 ±2일도 흉
+ 일 판정.\n\n■ 서명 재개\n순행 전환 3일 후(2036-09-20)부터
+  서명.\n\n■ 절대 금지 (DON'T)\n- 신규 법인 설립\, M&A 본계
+ 약·텀시트 최종 서명\n- SaaS 메이저 버전(v1.0\, v2.0) 신규 
+ 런칭 및 과금체계 전격 개편\n- 퀀트 실전 프로덕션 코드
+  대규모 수정·배포 (숨은 엣지케이스 버그 필발)\n- 고가
+  장비·서버·차량·부동산 신규 매매 계약\n\n■ 하면 대
+ 길 (DO)\n- 리팩토링\, 기술 부채 청산\, 보안 감사(Audit)\, 
+ 백테스트 검증\n- 과거 이탈 고객 재접촉\, 기존 투자자·
+ 지인 안부 미팅\n- 계약서 초안 검토·실사(Due Diligence) 오
+ 류 색출 (서명은 순행 전환 3일 후!)\n\n■ 날짜\n2036-08-25 ~
+  2036-09-17\n\n■ 출처\n06_Electional_Auspicious_Blackout_2027_2036.md 
+ — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-31
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20360925-20360925-04c26126
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360925
+DTEND;VALUE=DATE:20360926
+SUMMARY:[길일 66점] 인생 제2막 홀딩스 출범·차세대 포트폴
+ 리오 런칭
+DESCRIPTION:■ 요약\n길일 스코어 66점.\n\n■ 천문\n폭풍 종
+ 료 후: 금성 △ 출생 목성 & 태양 △ 출생 MC\n\n■ 최적 활
+ 용\n2036.09.25 & 10.22: 용광로 종료 직후\, 인생 제2막 홀딩
+ 스 출범 및 차세대 10년 대세장 포트폴리오 공식 런칭일!
+ \n\n■ 절대 금지 (DON'T)\n- 완벽주의로 미루다가 타이밍 
+ 놓치기\, 사소한 잡무로 하루 소비하기\n\n■ 하면 대길 (
+ DO)\n- 법인 설립·정관 등기\, SaaS 정식 런칭·PR 발표\, 핵
+ 심 가격 인상 공지\n- M&A 텀시트·SPA 본계약 서명\, 대형 
+ 엔터프라이즈 계약 체결\n- 신규 퀀트 전략 프로덕션 배
+ 포 및 자본 증액 투입\n\n■ 날짜\n2036-09-25\n\n■ 출처\n06_E
+ lectional_Auspicious_Blackout_2027_2036.md — §4 2036
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20361022-20361022-641f5884
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20361022
+DTEND;VALUE=DATE:20361023
+SUMMARY:[길일 60점] 인생 제2막 홀딩스 출범·차세대 포트폴
+ 리오 런칭
+DESCRIPTION:■ 요약\n길일 스코어 60점.\n\n■ 천문\n수성 카
+ 지미 + 금성 ☌ 팔로알토 MC\n\n■ 최적 활용\n2036.09.25 & 10.
+ 22: 용광로 종료 직후\, 인생 제2막 홀딩스 출범 및 차세
+ 대 10년 대세장 포트폴리오 공식 런칭일!\n\n■ 절대 금지
+  (DON'T)\n- 완벽주의로 미루다가 타이밍 놓치기\, 사소한 
+ 잡무로 하루 소비하기\n\n■ 하면 대길 (DO)\n- 법인 설립·
+ 정관 등기\, SaaS 정식 런칭·PR 발표\, 핵심 가격 인상 공
+ 지\n- M&A 텀시트·SPA 본계약 서명\, 대형 엔터프라이즈 계
+ 약 체결\n- 신규 퀀트 전략 프로덕션 배포 및 자본 증액 
+ 투입\n\n■ 날짜\n2036-10-22\n\n■ 출처\n06_Electional_Auspicious_B
+ lackout_2027_2036.md — §4 2036
+CATEGORIES:신호:기회,영역:택일,단위:일자,행동:준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:일자
+X-RC-SIGNAL:기회
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc06-20361215-20370103-e6e02cd0
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20361215
+DTEND;VALUE=DATE:20370104
+SUMMARY:[수성 역행 32/32] 계약·서명·런칭·대규모 배포 블
+ 랙아웃
+DESCRIPTION:■ 요약\n수성 역행 2036-12-15 (11°03' Cap) ~ 2037-01-03
+  (24°49' Sag).\n\n■ 블랙아웃 버퍼 (실무 팁)\n2036-12-12 ~ 2037
+ -01-06 — 시작 3일 전부터 종료 3일 뒤까지 계약·배포 금
+ 지. 정지(Station) 전후 ±2일도 흉일 판정.\n\n■ 서명 재개\
+ n순행 전환 3일 후(2037-01-06)부터 서명.\n\n■ 절대 금지 (DO
+ N'T)\n- 신규 법인 설립\, M&A 본계약·텀시트 최종 서명\n- S
+ aaS 메이저 버전(v1.0\, v2.0) 신규 런칭 및 과금체계 전격 
+ 개편\n- 퀀트 실전 프로덕션 코드 대규모 수정·배포 (숨
+ 은 엣지케이스 버그 필발)\n- 고가 장비·서버·차량·부
+ 동산 신규 매매 계약\n\n■ 하면 대길 (DO)\n- 리팩토링\, 
+ 기술 부채 청산\, 보안 감사(Audit)\, 백테스트 검증\n- 과
+ 거 이탈 고객 재접촉\, 기존 투자자·지인 안부 미팅\n- 
+ 계약서 초안 검토·실사(Due Diligence) 오류 색출 (서명은 
+ 순행 전환 3일 후!)\n\n■ 날짜\n2036-12-15 ~ 2037-01-03\n\n■ 출
+ 처\n06_Electional_Auspicious_Blackout_2027_2036.md — §3 수성 역행
+CATEGORIES:신호:위험,영역:택일,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:06
+X-RC-DOMAIN:택일
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:MercRx-32
+END:VEVENT
+END:VCALENDAR

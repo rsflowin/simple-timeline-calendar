@@ -101,6 +101,10 @@ Tags belong to one calendar: each calendar has its own tag list.
 - **CALS-3** `Display → Bar colour` picks the task bar colour: **Tag colour**
   (default; the first tag's colour, grey with no tags) or **Calendar colour**
   (the task's calendar). Saved per browser with the other display options.
+- **CALS-3a** `Display → Group rows by` picks the timeline's row groups: **Tag**
+  (default; the task's first tag) or **Calendar** (one group per visible
+  calendar, in calendar order). Headers (TL-7a) then show the calendar name in
+  its colour. Saved per browser.
 - **CALS-4** Calendars are isolated: an edit, a save conflict, an unreadable file
   or an import in one calendar never changes or blocks another. Task ids are
   unique across calendars (an import re-ids clashes).
@@ -140,7 +144,7 @@ Tags belong to one calendar: each calendar has its own tag list.
   on calendar bars).
 - **TL-7a** With Pack rows ON, One row per tag, and **Show tag headers** ON
   (default), a header with the tag's name sits above each tag's rows (`No tag`
-  for untagged). Toggled in the toolbar's Display popover; remembered.
+  for untagged); grouped by calendar (CALS-3a), the calendar's name instead. Toggled in the toolbar's Display popover; remembered.
 
 ### 3.2 Row packing (requirement 2.2)
 
@@ -261,7 +265,7 @@ an existing task.
 | **UI-1** | View switch: `Timeline` / `Calendar` |
 | **UI-2** | Both views: `‹ Today ›` and a title (calendar: §4; timeline: the month at the centre, `‹ ›` move 1 week / 4 weeks / 3 months by zoom). Timeline: zoom `Day / Week / Month` |
 | **UI-3** | Calendar: navigation bar (§4) |
-| **UI-4** | `Display` popover: `Pack rows` (both views), tag rows (`One row per tag` / `Pack tags together`), `Show tag headers`. `Agenda` side panel toggle (`A`) |
+| **UI-4** | `Display` popover: `Group rows by` (Tag / Calendar), `Pack rows` (both views), tag rows (`One row per tag` / `Pack tags together`), `Show tag headers`. `Agenda` side panel toggle (`A`) |
 | **UI-5** | Tag filter: multi-select; shows tasks having **any** selected tag; empty = all tasks |
 | **UI-6** | `New task`, Undo, Redo (icon buttons) |
 | **UI-7** | Menu (`Manage tags`, `Mouse & drag` submenu, `Keyboard shortcuts`, `Export…`, `Import…`) |
@@ -336,7 +340,8 @@ Keyboard shortcuts (ignored while typing in a field):
   checked tag, pre-filled from the tag filter) for one chosen calendar. It
   downloads `roadmap-YYYY-MM-DD.json` or `.ics` (`roadmap-<calendar>-YYYY-MM-DD.…`
   with several calendars). Filtered JSON keeps every tag.
-- **DATA-4** Import opens one dialog: the target calendar, mode **Add** (default) or **Replace**,
+- **DATA-4** Import opens one dialog: the target calendar (always shown, even
+  when there is only one), mode **Add** (default) or **Replace**,
   then one file, `.json` or `.ics`. Either mode is one undoable step. JSON is
   validated first; if invalid, nothing changes and the error says what's wrong
   (e.g. `tasks[3].end is before start`). **Replace** swaps the target calendar for
@@ -351,8 +356,8 @@ Keyboard shortcuts (ignored while typing in a field):
   normally), and a banner names it and offers to download the backup. Data is
   never silently discarded.
 - **DATA-6** View preferences (view, zoom, calendar mode, pack rows, tag display
-  mode, tag filter, click-to-create, drag behavior, Agenda panel open, tag headers
-  state) are saved separately per browser in `localStorage`.
+  mode, tag filter, click-to-create, drag behavior, Agenda panel open, tag headers,
+  group rows by) are saved separately per browser in `localStorage`.
 
 ---
 

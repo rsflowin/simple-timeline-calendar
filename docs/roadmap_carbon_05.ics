@@ -1,0 +1,2363 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//roadmap_carbon//timeline-calendar import//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:roadmap_carbon 05 건강·여행 리스크
+X-WR-CALDESC:2027~2036 건강 리스크 관리(Red Zone #1~#5\, 검진 시
+ 점) 및 장거리 이동·해외여행 회피 캘린더. 태그 영역:
+ 건강 / 영역:여행.
+X-RC-CALENDAR:05
+X-RC-SOURCE:05_Health_and_Travel_Risk_2027_2036.md
+BEGIN:VEVENT
+UID:rc05-20270101-20361231-1f7be2c6
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20370101
+SUMMARY:[건강] 4대 취약 시스템 & 상시 예방 프로토콜
+DESCRIPTION:■ 요약\n세 가지 독립된 체계가 동일한 4개 부
+ 위를 취약 고리로 지목한다.\n\n■ 1위 심혈관·혈압·전
+ 도계(부정맥)·혈액순환 / 부신\n- 혈액순환\, 말초혈관\, 
+ 심장 박동 리듬\, 종아리·발목\, 신장·방광·부신 호르
+ 몬·혈액 점도(수분 대사) 취약\n- 예방: 수분·전해질 섭
+ 취 생활화\, 과도한 각성제(고용량 카페인) 제한\n- 2034년
+  말~2035년 초 심장 관상동맥 CT·부정맥·혈관 정밀검진 
+ 필수\n\n■ 2위 위장관·식도·소화기 및 골격·치아·관절
+ \n- 위장·식도·횡격막\, 치아·뼈·경추/요추·관절의 냉
+ 증과 경화\, 과민성 장\n- 위산 역류·소화불량이 스트레
+ 스 바로미터\n- 예방: 야간 늦은 식사 엄금\, 따뜻한 조리
+ 식 위주\, 정기 위·대장 내시경 및 치과(잇몸/임플란트)\
+ , 근력(하체/코어 저항운동) 루틴화\n\n■ 3위 호흡기(폐·
+ 기관지)·어깨·팔/손목 말초신경 및 수면\n- 폐·기관지\,
+  어깨 회전근개\, 목~팔 신경(경추 디스크·터널증후군)\,
+  뇌 신경 과열로 인한 수면 분절\n- 예방: 장시간 모니터 
+ 작업 시 경추·견갑골 스트레칭\, 취침 2시간 전 블루라
+ 이트·트레이딩/코딩 차단\n\n■ 4위 약물·마취·알코올 
+ 민감성 및 자가면역/좌골신경 (팔로알토 거주 시)\n- 수
+ 면제·진통제·마취제·알코올 해독 피로\, 원인 미상 알
+ 레르기·면역 저하\, 간·고관절·좌골신경\n- 예방: 알코
+ 올 최소화\, 신규 약물·보충제는 보수적 용량\, 간 수치 
+ 정기 체크\n\n■ 비응급 시술·수술 택일 원칙\n- 보름달(
+ 만월) 및 월식 전후 ±7일 절대 회피 — 하현달(보름 지나
+  그믐으로 가는 시기)이 지혈·회복에 유리\n- 화성 역행
+ 기 및 수성 역행기 회피 (날짜는 RC06 캘린더의 화성/수성
+  역행 블록 참고)\n- 치아·무릎·뼈·관절 → 달이 염소자
+ 리인 날 회피 / 위장·식도 내시경 → 게자리 / 장·복부 
+ → 처녀자리 / 심혈관·척추 → 사자·물병자리 / 눈·머
+ 리·안면 → 양자리\n- 팔로알토 거주 중 마취: 회복이 느
+ 리거나 오심 가능 — 마취과 전문의에게 약물 민감도를 
+ 사전에 반드시 고지\n- 응급 처치는 예외 없이 즉시 시행
+ \n\n■ 면책\n점성학적 건강 분석은 예방 검진·생활습관 
+ 교정·일정 조율에 활용하는 전략 지도이며\, 실제 증상
+ 이나 진단은 반드시 전문 의료진을 통해 확인해야 한다.
+ \n\n■ 날짜\n2027-01-01 ~ 2036-12-31\n\n■ 출처\n05_Health_and_Trave
+ l_Risk_2027_2036.md — §1 / §4
+CATEGORIES:신호:중립,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:중립
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270101-20331231-49b052f2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20340101
+SUMMARY:[건강] 간담 피로 관리기 (~2033)
+DESCRIPTION:■ 요약\n간담(간) 피로가 쌓이기 쉬운 장기 주
+ 기.\n\n■ 행동수칙\n알코올 최소화\, 신규 약물·보충제 
+ 보수적 용량\, 간 수치 정기 체크.\n\n■ 날짜\n2027-01-01 ~ 2
+ 033-12-31\n원문 표기 「을미 대운(~2033) — 시작일 미기재 
+ → 로드맵 시작일로 환산」 → 문맥상 가장 가까운 날짜
+ 로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §1 4
+ 위
+CATEGORIES:신호:주의,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:주의
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270101-20270228-49ef945f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:[RZ1] 운동 페이스 조절: 이완·유산소 위주 (1~2월)
+DESCRIPTION:■ 요약\n2027년 1~2월과 6~8월에는 고강도 무리한 
+ 운동보다 이완·유산소 위주로 페이스를 조절하라.\n\n■
+  날짜\n2027-01-01 ~ 2027-02-28\n\n■ 출처\n05_Health_and_Travel_Risk_
+ 2027_2036.md — §2 RZ1 지침
+CATEGORIES:신호:주의,영역:건강,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270110-20270401-7f568e55
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270402
+SUMMARY:[RZ1] 체력 안배 구간 (신체 에너지 저하)
+DESCRIPTION:■ 요약\nRed Zone #1 배경 구간. 체력 안배.\n\n■ 
+ 날짜\n2027-01-10 ~ 2027-04-01\n\n■ 출처\n05_Health_and_Travel_Risk_2
+ 027_2036.md — §2 RZ1 근거
+CATEGORIES:신호:주의,영역:건강,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270111-20270310-0eeae60a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270311
+SUMMARY:[RZ1] 건강 적신호 #1-A: 자율신경·근육 부상·면역 
+ 주의
+DESCRIPTION:■ 요약\n자율신경·근육 부상·면역 주의.\n\n■ 
+ 주의 증상\n급성 피로\, 장염/소화기 트러블\, 갑작스러
+ 운 담·근육 파열\, 불면증.\n\n■ 행동수칙\n2027년 1~2월과
+  6~8월에는 고강도 무리한 운동보다 이완·유산소 위주로
+  페이스를 조절하라.\n\n■ 공통수칙\n무리한 철야 작업\,
+  극한 스포츠\, 검증되지 않은 시술을 피하고 휴식과 검
+ 진을 최우선으로.\n\n■ 날짜\n2027-01-11 ~ 2027-03-10\n원문 표
+ 기 「2027년 1월 중순 ~ 2027년 3월 초」 → 문맥상 가장 가
+ 까운 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036
+ .md — §2 RZ1
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270204-20270305-de853468
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270306
+SUMMARY:[여행 금지] 2027 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2027-02-04 ~ 2027-03-05).\n\n
+ ■ 예상 리스크\n항공편 대규모 결항·일정 꼬임\, 여행
+ 지 급성 배탈·열성 질환\, 돌발 접촉사고.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2027-02-04 ~ 2027-03-05\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회
+ 피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270209-20270303-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270304
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2027-02-09 ~ 2027-03-03\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270220-20270220-56aef2f9
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:[RZ1] 건강 경보일 (소화기·피로)
+DESCRIPTION:■ 요약\nRed Zone #1 경보일. 급성 피로·장염/소화
+ 기 트러블 주의.\n\n■ 날짜\n2027-02-20\n\n■ 출처\n05_Health_a
+ nd_Travel_Risk_2027_2036.md — §2 RZ1
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270601-20270831-385f0868
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270901
+SUMMARY:[RZ1] 운동 페이스 조절: 이완·유산소 위주 (6~8월)
+DESCRIPTION:■ 요약\n2027년 1~2월과 6~8월에는 고강도 무리한 
+ 운동보다 이완·유산소 위주로 페이스를 조절하라.\n\n■
+  날짜\n2027-06-01 ~ 2027-08-31\n\n■ 출처\n05_Health_and_Travel_Risk_
+ 2027_2036.md — §2 RZ1 지침
+CATEGORIES:신호:주의,영역:건강,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270608-20270706-de853468
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270707
+SUMMARY:[여행 금지] 2027 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2027-06-08 ~ 2027-07-06).\n\n
+ ■ 예상 리스크\n항공편 대규모 결항·일정 꼬임\, 여행
+ 지 급성 배탈·열성 질환\, 돌발 접촉사고.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2027-06-08 ~ 2027-07-06\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회
+ 피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270610-20270704-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270705
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2027-06-10 ~ 2027-07-04\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270615-20270815-2d8f4513
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270816
+SUMMARY:[RZ1] 건강 적신호 #1-B: 자율신경·근육 부상·면역 
+ 주의
+DESCRIPTION:■ 요약\n자율신경·근육 부상·면역 주의.\n\n■ 
+ 주의 증상\n급성 피로\, 장염/소화기 트러블\, 갑작스러
+ 운 담·근육 파열\, 불면증.\n\n■ 행동수칙\n2027년 1~2월과
+  6~8월에는 고강도 무리한 운동보다 이완·유산소 위주로
+  페이스를 조절하라.\n\n■ 공통수칙\n무리한 철야 작업\,
+  극한 스포츠\, 검증되지 않은 시술을 피하고 휴식과 검
+ 진을 최우선으로.\n\n■ 날짜\n2027-06-15 ~ 2027-08-15\n원문 표
+ 기 「2027년 6월 중순 ~ 8월 중순」 → 문맥상 가장 가까운
+  날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md 
+ — §2 RZ1
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270626-20270626-f1a802bc
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[RZ1] 건강 경보일 (근육·신경)
+DESCRIPTION:■ 요약\nRed Zone #1 경보일. 담·근육 파열·불면
+ 증 주의.\n\n■ 날짜\n2027-06-26\n\n■ 출처\n05_Health_and_Travel_
+ Risk_2027_2036.md — §2 RZ1
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270626-20270626-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2027-06-26\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20270701-20270831-30748a6c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270901
+SUMMARY:[RZ1] 구조 압박 구간 (7~8월)
+DESCRIPTION:■ 요약\nRed Zone #1-B 중 구조적 압박 구간.\n\n■ 
+ 날짜\n2027-07-01 ~ 2027-08-31\n\n■ 출처\n05_Health_and_Travel_Risk_2
+ 027_2036.md — §2 RZ1 근거
+CATEGORIES:신호:위험,영역:건강,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ1
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20280110-20280216-98210678
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280217
+SUMMARY:[여행 금지] 2028 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2028-01-10 ~ 2028-02-16).\n\n
+ ■ 예상 리스크\n겨울철 악천후·발묶임\, 여권/계약/예
+ 약 사고\, 여행 만족도 최악 및 비용 손실.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2028-01-10 ~ 2028-02-16\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회
+ 피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20280124-20280214-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280124
+DTEND;VALUE=DATE:20280215
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2028-01-24 ~ 2028-02-14\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20280301-20470228-29dad224
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20470301
+SUMMARY:[건강] 19년 골밀도·치조골·관절 마모 관리기
+DESCRIPTION:■ 요약\n골밀도·치조골·관절 마모 관리가 필
+ 수인 19년 장기 주기.\n\n■ 행동수칙\n- 정기 치과(잇몸/
+ 임플란트) 검진\n- 근력(하체/코어 저항운동) 루틴화\n- 
+ 정기 위·대장 내시경\n\n■ 날짜\n2028-03-01 ~ 2047-02-28\n원
+ 문 표기 「2028.03~ 토성 대운(19년)」 → 문맥상 가장 가까
+ 운 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md
+  — §1 2위
+CATEGORIES:신호:주의,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:주의
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20280515-20280624-98210678
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280515
+DTEND;VALUE=DATE:20280625
+SUMMARY:[여행 금지] 2028 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2028-05-15 ~ 2028-06-24).\n\n
+ ■ 예상 리스크\n겨울철 악천후·발묶임\, 여권/계약/예
+ 약 사고\, 여행 만족도 최악 및 비용 손실.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2028-05-15 ~ 2028-06-24\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회
+ 피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20280521-20280614-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280615
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2028-05-21 ~ 2028-06-14\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20280624-20280624-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280625
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2028-06-24\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290214-20290310-309f4ef3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290214
+DTEND;VALUE=DATE:20290311
+SUMMARY:[여행 금지] 2029 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2029-02-14 ~ 2029-03-10).\n\n
+ ■ 예상 리스크\n2029년 12월~2030년 1월 초는 전형적인 교
+ 통·물류 대란기. 연말 해외 이동 지양.\n\n■ 행동수칙\n
+ 장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌터
+ 카 운전을 피하라.\n\n■ 날짜\n2029-02-14 ~ 2029-03-10\n\n■ 출
+ 처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290401-20290531-12a7c3b2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290601
+SUMMARY:[검진] ★ 종합 건강검진 (Red Zone #2 대비)
+DESCRIPTION:■ 요약\n2029년 봄(4~5월)에 종합 건강검진을 미
+ 리 받아두는 것이 최선.\n\n■ 날짜\n2029-04-01 ~ 2029-05-31\n\n
+ ■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:전환,영역:건강,단위:구간,행동:검진,행동:
+ 준비
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:전환
+X-RC-DATE:EXACT
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290601-20300310-8c8cd19e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290601
+DTEND;VALUE=DATE:20300311
+SUMMARY:[RZ2] 건강 적신호 #2: 1차 심혈관·혈압·돌발 외상
+DESCRIPTION:■ 요약\n1차 심혈관·혈압·돌발 외상 주의기.\n\
+ n■ 주의 증상\n혈압 상승\, 뒷목·어깨 강직\, 치아/잇몸 
+ 문제\, 위장 기능 저하\, 예기치 못한 경미한 화상·절상
+ ·스포츠/운전 부상.\n\n■ 준비\n2029년 봄(4~5월)에 종합 
+ 건강검진을 미리 받아두는 것이 최선.\n\n■ 공통수칙\n
+ 무리한 철야 작업\, 극한 스포츠\, 검증되지 않은 시술을
+  피하고 휴식과 검진을 최우선으로.\n\n■ 날짜\n2029-06-01 
+ ~ 2030-03-10\n원문 표기 「2029년 6월 ~ 2030년 3월 초」 → 문
+ 맥상 가장 가까운 날짜로 환산\n\n■ 출처\n05_Health_and_Trav
+ el_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290608-20290715-309f4ef3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290608
+DTEND;VALUE=DATE:20290716
+SUMMARY:[여행 금지] 2029 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2029-06-08 ~ 2029-07-15).\n\n
+ ■ 예상 리스크\n2029년 12월~2030년 1월 초는 전형적인 교
+ 통·물류 대란기. 연말 해외 이동 지양.\n\n■ 행동수칙\n
+ 장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌터
+ 카 운전을 피하라.\n\n■ 날짜\n2029-06-08 ~ 2029-07-15\n\n■ 출
+ 처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290612-20290612-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290612
+DTEND;VALUE=DATE:20290613
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2029-06-12\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290616-20290616-9b100e39
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290616
+DTEND;VALUE=DATE:20290617
+SUMMARY:[RZ2] 심혈관·혈압 경보일 1차
+DESCRIPTION:■ 요약\n건강궁 3연타 중 하나. 혈압 상승\, 뒷
+ 목·어깨 강직 주의.\n\n■ 날짜\n2029-06-16\n\n■ 출처\n05_Hea
+ lth_and_Travel_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290626-20290626-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290626
+DTEND;VALUE=DATE:20290627
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2029-06-26\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290711-20290711-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290711
+DTEND;VALUE=DATE:20290712
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2029-07-11\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20290722-20290722-42a40cff
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290722
+DTEND;VALUE=DATE:20290723
+SUMMARY:[RZ2] 돌발 외상 경보일 ① (화상·절상·운전 부상)
+DESCRIPTION:■ 요약\n예기치 못한 경미한 화상·절상·스포
+ 츠/운전 부상 주의.\n\n■ 날짜\n2029-07-22\n\n■ 출처\n05_Heal
+ th_and_Travel_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20291128-20291128-ae61d29a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291128
+DTEND;VALUE=DATE:20291129
+SUMMARY:[RZ2] 돌발 외상 경보일 ② (화상·절상·운전 부상)
+DESCRIPTION:■ 요약\n예기치 못한 경미한 화상·절상·스포
+ 츠/운전 부상 주의.\n\n■ 날짜\n2029-11-28\n\n■ 출처\n05_Heal
+ th_and_Travel_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20291203-20300112-309f4ef3
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291203
+DTEND;VALUE=DATE:20300113
+SUMMARY:[여행 금지] 2029 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2029-12-03 ~ 2030-01-12).\n\n
+ ■ 예상 리스크\n2029년 12월~2030년 1월 초는 전형적인 교
+ 통·물류 대란기. 연말 해외 이동 지양.\n\n■ 행동수칙\n
+ 장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌터
+ 카 운전을 피하라.\n\n■ 주의할 점\n연말 해외 이동 지양
+ .\n\n■ 날짜\n2029-12-03 ~ 2030-01-12\n\n■ 출처\n05_Health_and_Trav
+ el_Risk_2027_2036.md — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20291205-20291205-d461b8c2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20291205
+DTEND;VALUE=DATE:20291206
+SUMMARY:[RZ2] 심혈관·혈압 경보일 2차
+DESCRIPTION:■ 요약\n건강궁 3연타 중 하나. 혈압 상승\, 뒷
+ 목·어깨 강직 주의.\n\n■ 날짜\n2029-12-05\n\n■ 출처\n05_Hea
+ lth_and_Travel_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300303-20300303-56453103
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300303
+DTEND;VALUE=DATE:20300304
+SUMMARY:[RZ2] 심혈관·혈압 경보일 3차
+DESCRIPTION:■ 요약\n건강궁 3연타 중 하나. 혈압 상승\, 뒷
+ 목·어깨 강직 주의.\n\n■ 날짜\n2030-03-03\n\n■ 출처\n05_Hea
+ lth_and_Travel_Risk_2027_2036.md — §2 RZ2
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ2
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300501-20301130-8e680497
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20301201
+SUMMARY:[RZ3] 건강 적신호 #3-A: 사고수·신경계/호흡기 피로 
+ 최고치
+DESCRIPTION:■ 요약\n10년 중 사고수·신경계/호흡기 피로 최
+ 고치 (Risk Score 105.1).\n\n■ 주의 증상\n체력과 면역력이 
+ 눈에 띄게 떨어지며 호흡기 감염(폐·기관지)\, 회전근개
+ /어깨/손목 염증\, 수면 부족에 따른 정서적 소진.\n\n■ 
+ 행동수칙\n2030년 5~6월\, 2030년 10~11월\, 2031년 4~5월은 낙상
+ ·자전거/스키/운전 사고 리스크가 가장 높으므로 위험 
+ 레저를 전면 중단하라.\n\n■ 공통수칙\n무리한 철야 작
+ 업\, 극한 스포츠\, 검증되지 않은 시술을 피하고 휴식과
+  검진을 최우선으로.\n\n■ 날짜\n2030-05-01 ~ 2030-11-30\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300501-20300630-bafba657
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300701
+SUMMARY:[RZ3] ⚠ 사고 최고위험: 위험 레저 전면 중단 (2030.05
+ ~06월)
+DESCRIPTION:■ 요약\n낙상·자전거/스키/운전 사고 리스크가
+  가장 높은 구간.\n\n■ 행동수칙\n위험 레저 전면 중단.\n
+ \n■ 날짜\n2030-05-01 ~ 2030-06-30\n\n■ 출처\n05_Health_and_Travel_
+ Risk_2027_2036.md — §2 RZ3 지침
+CATEGORIES:신호:위험,영역:건강,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300501-20300618-4cf8ee8a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300619
+SUMMARY:[여행 금지] 2030 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2030-05-01 ~ 2030-06-18).\n\n
+ ■ 예상 리스크\n10년 중 항공·교통·지정학 돌발 봉쇄 
+ 위험 1위 구간! 2030년 5~6월\, 11~12월 해외 출장·여행 강력
+  비추천.\n\n■ 행동수칙\n장거리 항공 이동\, 오지/해상 
+ 여행\, 직접 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n20
+ 30-05-01 ~ 2030-06-18\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.m
+ d — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300510-20300510-b790f584
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300510
+DTEND;VALUE=DATE:20300511
+SUMMARY:[RZ3] 돌발 외상 경보일 ③ (최종)
+DESCRIPTION:■ 요약\nRed Zone #2~#3에 걸친 돌발 외상 경보 최
+ 종. 사고·부상 주의.\n\n■ 날짜\n2030-05-10\n\n■ 출처\n05_He
+ alth_and_Travel_Risk_2027_2036.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300510-20300510-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300510
+DTEND;VALUE=DATE:20300511
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2030-05-10\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300601-20300601-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300601
+DTEND;VALUE=DATE:20300602
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2030-06-01\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300609-20300609-eeca2c03
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300609
+DTEND;VALUE=DATE:20300610
+SUMMARY:[RZ3] 체력·정서 소진 경보일
+DESCRIPTION:■ 요약\n체력·면역 저하와 정서적 소진 주의.\n
+ \n■ 날짜\n2030-06-09\n\n■ 출처\n05_Health_and_Travel_Risk_2027_203
+ 6.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300615-20300615-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300615
+DTEND;VALUE=DATE:20300616
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2030-06-15\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20300810-20300810-1e236376
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300810
+DTEND;VALUE=DATE:20300811
+SUMMARY:[RZ3] 사고수 경보일 1차
+DESCRIPTION:■ 요약\n낙상·운전 사고 및 신경계 피로 주의.\
+ n\n■ 날짜\n2030-08-10\n\n■ 출처\n05_Health_and_Travel_Risk_2027_20
+ 36.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20301001-20301130-1fdad9d7
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301001
+DTEND;VALUE=DATE:20301201
+SUMMARY:[RZ3] ⚠ 사고 최고위험: 위험 레저 전면 중단 (2030.10
+ ~11월)
+DESCRIPTION:■ 요약\n낙상·자전거/스키/운전 사고 리스크가
+  가장 높은 구간.\n\n■ 행동수칙\n위험 레저 전면 중단.\n
+ \n■ 날짜\n2030-10-01 ~ 2030-11-30\n\n■ 출처\n05_Health_and_Travel_
+ Risk_2027_2036.md — §2 RZ3 지침
+CATEGORIES:신호:위험,영역:건강,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20301025-20301226-4cf8ee8a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301025
+DTEND;VALUE=DATE:20301227
+SUMMARY:[여행 금지] 2030 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2030-10-25 ~ 2030-12-26).\n\n
+ ■ 예상 리스크\n10년 중 항공·교통·지정학 돌발 봉쇄 
+ 위험 1위 구간! 2030년 5~6월\, 11~12월 해외 출장·여행 강력
+  비추천.\n\n■ 행동수칙\n장거리 항공 이동\, 오지/해상 
+ 여행\, 직접 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n20
+ 30-10-25 ~ 2030-12-26\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.m
+ d — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20301101-20301101-b4a6908d
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301101
+DTEND;VALUE=DATE:20301102
+SUMMARY:[RZ3] 사고수 경보일 2차
+DESCRIPTION:■ 요약\n낙상·운전 사고 및 신경계 피로 주의.\
+ n\n■ 날짜\n2030-11-01\n\n■ 출처\n05_Health_and_Travel_Risk_2027_20
+ 36.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20301125-20301125-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301125
+DTEND;VALUE=DATE:20301126
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2030-11-25\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20301206-20301225-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301206
+DTEND;VALUE=DATE:20301226
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2030-12-06 ~ 2030-12-25\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20301209-20301209-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301209
+DTEND;VALUE=DATE:20301210
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2030-12-09\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310325-20310615-454646b2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310325
+DTEND;VALUE=DATE:20310616
+SUMMARY:[여행 금지] 2031 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2031-03-25 ~ 2031-06-15).\n\n
+ ■ 예상 리스크\n단거리 이동·차량·항공 연결 영역 교
+ 란. 차량 파손·교통사고·여행지 부상 각별 경계.\n\n■ 
+ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장
+ 거리 렌터카 운전을 피하라.\n\n■ 날짜\n2031-03-25 ~ 2031-06-
+ 15\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 
+ 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310326-20310418-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310326
+DTEND;VALUE=DATE:20310419
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2031-03-26 ~ 2031-04-18\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310329-20310613-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310329
+DTEND;VALUE=DATE:20310614
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n차량 파손·교통사고·여행지 부상 각
+ 별 경계 구간.\n\n■ 날짜\n2031-03-29 ~ 2031-06-13\n\n■ 출처\n0
+ 5_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310401-20310731-97175964
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310401
+DTEND;VALUE=DATE:20310801
+SUMMARY:[RZ3] 건강 적신호 #3-B: 사고수·신경계/호흡기 피로 
+ 최고치
+DESCRIPTION:■ 요약\n10년 중 사고수·신경계/호흡기 피로 최
+ 고치 (Risk Score 105.1).\n\n■ 주의 증상\n체력과 면역력이 
+ 눈에 띄게 떨어지며 호흡기 감염(폐·기관지)\, 회전근개
+ /어깨/손목 염증\, 수면 부족에 따른 정서적 소진.\n\n■ 
+ 행동수칙\n2030년 5~6월\, 2030년 10~11월\, 2031년 4~5월은 낙상
+ ·자전거/스키/운전 사고 리스크가 가장 높으므로 위험 
+ 레저를 전면 중단하라.\n\n■ 공통수칙\n무리한 철야 작
+ 업\, 극한 스포츠\, 검증되지 않은 시술을 피하고 휴식과
+  검진을 최우선으로.\n\n■ 날짜\n2031-04-01 ~ 2031-07-31\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310401-20310531-fefa260e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310401
+DTEND;VALUE=DATE:20310601
+SUMMARY:[RZ3] ⚠ 사고 최고위험: 위험 레저 전면 중단 (2031.04
+ ~05월)
+DESCRIPTION:■ 요약\n낙상·자전거/스키/운전 사고 리스크가
+  가장 높은 구간.\n\n■ 행동수칙\n위험 레저 전면 중단.\n
+ \n■ 날짜\n2031-04-01 ~ 2031-05-31\n\n■ 출처\n05_Health_and_Travel_
+ Risk_2027_2036.md — §2 RZ3 지침
+CATEGORIES:신호:위험,영역:건강,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310424-20310424-c1c451b2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310424
+DTEND;VALUE=DATE:20310425
+SUMMARY:[RZ3] 사고수 경보일 3차
+DESCRIPTION:■ 요약\n낙상·운전 사고 및 신경계 피로 주의.\
+ n\n■ 날짜\n2031-04-24\n\n■ 출처\n05_Health_and_Travel_Risk_2027_20
+ 36.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310424-20310424-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310424
+DTEND;VALUE=DATE:20310425
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2031-04-24\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20310709-20310709-5669f1c4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310709
+DTEND;VALUE=DATE:20310710
+SUMMARY:[RZ3] 호흡기·어깨 경보일
+DESCRIPTION:■ 요약\n호흡기 감염\, 회전근개/어깨/손목 염
+ 증 주의.\n\n■ 날짜\n2031-07-09\n\n■ 출처\n05_Health_and_Travel_
+ Risk_2027_2036.md — §2 RZ3
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ3
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20320418-20320502-913b4896
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320418
+DTEND;VALUE=DATE:20320503
+SUMMARY:[여행] 식 전후 1주일 이동 회피 (식 당일 2032-04-25)
+DESCRIPTION:■ 요약\n식 전후 1주일 이동 회피.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2032-04-18 ~ 2032-05-02\n원문
+  표기 「식(2032-04-25) 전후 1주일」 → 문맥상 가장 가까
+ 운 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md
+  — §3 2032
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20320422-20320512-dc1298dd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320422
+DTEND;VALUE=DATE:20320513
+SUMMARY:[여행 금지] 2032 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2032-04-22 ~ 2032-05-12).\n\n
+ ■ 예상 리스크\n국내외 여행 본궁에서 식(Eclipse)이 정통
+ 으로 터지는 해. 식 전후 1주일과 7월·11월 이동 회피.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2032-04-22 ~ 2032-
+ 05-12\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행
+  절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20320502-20320516-a4ea690b
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320502
+DTEND;VALUE=DATE:20320517
+SUMMARY:[여행] 식 전후 1주일 이동 회피 (식 당일 2032-05-09)
+DESCRIPTION:■ 요약\n식 전후 1주일 이동 회피.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2032-05-02 ~ 2032-05-16\n원문
+  표기 「식(2032-05-09) 전후 1주일」 → 문맥상 가장 가까
+ 운 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md
+  — §3 2032
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20320701-20320731-fb37ab88
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320701
+DTEND;VALUE=DATE:20320801
+SUMMARY:[여행] 2032년 7월 이동 회피
+DESCRIPTION:■ 요약\n국내외 여행 본궁에서 식(Eclipse)이 정
+ 통으로 터지는 해. 식 전후 1주일과 7월·11월 이동 회피.\
+ n\n■ 날짜\n2032-07-01 ~ 2032-07-31\n\n■ 출처\n05_Health_and_Travel
+ _Risk_2027_2036.md — §3 2032
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20320708-20320805-dc1298dd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320708
+DTEND;VALUE=DATE:20320806
+SUMMARY:[여행 금지] 2032 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2032-07-08 ~ 2032-08-05).\n\n
+ ■ 예상 리스크\n국내외 여행 본궁에서 식(Eclipse)이 정통
+ 으로 터지는 해. 식 전후 1주일과 7월·11월 이동 회피.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2032-07-08 ~ 2032-
+ 08-05\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행
+  절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20320710-20320803-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320710
+DTEND;VALUE=DATE:20320804
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2032-07-10 ~ 2032-08-03\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20321015-20321123-dc1298dd
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321015
+DTEND;VALUE=DATE:20321124
+SUMMARY:[여행 금지] 2032 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2032-10-15 ~ 2032-11-23).\n\n
+ ■ 예상 리스크\n국내외 여행 본궁에서 식(Eclipse)이 정통
+ 으로 터지는 해. 식 전후 1주일과 7월·11월 이동 회피.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2032-10-15 ~ 2032-
+ 11-23\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행
+  절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20321027-20321110-2e66c83d
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321027
+DTEND;VALUE=DATE:20321111
+SUMMARY:[여행] 식 전후 1주일 이동 회피 (식 당일 2032-11-03)
+DESCRIPTION:■ 요약\n식 전후 1주일 이동 회피.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2032-10-27 ~ 2032-11-10\n원문
+  표기 「식(2032-11-03) 전후 1주일」 → 문맥상 가장 가까
+ 운 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md
+  — §3 2032
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20321101-20321130-e3aea54c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321101
+DTEND;VALUE=DATE:20321201
+SUMMARY:[여행] 2032년 11월 이동 회피
+DESCRIPTION:■ 요약\n국내외 여행 본궁에서 식(Eclipse)이 정
+ 통으로 터지는 해. 식 전후 1주일과 7월·11월 이동 회피.\
+ n\n■ 날짜\n2032-11-01 ~ 2032-11-30\n\n■ 출처\n05_Health_and_Travel
+ _Risk_2027_2036.md — §3 2032
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20321102-20321122-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321102
+DTEND;VALUE=DATE:20321123
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2032-11-02 ~ 2032-11-22\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330325-20330502-52e07424
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330325
+DTEND;VALUE=DATE:20330503
+SUMMARY:[여행 금지] 2033 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2033-03-25 ~ 2033-05-02).\n\n
+ ■ 예상 리스크\n여정 취소·변경 다발\, 여름철 온열질
+ 환·식중독·체력 고갈 주의.\n\n■ 행동수칙\n장거리 항
+ 공 이동\, 오지/해상 여행\, 직접 장거리 렌터카 운전을 
+ 피하라.\n\n■ 날짜\n2033-03-25 ~ 2033-05-02\n\n■ 출처\n05_Health
+ _and_Travel_Risk_2027_2036.md — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330330-20330330-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330330
+DTEND;VALUE=DATE:20330331
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2033-03-30\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330414-20330414-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330414
+DTEND;VALUE=DATE:20330415
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2033-04-14\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330429-20330429-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330429
+DTEND;VALUE=DATE:20330430
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2033-04-29\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330526-20330801-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330526
+DTEND;VALUE=DATE:20330802
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n여정 취소·변경 및 체력 고갈 가중 구
+ 간.\n\n■ 날짜\n2033-05-26 ~ 2033-08-01\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330620-20330802-52e07424
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330620
+DTEND;VALUE=DATE:20330803
+SUMMARY:[여행 금지] 2033 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2033-06-20 ~ 2033-08-02).\n\n
+ ■ 예상 리스크\n여정 취소·변경 다발\, 여름철 온열질
+ 환·식중독·체력 고갈 주의.\n\n■ 행동수칙\n장거리 항
+ 공 이동\, 오지/해상 여행\, 직접 장거리 렌터카 운전을 
+ 피하라.\n\n■ 날짜\n2033-06-20 ~ 2033-08-02\n\n■ 출처\n05_Health
+ _and_Travel_Risk_2027_2036.md — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20330621-20330715-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330621
+DTEND;VALUE=DATE:20330716
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2033-06-21 ~ 2033-07-15\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340101-20361231-843bdcfa
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340101
+DTEND;VALUE=DATE:20370101
+SUMMARY:[건강] 폐·대장·면역 자극기 (2034~)
+DESCRIPTION:■ 요약\n폐·대장·면역 계통이 자극받는 장기 
+ 주기.\n\n■ 행동수칙\n호흡기·면역 관리\, 간 수치 정기 
+ 체크.\n\n■ 날짜\n2034-01-01 ~ 2036-12-31\n원문 표기 「병신 
+ 대운(2034~) — 종료일 미기재 → 로드맵 종료일로 환산」
+  → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n05_Health_
+ and_Travel_Risk_2027_2036.md — §1 4위
+CATEGORIES:신호:주의,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:주의
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340501-20340930-97e25d71
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340501
+DTEND;VALUE=DATE:20341001
+SUMMARY:[RZ4] 건강 적신호 #4: 구조적 노화 점검 & 소화기·골
+ 관절 정비
+DESCRIPTION:■ 요약\n제2차 29.5년 주기 — 구조적 노화 점검 
+ 및 소화기·골관절 정비기. 만 58.5세에 찾아오는 신체 구
+ 조의 대점검기.\n\n■ 행동수칙\n- 위·식도·췌담도 소화
+ 기 계통 정밀 점검\n- 치아/골밀도\, 무릎·고관절 상태 
+ 정밀 점검\n- 이후 60~80대를 버틸 식단·근력 루틴으로 완
+ 전히 갈아타기\n\n■ 공통수칙\n무리한 철야 작업\, 극한 
+ 스포츠\, 검증되지 않은 시술을 피하고 휴식과 검진을 
+ 최우선으로.\n\n■ 날짜\n2034-05-01 ~ 2034-09-30\n\n■ 출처\n05_
+ Health_and_Travel_Risk_2027_2036.md — §2 RZ4
+CATEGORIES:신호:위험,영역:건강,단위:국면,행동:검진
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340514-20340514-d4abfabf
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340514
+DTEND;VALUE=DATE:20340515
+SUMMARY:[RZ4] 소화기·골관절 경보일 ①
+DESCRIPTION:■ 요약\n소화기·골관절 점검 경보.\n\n■ 날짜\n
+ 2034-05-14\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 R
+ Z4
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340601-20340630-78ee4c8c
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340601
+DTEND;VALUE=DATE:20340701
+SUMMARY:[여행] ⚠ 2034년 6월 크루즈·수상 레저·폭우 지역 
+ 여행 절대 금물
+DESCRIPTION:■ 요약\n해상·수상·기상 이변 위험.\n\n■ 날짜
+ \n2034-06-01 ~ 2034-06-30\n\n■ 출처\n05_Health_and_Travel_Risk_2027_20
+ 36.md — §3 2034
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340601-20340628-e5c9e04e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340601
+DTEND;VALUE=DATE:20340629
+SUMMARY:[여행 금지] 2034 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2034-06-01 ~ 2034-06-28).\n\n
+ ■ 예상 리스크\n해상·수상·기상 이변! 2034년 6월 크루
+ 즈·수상 레저·폭우 지역 여행 절대 금물.\n\n■ 행동수
+ 칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌
+ 터카 운전을 피하라.\n\n■ 날짜\n2034-06-01 ~ 2034-06-28\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회
+ 피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340602-20340626-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340602
+DTEND;VALUE=DATE:20340627
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2034-06-02 ~ 2034-06-26\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340625-20340625-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340625
+DTEND;VALUE=DATE:20340626
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n해상·수상·기상 이변 고위험일.\n\n■ 
+ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장
+ 거리 렌터카 운전을 피하라.\n\n■ 날짜\n2034-06-25\n\n■ 출
+ 처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340718-20340718-fff029c4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340718
+DTEND;VALUE=DATE:20340719
+SUMMARY:[RZ4] 소화기·골관절 경보일 ②
+DESCRIPTION:■ 요약\n소화기·골관절 점검 경보.\n\n■ 날짜\n
+ 2034-07-18\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 R
+ Z4
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340809-20340809-d0feac6b
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340809
+DTEND;VALUE=DATE:20340810
+SUMMARY:[RZ4] 29.5년 주기 완료일 (신체 구조 대점검)
+DESCRIPTION:■ 요약\n제2차 29.5년 주기 — 구조적 노화 점검 
+ 및 소화기·골관절 정비기. 만 58.5세에 찾아오는 신체 구
+ 조의 대점검기.\n\n■ 날짜\n2034-08-09\n\n■ 출처\n05_Health_an
+ d_Travel_Risk_2027_2036.md — §2 RZ4
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ4
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340910-20341022-e5c9e04e
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340910
+DTEND;VALUE=DATE:20341023
+SUMMARY:[여행 금지] 2034 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2034-09-10 ~ 2034-10-22).\n\n
+ ■ 예상 리스크\n10월은 일정 지연 극심.\n\n■ 행동수칙\n
+ 장거리 항공 이동\, 오지/해상 여행\, 직접 장거리 렌터
+ 카 운전을 피하라.\n\n■ 날짜\n2034-09-10 ~ 2034-10-22\n\n■ 출
+ 처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340912-20340912-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340912
+DTEND;VALUE=DATE:20340913
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2034-09-12\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20340930-20341022-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340930
+DTEND;VALUE=DATE:20341023
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n일정·계약 혼선 구간 (09/30~\, 종료일 
+ 미기재 → 금지 기간 종료일로 환산).\n\n■ 날짜\n2034-09-3
+ 0 ~ 2034-10-22\n원문 표기 「09/30~」 → 문맥상 가장 가까운 
+ 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md —
+  §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20341001-20341031-710c7919
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20341001
+DTEND;VALUE=DATE:20341101
+SUMMARY:[여행] 2034년 10월 일정 지연 극심
+DESCRIPTION:■ 요약\n10월은 일정 지연이 극심하다.\n\n■ 날
+ 짜\n2034-10-01 ~ 2034-10-31\n\n■ 출처\n05_Health_and_Travel_Risk_2027
+ _2036.md — §3 2034
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20341101-20350331-432b52a4
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20341101
+DTEND;VALUE=DATE:20350401
+SUMMARY:[검진] ★ 대학병원급 정밀 검진 선제 완료 (심장·
+ 뇌혈관·내시경·종양표지자)
+DESCRIPTION:■ 요약\nRed Zone #5(최우선 생명관리 구간) 진입 
+ 전 잠재 요인을 미리 제거한다.\n\n■ 행동수칙\n- 심장 
+ 관상동맥 CT·부정맥·혈관 정밀검진\n- 뇌혈관·내시경·
+ 종양표지자 검사\n\n■ 날짜\n2034-11-01 ~ 2035-03-31\n원문 표
+ 기 「2034년 말~2035년 초 (Red Zone #5: 2034년 11월 ~ 2035년 3월 
+ 사이)」 → 문맥상 가장 가까운 날짜로 환산\n\n■ 출처\n
+ 05_Health_and_Travel_Risk_2027_2036.md — §1 1위 / §2 Red Zone #5 ①
+CATEGORIES:신호:전환,영역:건강,단위:구간,행동:검진,행동:
+ 데드라인
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:전환
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350501-20360831-e9f61307
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350501
+DTEND;VALUE=DATE:20360901
+SUMMARY:[RZ5] ★ 최우선 생명관리 구간 (심혈관·척추·신장)
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 행동수칙\n- 2034년 
+ 11월 ~ 2035년 3월 사이에 대학병원급 정밀 검진(심장·뇌
+ 혈관·내시경·종양표지자)을 선제 완료\n- 2035년 8월 ~ 203
+ 6년 8월(특히 2036년 7~8월)에는 모든 사업·투자 실무를 자
+ 동화해 두고 업무 강도를 평소의 30~40% 이하로\n- 무더위/
+ 한파 속 무리한 산행·마라톤·장거리 강행군 절대 금지\
+ n\n■ 이후\n이 고비만 현명하게 넘기면 2036년 가을부터 
+ 놀라운 활력 재생이 시작된다.\n\n■ 공통수칙\n무리한 
+ 철야 작업\, 극한 스포츠\, 검증되지 않은 시술을 피하고
+  휴식과 검진을 최우선으로.\n\n■ 날짜\n2035-05-01 ~ 2036-08-
+ 31\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350512-20350512-3828083a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350512
+DTEND;VALUE=DATE:20350513
+SUMMARY:[RZ5] 생명력 압박 경보일 1차
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 날짜\n2035-05-12\n\n
+ ■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350529-20350529-9e961737
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350529
+DTEND;VALUE=DATE:20350530
+SUMMARY:[RZ5] 생명력 압박 경보일 2차
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 날짜\n2035-05-29\n\n
+ ■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350801-20360831-cd3fea66
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350801
+DTEND;VALUE=DATE:20360901
+SUMMARY:[RZ5] 업무 강도 30~40% 이하 & 실무 자동화
+DESCRIPTION:■ 요약\n모든 사업·투자 실무를 자동화해 두고
+ \, 업무 강도를 평소의 30~40% 이하로 낮춘다.\n\n■ 행동수
+ 칙\n무더위/한파 속 무리한 산행·마라톤·장거리 강행군
+  절대 금지.\n\n■ 날짜\n2035-08-01 ~ 2036-08-31\n\n■ 출처\n05_H
+ ealth_and_Travel_Risk_2027_2036.md — §2 RZ5 강령 ②
+CATEGORIES:신호:위험,영역:건강,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350815-20351016-53b5c3b6
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350815
+DTEND;VALUE=DATE:20351017
+SUMMARY:[여행 금지] 2035 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2035-08-15 ~ 2035-10-16).\n\n
+ ■ 예상 리스크\n국제 정세 불안정\, 파업·전력/통신 장
+ 애\, 개인 체력 급저하가 겹치는 대표적 이동 흉기.\n\n■
+  행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 장
+ 거리 렌터카 운전을 피하라.\n\n■ 날짜\n2035-08-15 ~ 2035-10-
+ 16\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행 
+ 절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350815-20351015-a0816d6a
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350815
+DTEND;VALUE=DATE:20351016
+SUMMARY:[RZ5] 염증·체력 급저하 구간
+DESCRIPTION:■ 요약\nRed Zone #5 중 염증·체력 급저하 구간. 
+ 비응급 수술 회피.\n\n■ 날짜\n2035-08-15 ~ 2035-10-15\n\n■ 출
+ 처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5 근거
+CATEGORIES:신호:위험,영역:건강,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350815-20351015-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350815
+DTEND;VALUE=DATE:20351016
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2035-08-15 ~ 2035-10-15\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350819-20350819-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350819
+DTEND;VALUE=DATE:20350820
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2035-08-19\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350902-20350902-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350902
+DTEND;VALUE=DATE:20350903
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2035-09-02\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20350913-20351005-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350913
+DTEND;VALUE=DATE:20351006
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2035-09-13 ~ 2035-10-05\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20351017-20351017-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20351017
+DTEND;VALUE=DATE:20351018
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2035-10-17\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360101-20360229-d6c892b7
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360101
+DTEND;VALUE=DATE:20360301
+SUMMARY:[RZ5] ⚠ 생명관리 피크 ①
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 공통수칙\n무리한 
+ 철야 작업\, 극한 스포츠\, 검증되지 않은 시술을 피하고
+  휴식과 검진을 최우선으로.\n\n■ 날짜\n2036-01-01 ~ 2036-02-
+ 29\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360125-20360229-99bdbd06
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360125
+DTEND;VALUE=DATE:20360301
+SUMMARY:[여행 금지] 2036 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2036-01-25 ~ 2036-02-29).\n\n
+ ■ 예상 리스크\n2036년 7월 중순~9월 중순은 장거리 비행 
+ 금지 1순위! 시차 피로와 기내 기압 변화조차 심혈관에 
+ 부담이 될 수 있으므로 거주지에서 편안히 휴양하라.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-01-25 ~ 2036-
+ 02-29\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행
+  절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360128-20360128-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360128
+DTEND;VALUE=DATE:20360129
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-01-28\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360211-20360211-9bbc7105
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360211
+DTEND;VALUE=DATE:20360212
+SUMMARY:[RZ5] 심혈관 경보일 (2월)
+DESCRIPTION:■ 요약\n생명관리 피크 ① 경보일.\n\n■ 날짜\n2
+ 036-02-11\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ
+ 5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360211-20360211-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360211
+DTEND;VALUE=DATE:20360212
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-02-11\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360223-20360223-63ce5072
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360223
+DTEND;VALUE=DATE:20360224
+SUMMARY:[RZ5] 생명력 압박 경보일 3차
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 날짜\n2036-02-23\n\n
+ ■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360223-20360223-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360223
+DTEND;VALUE=DATE:20360224
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-02-23\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360227-20360227-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360227
+DTEND;VALUE=DATE:20360228
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-02-27\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360701-20360831-55ade511
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360701
+DTEND;VALUE=DATE:20360901
+SUMMARY:[RZ5] ⚠ 생명관리 피크 ② (특히 7~8월)
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 공통수칙\n무리한 
+ 철야 작업\, 극한 스포츠\, 검증되지 않은 시술을 피하고
+  휴식과 검진을 최우선으로.\n\n■ 날짜\n2036-07-01 ~ 2036-08-
+ 31\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:국면
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:국면
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360715-20360915-f2aa78f1
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360715
+DTEND;VALUE=DATE:20360916
+SUMMARY:[여행] ★ 장거리 비행 금지 1순위 (심혈관 부담)
+DESCRIPTION:■ 요약\n2036년 7월 중순~9월 중순은 장거리 비행
+  금지 1순위! 시차 피로와 기내 기압 변화조차 심혈관에 
+ 부담이 될 수 있으므로 거주지에서 편안히 휴양하라.\n\n
+ ■ 날짜\n2036-07-15 ~ 2036-09-15\n원문 표기 「2036년 7월 중순~
+ 9월 중순」 → 문맥상 가장 가까운 날짜로 환산\n\n■ 출
+ 처\n05_Health_and_Travel_Risk_2027_2036.md — §3 2036
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:INFERRED
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360717-20360918-99bdbd06
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360717
+DTEND;VALUE=DATE:20360919
+SUMMARY:[여행 금지] 2036 장거리·해외 이동 절대 회피
+DESCRIPTION:■ 요약\nRed Blackout 기간 (2036-07-17 ~ 2036-09-18).\n\n
+ ■ 예상 리스크\n2036년 7월 중순~9월 중순은 장거리 비행 
+ 금지 1순위! 시차 피로와 기내 기압 변화조차 심혈관에 
+ 부담이 될 수 있으므로 거주지에서 편안히 휴양하라.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-07-17 ~ 2036-
+ 09-18\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 여행
+  절대 회피
+CATEGORIES:신호:위험,영역:여행,단위:구간,행동:금지
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360722-20360722-166f6dd2
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360722
+DTEND;VALUE=DATE:20360723
+SUMMARY:[RZ5] ⚠ 생명력 최대 압박일 (심장·척추·동맥)
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 날짜\n2036-07-22\n\n
+ ■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360722-20360722-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360722
+DTEND;VALUE=DATE:20360723
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-07-22\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360723-20360723-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360723
+DTEND;VALUE=DATE:20360724
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-07-23\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360807-20360807-0cc4e94b
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360807
+DTEND;VALUE=DATE:20360808
+SUMMARY:[RZ5] 심혈관 경보일 (8월)
+DESCRIPTION:■ 요약\n생명관리 피크 ② 경보일.\n\n■ 날짜\n2
+ 036-08-07\n\n■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ
+ 5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360807-20360807-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360807
+DTEND;VALUE=DATE:20360808
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-08-07\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360821-20360821-c6cd6322
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360821
+DTEND;VALUE=DATE:20360822
+SUMMARY:[여행] 이동 고위험일
+DESCRIPTION:■ 요약\n여행 금지 구간 안의 핵심 위험일.\n\n
+ ■ 행동수칙\n장거리 항공 이동\, 오지/해상 여행\, 직접 
+ 장거리 렌터카 운전을 피하라.\n\n■ 날짜\n2036-08-21\n\n■ 
+ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §3 핵심 위험 요
+ 인
+CATEGORIES:신호:위험,영역:여행,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360825-20360917-c923b991
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360825
+DTEND;VALUE=DATE:20360918
+SUMMARY:[여행] 일정·예약 혼선 가중 구간
+DESCRIPTION:■ 요약\n연착·결항·예약/계약 착오가 잦은 구
+ 간.\n\n■ 날짜\n2036-08-25 ~ 2036-09-17\n\n■ 출처\n05_Health_and_T
+ ravel_Risk_2027_2036.md — §3 핵심 위험 요인
+CATEGORIES:신호:주의,영역:여행,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:여행
+X-RC-UNIT:구간
+X-RC-SIGNAL:주의
+X-RC-DATE:EXACT
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360827-20360827-c44acf8f
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360827
+DTEND;VALUE=DATE:20360828
+SUMMARY:[RZ5] 생명력 압박 경보일 4차
+DESCRIPTION:■ 요약\n최우선 생명관리 구간. 향후 10년 전체
+ 에서 신체 생명력(Vitality)에 가장 거대한 압력이 걸리는 
+ 구간. 심혈관계(관상동맥·혈압·부정맥)\, 척추\, 전립선
+ /신장 계통에 무리가 가기 쉽다.\n\n■ 날짜\n2036-08-27\n\n
+ ■ 출처\n05_Health_and_Travel_Risk_2027_2036.md — §2 RZ5
+CATEGORIES:신호:위험,영역:건강,단위:일자
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:일자
+X-RC-SIGNAL:위험
+X-RC-DATE:EXACT
+X-RC-CODE:RZ5
+END:VEVENT
+BEGIN:VEVENT
+UID:rc05-20360901-20361130-7839a1e0
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360901
+DTEND;VALUE=DATE:20361201
+SUMMARY:[건강] ★ 활력 재생 시작 (2036년 가을)
+DESCRIPTION:■ 요약\n이 고비만 현명하게 넘기면 2036년 가을
+ 부터 놀라운 활력 재생이 시작된다.\n\n■ 날짜\n2036-09-01 
+ ~ 2036-11-30\n원문 표기 「2036년 가을부터」 → 문맥상 가
+ 장 가까운 날짜로 환산\n\n■ 출처\n05_Health_and_Travel_Risk_20
+ 27_2036.md — §2 RZ5
+CATEGORIES:신호:기회,영역:건강,단위:구간
+TRANSP:TRANSPARENT
+X-RC-CALENDAR:05
+X-RC-DOMAIN:건강
+X-RC-UNIT:구간
+X-RC-SIGNAL:기회
+X-RC-DATE:INFERRED
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,6 @@
 import { useCalendars } from '../store/roadmapStore';
 
-/** Picks one calendar by id. Callers label it and hide it when there is only one calendar. */
+/** Picks one calendar by id. Callers label it. */
 export function CalendarSelect({
   value,
   onChange,

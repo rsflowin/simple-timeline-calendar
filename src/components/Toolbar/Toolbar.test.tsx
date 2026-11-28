@@ -49,6 +49,8 @@ async function chooseFromMenu(item: RegExp) {
 async function importFromMenu(mode: 'Add' | 'Replace' = 'Add') {
   const user = await chooseFromMenu(/^Import…/);
   const dialog = screen.getByRole('dialog', { name: 'Import' });
+  // The target calendar shows even when it is the only one.
+  expect(within(dialog).getByRole('combobox', { name: 'Into calendar' })).toHaveValue('default');
   await user.click(within(dialog).getByRole('radio', { name: new RegExp(`^${mode}`) }));
   await user.click(within(dialog).getByRole('button', { name: 'Choose file…' }));
   return dialog;
@@ -204,6 +206,7 @@ describe('Toolbar menu', () => {
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: true,
+      groupBy: 'tag',
       colorBy: 'tag',
     });
     const user = userEvent.setup();
@@ -216,6 +219,11 @@ describe('Toolbar menu', () => {
     expect(perTag).toBeChecked();
     expect(headers).toBeChecked();
     expect(headers).toBeEnabled();
+
+    const groupBy = within(screen.getByRole('radiogroup', { name: 'Group rows by' }));
+    await user.click(groupBy.getByRole('radio', { name: /^Calendar/ }));
+    expect(usePrefs.getState().groupBy).toBe('calendar');
+    expect(headers).toHaveAccessibleName(/Show calendar headers/);
 
     await user.click(headers);
     expect(usePrefs.getState().groupLabels).toBe(false);

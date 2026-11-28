@@ -9,6 +9,8 @@ export type CalendarMode = 'week' | 'month' | 'year';
 export type DragBehavior = 'none' | 'scroll' | 'task';
 /** Bar colour source: the task's first tag, or its calendar. */
 export type ColorBy = 'tag' | 'calendar';
+/** Timeline row groups: by the task's first tag, or by its calendar. */
+export type GroupBy = 'tag' | 'calendar';
 
 interface Prefs {
   view: ViewMode;
@@ -20,6 +22,7 @@ interface Prefs {
   tagRowMode: TagRowMode;
   /** Timeline: a header above each tag's rows (with Pack rows on, one row per tag). */
   groupLabels: boolean;
+  groupBy: GroupBy;
   colorBy: ColorBy;
   tagFilter: string[];
   clickCreate: boolean;
@@ -39,6 +42,7 @@ export const usePrefs = create<Prefs>()(
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: true,
+      groupBy: 'tag',
       colorBy: 'tag',
       tagFilter: [],
       clickCreate: true,
@@ -55,6 +59,7 @@ export const usePrefs = create<Prefs>()(
         packRows,
         tagRowMode,
         groupLabels,
+        groupBy,
         colorBy,
         tagFilter,
         clickCreate,
@@ -67,6 +72,7 @@ export const usePrefs = create<Prefs>()(
         packRows,
         tagRowMode,
         groupLabels,
+        groupBy,
         colorBy,
         tagFilter,
         clickCreate,

@@ -6,6 +6,7 @@ import {
   usePrefs,
   type CalendarMode,
   type ColorBy,
+  type GroupBy,
   type DragBehavior,
   type ViewMode,
 } from '../../store/prefsStore';
@@ -68,6 +69,11 @@ const TAG_ROW_OPTIONS: readonly { value: TagRowMode; label: string; description:
     label: 'Pack tags together',
     description: "Tags whose tasks don't overlap share rows, to save space.",
   },
+];
+
+const GROUP_BY_OPTIONS: readonly { value: GroupBy; label: string; description: string }[] = [
+  { value: 'tag', label: 'Tag', description: "Timeline rows grouped by each task's first tag." },
+  { value: 'calendar', label: 'Calendar', description: 'Timeline rows grouped by calendar.' },
 ];
 
 const COLOR_BY_OPTIONS: readonly { value: ColorBy; label: string; description: string }[] = [
@@ -194,6 +200,8 @@ function DisplayButton() {
   const packRows = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
   const groupLabels = usePrefs((s) => s.groupLabels);
+  const groupBy = usePrefs((s) => s.groupBy);
+  const groupById = useId();
   const setPrefs = usePrefs((s) => s.set);
   const [anchor, setAnchor] = useState<DOMRect | null>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -221,6 +229,23 @@ function DisplayButton() {
       {anchor && (
         <Popover anchor={anchor} label="Display" onClose={close}>
           <div className={cx(styles.panel, styles.submenu)}>
+            <div id={groupById} className={styles.sectionLabel}>
+              Group rows by
+            </div>
+            <div role="radiogroup" aria-labelledby={groupById} className={styles.radioGroup}>
+              {GROUP_BY_OPTIONS.map((opt) => (
+                <Option
+                  key={opt.value}
+                  type="radio"
+                  name="groupBy"
+                  checked={groupBy === opt.value}
+                  label={opt.label}
+                  description={opt.description}
+                  onChange={() => setPrefs({ groupBy: opt.value })}
+                />
+              ))}
+            </div>
+            <hr className={styles.sep} />
             <Option
               type="checkbox"
               checked={packRows}
@@ -247,8 +272,8 @@ function DisplayButton() {
               type="checkbox"
               checked={groupLabels}
               disabled={!headersApply}
-              label="Show tag headers"
-              description="Timeline: a label above each tag's rows."
+              label={groupBy === 'calendar' ? 'Show calendar headers' : 'Show tag headers'}
+              description={`Timeline: a label above each ${groupBy === 'calendar' ? 'calendar' : 'tag'}'s rows.`}
               onChange={(v) => setPrefs({ groupLabels: v })}
             />
             {!headersApply && (

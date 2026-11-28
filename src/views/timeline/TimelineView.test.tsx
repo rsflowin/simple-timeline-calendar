@@ -53,6 +53,7 @@ describe('TimelineView', () => {
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: false,
+      groupBy: 'tag',
       colorBy: 'tag',
       tagFilter: [],
       clickCreate: true,
@@ -78,6 +79,20 @@ describe('TimelineView', () => {
     expect(tops()).toEqual(['28px', '84px', '84px']);
     act(() => usePrefs.setState({ tagRowMode: 'compact' }));
     expect(screen.queryByText('No tag')).toBeNull();
+  });
+
+  it('groups rows by calendar under calendar-name headers when Group rows by is Calendar', () => {
+    const work = { id: 'work', name: 'Work', color: 'green' as const, hidden: false };
+    useRoadmap.getState().load([DEFAULT_CALENDAR, work], {
+      default: doc,
+      work: { tags: [], tasks: [task('w', 0, 1, ['red'])] },
+    });
+    usePrefs.setState({ groupLabels: true, groupBy: 'calendar' });
+    render(<TimelineView />);
+    expect(screen.getByText(DEFAULT_CALENDAR.name)).toBeInTheDocument();
+    expect(screen.getByText('Work')).toBeInTheDocument();
+    // Default: header, a+c then b; Work: header, w — w's tag doesn't pull it into Default's rows
+    expect(tops(['a', 'b', 'c', 'w'])).toEqual(['28px', '60px', '28px', '116px']);
   });
 
   it('publishes the month at the centre for the toolbar title', () => {

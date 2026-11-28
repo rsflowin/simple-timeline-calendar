@@ -81,12 +81,11 @@ export function ImportDialog({ open, onClose }: { open: boolean; onClose(): void
         <div className={styles.body}>
           <h2 className={styles.heading}>Import</h2>
           <p className={styles.hint}>JSON (from Export) or iCalendar (.ics).</p>
-          {calendars.length > 1 && (
-            <label className={styles.option}>
-              <span>Into calendar</span>
-              <CalendarSelect value={calendarId} onChange={setPicked} />
-            </label>
-          )}
+          {/* Shown even with one calendar, so the target is never a surprise. */}
+          <label className={styles.option}>
+            <span>Into calendar</span>
+            <CalendarSelect value={calendarId} onChange={setPicked} />
+          </label>
           <div role="radiogroup" aria-label="Mode" className={styles.formats}>
             {MODES.map((m) => (
               <label key={m.value} className={styles.option}>
