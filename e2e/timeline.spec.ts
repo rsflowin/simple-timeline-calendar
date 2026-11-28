@@ -91,7 +91,7 @@ test('Export JSON downloads a file containing the task', async ({ page }) => {
 
 test('tasks survive a reload and appear in another browser context', async ({ page, browser }) => {
   const saved = page.waitForResponse(
-    (r) => r.url().endsWith('/api/roadmap') && r.request().method() === 'PUT' && r.ok(),
+    (r) => r.url().endsWith('/api/calendars/default') && r.request().method() === 'PUT' && r.ok(),
   );
   await createTask(page, 0, 2, 'Design');
   await expect(page.getByRole('button', { name: 'Design, Nov 13 – Nov 15' })).toBeVisible();
@@ -110,7 +110,7 @@ test('tasks survive a reload and appear in another browser context', async ({ pa
 
     // Editing from the first page while the second is stale triggers a conflict warning on the second
     const saved2 = page.waitForResponse(
-      (r) => r.url().endsWith('/api/roadmap') && r.request().method() === 'PUT' && r.ok(),
+      (r) => r.url().endsWith('/api/calendars/default') && r.request().method() === 'PUT' && r.ok(),
     );
     await createTask(page, 3, 4, 'Build');
     await saved2;
@@ -149,7 +149,7 @@ test('Import JSON saves a large multi-byte roadmap (> 64 KiB UTF-8) and survives
   expect(Buffer.byteLength(json, 'utf8')).toBeGreaterThan(65_536);
 
   const saved = page.waitForResponse(
-    (r) => r.url().endsWith('/api/roadmap') && r.request().method() === 'PUT' && r.ok(),
+    (r) => r.url().endsWith('/api/calendars/default') && r.request().method() === 'PUT' && r.ok(),
   );
   await page.getByRole('button', { name: 'Menu' }).click();
   await page.getByRole('button', { name: 'Import…' }).click();
@@ -377,7 +377,7 @@ test('consecutive saves of a 32–60 KB roadmap succeed without keepalive quota 
 
   for (const title of ['Follow-up 1', 'Follow-up 2', 'Follow-up 3']) {
     const saved = page.waitForResponse(
-      (r) => r.url().endsWith('/api/roadmap') && r.request().method() === 'PUT' && r.ok(),
+      (r) => r.url().endsWith('/api/calendars/default') && r.request().method() === 'PUT' && r.ok(),
     );
     await page.getByRole('button', { name: 'New task' }).click();
     const dialog = page.getByRole('dialog', { name: 'New task' });

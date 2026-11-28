@@ -1,16 +1,22 @@
-import { ConflictError, type SaveOptions, type StorageAdapter } from './StorageAdapter';
+import {
+  ConflictError,
+  memoBackend,
+  type Backend,
+  type SaveOptions,
+  type StorageAdapter,
+} from './StorageAdapter';
 
 /** Browser `keepalive` fetches fail above 64 KiB (UTF-8 bytes); stay safely below. */
 const KEEPALIVE_MAX_BYTES = 60_000;
 const encoder = new TextEncoder();
 
 /**
- * Persists the roadmap to the app server's `/api/roadmap` endpoints.
- * `baseUrl` defaults to same-origin (`''`) and can point to a remote server URL
- * (e.g. from a Tauri client) when needed.
+ * Persists one JSON document at `path` on the app server (`/api/calendars` or
+ * `/api/calendars/<id>`), tracking its ETag. `baseUrl` defaults to same-origin (`''`) and can
+ * point to a remote server URL (e.g. from a Tauri client) when needed.
  */
-export function httpStorageAdapter(baseUrl = ''): StorageAdapter {
-  const endpoint = `${baseUrl.replace(/\/$/, '')}/api/roadmap`;
+export function httpStorageAdapter(path: string, baseUrl = ''): StorageAdapter {
+  const endpoint = `${baseUrl.replace(/\/$/, '')}${path}`;
   let revision: string | null = null;
   let inFlight: Promise<void> | null = null;
 
@@ -75,5 +81,18 @@ export function httpStorageAdapter(baseUrl = ''): StorageAdapter {
       });
       if (!res.ok) throw new Error(`Failed to back up roadmap (${res.status})`);
     },
+
+    async remove() {
+      await inFlight; // a save still queued would recreate the file
+      const res = await fetch(endpoint, { method: 'DELETE', credentials: 'include' });
+      if (!res.ok) throw new Error(`Failed to delete calendar (${res.status})`);
+      revision = null;
+    },
   };
+}
+
+export function httpBackend(baseUrl = ''): Backend {
+  return memoBackend(httpStorageAdapter('/api/calendars', baseUrl), (id) =>
+    httpStorageAdapter(`/api/calendars/${encodeURIComponent(id)}`, baseUrl),
+  );
 }

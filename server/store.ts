@@ -10,6 +10,7 @@ export class StoreConflictError extends Error {
   }
 }
 
+/** Calendar documents by calendar id, plus the calendar list (`*Index`). */
 export interface RoadmapStore {
   load(roadmapId: string): Promise<StoredRoadmap | null>;
   /**
@@ -20,6 +21,11 @@ export interface RoadmapStore {
    */
   save(roadmapId: string, json: string, expectedRevision?: string | null): Promise<StoredRoadmap>;
   backup(roadmapId: string, json: string): Promise<void>;
+  /** Moves the calendar's file into backups/; a no-op when it has none. */
+  remove(roadmapId: string): Promise<void>;
+  /** The calendar list; created (migrating a legacy roadmap.json) on first access. */
+  loadIndex(): Promise<StoredRoadmap>;
+  saveIndex(json: string, expectedRevision?: string | null): Promise<StoredRoadmap>;
 }
 
 const VALID_ID = /^[a-zA-Z0-9_-]{1,64}$/;

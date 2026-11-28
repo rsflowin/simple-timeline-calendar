@@ -13,6 +13,7 @@ function Harness({ initial = [] }: { initial?: string[] }) {
   const [value, setValue] = useState(initial);
   return (
     <TagInput
+      calendarId="default"
       value={value}
       onChange={(ids) => {
         selected = ids;
@@ -22,7 +23,7 @@ function Harness({ initial = [] }: { initial?: string[] }) {
   );
 }
 
-const tags = () => useRoadmap.getState().history.present.tags;
+const tags = () => useRoadmap.getState().history.present.default.tags;
 const idOf = (name: string) => tags().find((t) => t.name === name)!.id;
 
 describe('TagInput', () => {

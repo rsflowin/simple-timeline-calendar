@@ -31,7 +31,7 @@ const deleteSelected = () => {
   const id = useUi.getState().selectedId;
   // only from inside the view: Delete on a toolbar button must not hit an off-screen selection
   if (!id || !document.activeElement?.closest('main')) return;
-  roadmap.commit((d) => deleteTask(d, id));
+  roadmap.commitTask(id, (d) => deleteTask(d, id));
   ui.select(null);
   ui.peek(null);
   focusView();

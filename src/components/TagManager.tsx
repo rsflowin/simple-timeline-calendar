@@ -2,16 +2,21 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode 
 import { createTag, deleteTag, reorderTags, updateTag } from '../domain/doc';
 import { LIMITS, TAG_COLORS, type Tag, type TagColor } from '../domain/types';
 import { flushAutosave } from '../storage/autosave';
-import { useDoc, useRoadmap } from '../store/roadmapStore';
+import { defaultCalendarId, useCalendarDoc, useCalendars, useRoadmap } from '../store/roadmapStore';
+import { CalendarSelect } from './CalendarSelect';
 import { SortableList } from './SortableList';
 import styles from './TagManager.module.css';
 
 const colorName = (c: TagColor) => c[0].toUpperCase() + c.slice(1);
 
-/** Tag manager dialog (TAG-5): add, rename, recolour, reorder, delete. Every change is one undo step. */
+/** Tag manager dialog (TAG-5): add, rename, recolour, reorder, delete. Every change is one undo
+ * step. Tags belong to a calendar; the picker chooses which calendar's tags to manage. */
 export function TagManager({ open, onClose }: { open: boolean; onClose(): void }) {
   const ref = useRef<HTMLDialogElement>(null);
-  const tags = useDoc().tags;
+  const calendars = useCalendars();
+  const [picked, setPicked] = useState<string | null>(null);
+  const calendarId = calendars.some((c) => c.id === picked) ? picked! : defaultCalendarId();
+  const tags = useCalendarDoc(calendarId).tags;
   const commit = useRoadmap((s) => s.commit);
 
   useEffect(() => {
@@ -30,6 +35,12 @@ export function TagManager({ open, onClose }: { open: boolean; onClose(): void }
       {open && (
         <div className={styles.body}>
           <h2 className={styles.heading}>Manage tags</h2>
+          {calendars.length > 1 && (
+            <label className={styles.line}>
+              <span>Calendar</span>
+              <CalendarSelect value={calendarId} onChange={setPicked} />
+            </label>
+          )}
           {tags.length > 1 && (
             <p className={styles.hint}>
               Drag to reorder tags; determines row order in Dedicated display mode.
@@ -44,13 +55,13 @@ export function TagManager({ open, onClose }: { open: boolean; onClose(): void }
               itemLabel={(t) => t.name}
               className={styles.list}
               onReorder={(ids) => {
-                commit((d) => reorderTags(d, ids));
+                commit(calendarId, (d) => reorderTags(d, ids));
                 flushAutosave();
               }}
-              renderItem={(t, handle) => <TagRow tag={t} handle={handle} />}
+              renderItem={(t, handle) => <TagRow calendarId={calendarId} tag={t} handle={handle} />}
             />
           )}
-          <AddTag />
+          <AddTag calendarId={calendarId} />
           <footer className={styles.footer}>
             <button type="button" onClick={close}>
               Done
@@ -62,7 +73,7 @@ export function TagManager({ open, onClose }: { open: boolean; onClose(): void }
   );
 }
 
-function TagRow({ tag, handle }: { tag: Tag; handle: ReactNode }) {
+function TagRow({ calendarId, tag, handle }: { calendarId: string; tag: Tag; handle: ReactNode }) {
   const commit = useRoadmap((s) => s.commit);
   // null = not being edited, so the input follows the doc (e.g. after undo)
   const [draft, setDraft] = useState<string | null>(null);
@@ -72,7 +83,7 @@ function TagRow({ tag, handle }: { tag: Tag; handle: ReactNode }) {
   const rename = () => {
     if (draft === null) return;
     try {
-      commit((d) => updateTag(d, tag.id, { name: draft }));
+      commit(calendarId, (d) => updateTag(d, tag.id, { name: draft }));
       setDraft(null);
     } catch (err) {
       setError((err as Error).message);
@@ -106,25 +117,16 @@ function TagRow({ tag, handle }: { tag: Tag; handle: ReactNode }) {
           onBlur={rename}
           onKeyDown={onKeyDown}
         />
-        <div role="group" aria-label={`${tag.name} colour`} className={styles.swatches}>
-          {TAG_COLORS.map((c) => (
-            <button
-              key={c}
-              type="button"
-              aria-label={colorName(c)}
-              title={colorName(c)}
-              aria-pressed={c === tag.color}
-              className={styles.swatch}
-              style={{ background: `var(--tag-${c}-bg)`, borderColor: `var(--tag-${c}-fg)` }}
-              onClick={() => commit((d) => updateTag(d, tag.id, { color: c }))}
-            />
-          ))}
-        </div>
+        <ColorSwatches
+          label={`${tag.name} colour`}
+          value={tag.color}
+          onChange={(c) => commit(calendarId, (d) => updateTag(d, tag.id, { color: c }))}
+        />
         <button
           type="button"
           aria-label={`Delete ${tag.name}`}
           className={styles.delete}
-          onClick={() => commit((d) => deleteTag(d, tag.id))}
+          onClick={() => commit(calendarId, (d) => deleteTag(d, tag.id))}
         >
           Delete
         </button>
@@ -138,7 +140,35 @@ function TagRow({ tag, handle }: { tag: Tag; handle: ReactNode }) {
   );
 }
 
-function AddTag() {
+/** The palette as pressable dots; tags and calendars share it. */
+export function ColorSwatches({
+  label,
+  value,
+  onChange,
+}: {
+  label: string;
+  value: TagColor;
+  onChange(color: TagColor): void;
+}) {
+  return (
+    <div role="group" aria-label={label} className={styles.swatches}>
+      {TAG_COLORS.map((c) => (
+        <button
+          key={c}
+          type="button"
+          aria-label={colorName(c)}
+          title={colorName(c)}
+          aria-pressed={c === value}
+          className={styles.swatch}
+          style={{ background: `var(--tag-${c}-bg)`, borderColor: `var(--tag-${c}-fg)` }}
+          onClick={() => onChange(c)}
+        />
+      ))}
+    </div>
+  );
+}
+
+function AddTag({ calendarId }: { calendarId: string }) {
   const commit = useRoadmap((s) => s.commit);
   const [name, setName] = useState('');
   const [error, setError] = useState<string | null>(null);
@@ -149,7 +179,7 @@ function AddTag() {
       onSubmit={(e) => {
         e.preventDefault();
         try {
-          commit((d) => createTag(d, name));
+          commit(calendarId, (d) => createTag(d, name));
           setName('');
         } catch (err) {
           setError((err as Error).message);

@@ -4,7 +4,7 @@ import { addTask } from '../domain/doc';
 import { LIMITS } from '../domain/types';
 import { flushAutosave } from '../storage/autosave';
 import { usePrefs } from '../store/prefsStore';
-import { useRoadmap } from '../store/roadmapStore';
+import { defaultCalendarId, showCalendar, useRoadmap } from '../store/roadmapStore';
 import { useUi } from '../store/uiStore';
 import { Popover } from './Popover';
 import styles from './QuickCreate.module.css';
@@ -37,7 +37,9 @@ function QuickCreateForm({
       try {
         // the active filter's tags, so the new task doesn't vanish
         const tagIds = usePrefs.getState().tagFilter;
-        commit((d) => addTask(d, { title, details: '', start, end, tagIds }));
+        const calendarId = defaultCalendarId();
+        commit(calendarId, (d) => addTask(d, { title, details: '', start, end, tagIds }));
+        showCalendar(calendarId);
         flushAutosave();
       } catch (err) {
         setError((err as Error).message);

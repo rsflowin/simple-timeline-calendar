@@ -1,6 +1,15 @@
 import { isValidISODate } from './dates';
 import { newId } from './id';
-import { LIMITS, TAG_COLORS, type RoadmapDoc, type Tag, type TagColor, type Task } from './types';
+import {
+  LIMITS,
+  TAG_COLORS,
+  type Calendar,
+  type Docs,
+  type RoadmapDoc,
+  type Tag,
+  type TagColor,
+  type Task,
+} from './types';
 
 export type TaskInput = Pick<Task, 'title' | 'details' | 'start' | 'end' | 'tagIds'>;
 
@@ -88,6 +97,95 @@ export function mergeRoadmap(
   return { doc, added, updated, skipped };
 }
 
+/** The calendar holding task `id`. Task ids are unique across calendars (see `uniqueIds`). */
+export function calendarOfTask(docs: Docs, id: string): string | undefined {
+  return Object.keys(docs).find((c) => docs[c].tasks.some((t) => t.id === id));
+}
+
+/**
+ * Moves a task to another calendar, applying `input` (its `tagIds` must already be ids in `to`,
+ * see `mapTagsByName`). Keeps id and createdAt. Only the two calendars change.
+ */
+export function moveTask(
+  docs: Docs,
+  id: string,
+  to: string,
+  input: TaskInput,
+  now = new Date().toISOString(),
+): Docs {
+  const from = calendarOfTask(docs, id);
+  if (from === undefined) return docs;
+  if (from === to) {
+    const next = updateTask(docs[to], id, input, now);
+    return next === docs[to] ? docs : { ...docs, [to]: next };
+  }
+  const old = docs[from].tasks.find((t) => t.id === id)!;
+  const target = addTask(docs[to] ?? EMPTY_DOC, input, id, now);
+  const i = target.tasks.length - 1;
+  return {
+    ...docs,
+    [from]: deleteTask(docs[from], id),
+    [to]: {
+      ...target,
+      tasks: target.tasks.with(i, { ...target.tasks[i], createdAt: old.createdAt }),
+    },
+  };
+}
+
+/** Tag ids of `from` → the same-named tags of `to`; tags `to` lacks are dropped. */
+export function mapTagsByName(
+  from: RoadmapDoc,
+  to: RoadmapDoc,
+  tagIds: readonly string[],
+): string[] {
+  return tagIds.flatMap((id) => {
+    const tag = from.tags.find((t) => t.id === id);
+    const same = tag && findTagByName(to, tag.name);
+    return same ? [same.id] : [];
+  });
+}
+
+/**
+ * Gives new ids to tasks and tags of `doc` whose ids another calendar already uses, so that a
+ * task id names exactly one task app-wide. Used after importing into a calendar.
+ */
+export function uniqueIds(doc: RoadmapDoc, others: readonly RoadmapDoc[]): RoadmapDoc {
+  const taken = new Set(others.flatMap((d) => [...d.tasks, ...d.tags].map((x) => x.id)));
+  const tagMap = new Map<string, string>();
+  const tags = doc.tags.map((t) => {
+    if (!taken.has(t.id)) return t;
+    const id = newId();
+    tagMap.set(t.id, id);
+    return { ...t, id };
+  });
+  if (!tagMap.size && !doc.tasks.some((t) => taken.has(t.id))) return doc;
+  const tasks = doc.tasks.map((t) => ({
+    ...t,
+    id: taken.has(t.id) ? newId() : t.id,
+    tagIds: t.tagIds.map((g) => tagMap.get(g) ?? g),
+  }));
+  return { tasks, tags };
+}
+
+/** Least-used colour, first in palette order: colours repeat only once all are taken. */
+export function nextColor(used: readonly { color: TagColor }[]): TagColor {
+  const uses = (c: TagColor) => used.filter((t) => t.color === c).length;
+  return TAG_COLORS.reduce((best, c) => (uses(c) < uses(best) ? c : best));
+}
+
+/** Validated new calendar, coloured like a new tag. */
+export function newCalendar(calendars: readonly Calendar[], name: string, id = newId()): Calendar {
+  return { id, name: checkCalendarName(name), color: nextColor(calendars), hidden: false };
+}
+
+export function checkCalendarName(name: string): string {
+  const trimmed = name.trim();
+  if (!trimmed) throw new Error('Calendar name is required');
+  if (trimmed.length > LIMITS.calendarName)
+    throw new Error(`Calendar name is longer than ${LIMITS.calendarName} characters`);
+  return trimmed;
+}
+
 export function deleteTask(doc: RoadmapDoc, id: string): RoadmapDoc {
   if (!doc.tasks.some((t) => t.id === id)) return doc;
   return { ...doc, tasks: doc.tasks.filter((t) => t.id !== id) };
@@ -110,10 +208,10 @@ function checkTagName(doc: RoadmapDoc, name: string, selfId?: string): string {
 
 /** Caller passes the id so it can select the new tag right away. */
 export function createTag(doc: RoadmapDoc, name: string, id = newId()): RoadmapDoc {
-  // Least-used colour, first in palette order: colours repeat only once all are taken.
-  const uses = (c: TagColor) => doc.tags.filter((t) => t.color === c).length;
-  const color = TAG_COLORS.reduce((best, c) => (uses(c) < uses(best) ? c : best));
-  return { ...doc, tags: [...doc.tags, { id, name: checkTagName(doc, name), color }] };
+  return {
+    ...doc,
+    tags: [...doc.tags, { id, name: checkTagName(doc, name), color: nextColor(doc.tags) }],
+  };
 }
 
 /** Returns `doc` itself when nothing changes. */

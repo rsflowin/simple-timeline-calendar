@@ -144,7 +144,7 @@ describe('TaskPeek', () => {
     fireEvent.change(screen.getByLabelText('Title'), { target: { value: 'Renamed' } });
     fireEvent.change(screen.getByLabelText('End'), { target: { value: '2099-1-2' } });
     fireEvent.click(screen.getByRole('button', { name: 'Save' }));
-    const saved = useRoadmap.getState().history.present.tasks.find((t) => t.id === 'span')!;
+    const saved = useRoadmap.getState().history.present.default.tasks.find((t) => t.id === 'span')!;
     expect(saved.title).toBe('Renamed');
     expect(saved.end).toBe('2099-01-02');
     expect(useUi.getState().peekId).toBeNull();
@@ -152,7 +152,7 @@ describe('TaskPeek', () => {
 
   it('keeps edits when switching to another task or closing; Cancel discards them', () => {
     const title = (id: string) =>
-      useRoadmap.getState().history.present.tasks.find((t) => t.id === id)!.title;
+      useRoadmap.getState().history.present.default.tasks.find((t) => t.id === id)!.title;
     const { rerender, unmount } = render(<TaskPeek id="span" />);
     fireEvent.change(screen.getByLabelText('Title'), { target: { value: 'Kept' } });
     rerender(<TaskPeek id="now" />);
@@ -171,7 +171,9 @@ describe('TaskPeek', () => {
   it('follows a drag underneath without losing what was typed', () => {
     render(<TaskPeek id="span" />);
     fireEvent.change(screen.getByLabelText('Title'), { target: { value: 'Typed' } });
-    act(() => useRoadmap.getState().commit((d) => updateTask(d, 'span', { end: '2099-01-01' })));
+    act(() =>
+      useRoadmap.getState().commit('default', (d) => updateTask(d, 'span', { end: '2099-01-01' })),
+    );
     expect(screen.getByLabelText('End')).toHaveValue('2099-01-01');
     expect(screen.getByLabelText('Title')).toHaveValue('Typed');
   });
@@ -179,7 +181,9 @@ describe('TaskPeek', () => {
   it('deletes the task from the panel', () => {
     render(<TaskPeek id="span" />);
     fireEvent.click(screen.getByRole('button', { name: 'Delete' }));
-    expect(useRoadmap.getState().history.present.tasks.some((t) => t.id === 'span')).toBe(false);
+    expect(useRoadmap.getState().history.present.default.tasks.some((t) => t.id === 'span')).toBe(
+      false,
+    );
     expect(useUi.getState().peekId).toBeNull();
   });
 

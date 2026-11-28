@@ -2,11 +2,13 @@ import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent } from 're
 import { createTag, findTagByName } from '../../domain/doc';
 import { newId } from '../../domain/id';
 import type { Tag } from '../../domain/types';
-import { useDoc, useRoadmap } from '../../store/roadmapStore';
+import { useCalendarDoc, useRoadmap } from '../../store/roadmapStore';
 import { TagChip } from '../TagChip';
 import styles from './TagInput.module.css';
 
 interface TagInputProps {
+  /** Calendar whose tags are offered and where new tags are created. */
+  calendarId: string;
   /** Selected tag ids. */
   value: string[];
   onChange(ids: string[]): void;
@@ -17,8 +19,8 @@ interface TagInputProps {
 type Option = { tag: Tag } | { create: string };
 
 /** Notion-style tag picker (TAG-1 … TAG-4), an ARIA combobox. */
-export function TagInput({ value, onChange, id }: TagInputProps) {
-  const doc = useDoc();
+export function TagInput({ calendarId, value, onChange, id }: TagInputProps) {
+  const doc = useCalendarDoc(calendarId);
   const commit = useRoadmap((s) => s.commit);
   const [text, setText] = useState('');
   const [open, setOpen] = useState(false);
@@ -62,7 +64,7 @@ export function TagInput({ value, onChange, id }: TagInputProps) {
       // Commit now: addTask/updateTask drop tag ids that aren't in the doc yet.
       tagId = newId();
       try {
-        commit((d) => createTag(d, option.create, tagId));
+        commit(calendarId, (d) => createTag(d, option.create, tagId));
       } catch (err) {
         setError((err as Error).message);
         return;

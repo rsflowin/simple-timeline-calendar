@@ -8,11 +8,26 @@ import {
   type ReactNode,
 } from 'react';
 import { formatWeekday, isValidISODate, parseDateInput, toDayIndex } from '../../domain/dates';
-import { addTask, deleteTask, updateTask, type TaskInput } from '../../domain/doc';
-import { LIMITS, type RoadmapDoc } from '../../domain/types';
+import {
+  addTask,
+  calendarOfTask,
+  deleteTask,
+  EMPTY_DOC,
+  mapTagsByName,
+  moveTask,
+  type TaskInput,
+} from '../../domain/doc';
+import { LIMITS, type Docs } from '../../domain/types';
 import { flushAutosave } from '../../storage/autosave';
-import { useDoc, useRoadmap } from '../../store/roadmapStore';
+import {
+  defaultCalendarId,
+  showCalendar,
+  useCalendars,
+  useDoc,
+  useRoadmap,
+} from '../../store/roadmapStore';
 import { useUi } from '../../store/uiStore';
+import { CalendarSelect } from '../CalendarSelect';
 import { Icon } from '../Icon';
 import { TagInput } from '../TagInput/TagInput';
 import styles from './TaskDialog.module.css';
@@ -77,7 +92,14 @@ export function TaskForm({
   onClose?(): void;
   onDeleted?(): void;
 }) {
-  const commit = useRoadmap((s) => s.commit);
+  const commitDocs = useRoadmap((s) => s.commitDocs);
+  const calendars = useCalendars();
+  // a new task starts in the default calendar; an edited one in its own
+  const [calendarId, setCalendarId] = useState(() =>
+    id === undefined
+      ? defaultCalendarId()
+      : (calendarOfTask(useRoadmap.getState().history.present, id) ?? defaultCalendarId()),
+  );
   const closeDialog = useUi((s) => s.close);
   const close = onClose ?? closeDialog;
   // only the fields the user changed: the rest follow `initial`, so a drag or undo underneath
@@ -101,13 +123,27 @@ export function TaskForm({
   // Inline (side peek): leaving the panel — another task, Esc, ✕ — keeps valid edits.
   // Save, Cancel and Delete clear this first.
   const saveOnLeave = useRef<(() => void) | null>(null);
-  const changed = JSON.stringify(form) !== JSON.stringify(initial);
+  const [initialCalendar] = useState(calendarId);
+  const changed =
+    JSON.stringify(form) !== JSON.stringify(initial) || calendarId !== initialCalendar;
   useEffect(() => {
     saveOnLeave.current =
       inline && id !== undefined && changed && canSave
-        ? () => commit((d) => (d.tasks.some((t) => t.id === id) ? updateTask(d, id, form) : d))
+        ? () => commitDocs((docs) => moveTask(docs, id, calendarId, form))
         : null;
   });
+  /** Tags follow by name; ones the other calendar lacks drop out, visibly, before Save. */
+  const changeCalendar = (to: string) => {
+    const { present } = useRoadmap.getState().history;
+    set({
+      tagIds: mapTagsByName(
+        present[calendarId] ?? EMPTY_DOC,
+        present[to] ?? EMPTY_DOC,
+        form.tagIds,
+      ),
+    });
+    setCalendarId(to);
+  };
   useEffect(
     () => () => {
       if (!saveOnLeave.current) return;
@@ -117,10 +153,10 @@ export function TaskForm({
     [],
   );
 
-  const run = (update: (doc: RoadmapDoc) => RoadmapDoc) => {
+  const run = (update: (docs: Docs) => Docs) => {
     saveOnLeave.current = null;
     try {
-      commit(update);
+      commitDocs(update);
       flushAutosave();
       close();
       return true;
@@ -132,7 +168,14 @@ export function TaskForm({
   // a date field still holding half-typed text marks itself aria-invalid; don't save the stale date
   const save = (el: HTMLFormElement) => {
     if (canSave && !el.querySelector('[aria-invalid="true"]'))
-      run((d) => (id === undefined ? addTask(d, form) : updateTask(d, id, form)));
+      if (
+        run((docs) =>
+          id === undefined
+            ? { ...docs, [calendarId]: addTask(docs[calendarId] ?? EMPTY_DOC, form) }
+            : moveTask(docs, id, calendarId, form),
+        )
+      )
+        showCalendar(calendarId);
   };
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -180,11 +223,18 @@ export function TaskForm({
           End date can&apos;t be before start date
         </p>
       )}
+      {calendars.length > 1 && (
+        <label className={styles.field}>
+          <span className={styles.label}>Calendar</span>
+          <CalendarSelect value={calendarId} onChange={changeCalendar} />
+        </label>
+      )}
       <div className={styles.field}>
         <label htmlFor={`${fieldId}-tags`} className={styles.label}>
           Tags
         </label>
         <TagInput
+          calendarId={calendarId}
           id={`${fieldId}-tags`}
           value={form.tagIds}
           onChange={(tagIds) => set({ tagIds })}
@@ -211,7 +261,11 @@ export function TaskForm({
             className={styles.delete}
             onClick={(e) => {
               const dialog = e.currentTarget.closest('dialog');
-              if (!run((d) => deleteTask(d, id))) return;
+              const deleted = run((docs) => {
+                const c = calendarOfTask(docs, id);
+                return c === undefined ? docs : { ...docs, [c]: deleteTask(docs[c], id) };
+              });
+              if (!deleted) return;
               useUi.getState().select(null);
               dialog?.close(); // now, not on re-render: a modal dialog won't let focus leave it
               onDeleted?.();

@@ -1,14 +1,59 @@
-import { EMPTY_DOC } from '../domain/doc';
-import { parseRoadmap, serializeRoadmap } from '../domain/schema';
-import type { RoadmapDoc } from '../domain/types';
-import type { StorageAdapter } from './StorageAdapter';
+import { EMPTY_DOC, uniqueIds } from '../domain/doc';
+import { parseCalendarIndex, parseRoadmap, serializeRoadmap } from '../domain/schema';
+import { DEFAULT_CALENDAR, type Calendar, type Docs, type RoadmapDoc } from '../domain/types';
+import type { Backend, StorageAdapter } from './StorageAdapter';
+
+/** `held` id for the calendar list itself (no calendar id is empty). */
+export const HELD_INDEX = '';
+
+/**
+ * Loads the calendar list, then every calendar on its own with `loadRoadmap`, so one unreadable
+ * calendar never empties another. `held` lists what must not be saved over yet (DATA-5): ids of
+ * calendars whose unreadable text has no backup, and `HELD_INDEX` when the list couldn't be read.
+ */
+export async function loadWorkspace(backend: Backend): Promise<{
+  calendars: Calendar[];
+  docs: Docs;
+  error: string | null;
+  unreadable: string | null;
+  held: string[];
+}> {
+  let calendars: Calendar[];
+  try {
+    const raw = await backend.index.load();
+    calendars = raw === null ? [DEFAULT_CALENDAR] : parseCalendarIndex(raw);
+  } catch (e) {
+    const reason = e instanceof Error ? e.message : String(e);
+    return {
+      calendars: [DEFAULT_CALENDAR],
+      docs: { [DEFAULT_CALENDAR.id]: EMPTY_DOC },
+      error: `Couldn't load the calendar list (${reason}). Reload before editing, or choose Start fresh to replace it.`,
+      unreadable: null,
+      held: [HELD_INDEX, DEFAULT_CALENDAR.id],
+    };
+  }
+  const results = await Promise.all(calendars.map((c) => loadRoadmap(backend.calendar(c.id))));
+  const docs: Record<string, RoadmapDoc> = {};
+  // ids must be unique app-wide; a copied file could break that
+  results.forEach((r, i) => (docs[calendars[i].id] = uniqueIds(r.doc, Object.values(docs))));
+  const errors = results.flatMap((r, i) => (r.error ? [`${calendars[i].name}: ${r.error}`] : []));
+  return {
+    calendars,
+    docs,
+    error: errors.length ? errors.join(' ') : null,
+    unreadable: results.find((r) => r.unreadable !== null)?.unreadable ?? null,
+    held: calendars.filter((_, i) => !results[i].backedUp).map((c) => c.id),
+  };
+}
 
 /**
  * Never throws on bad data: it is backed up and the app starts empty with a sentence to show.
  * `unreadable` is the raw text when parsing failed, so the UI can offer it for download.
  * `backedUp` is false only when that text exists nowhere else: don't save over it yet (DATA-5).
  */
-export async function loadRoadmap(adapter: StorageAdapter): Promise<{
+export async function loadRoadmap(
+  adapter: Pick<StorageAdapter, 'load' | 'save' | 'backup'>,
+): Promise<{
   doc: RoadmapDoc;
   error: string | null;
   unreadable: string | null;

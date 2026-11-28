@@ -1,0 +1,67 @@
+/* Toolbar button and popover body follow TagFilter */
+.button {
+  composes: button from './TagFilter.module.css';
+}
+
+.label {
+  composes: label from './TagFilter.module.css';
+}
+
+.active {
+  composes: active from './TagFilter.module.css';
+}
+
+.body {
+  composes: body from './TagFilter.module.css';
+}
+
+.list {
+  min-width: 260px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.name {
+  flex: 1;
+  min-width: 100px;
+}
+
+.delete {
+  flex: none;
+  border-color: transparent;
+  background: transparent;
+  color: var(--color-text-muted);
+}
+
+.delete:not(:disabled):hover {
+  color: var(--color-danger);
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.add {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--color-border);
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 13px;
+}

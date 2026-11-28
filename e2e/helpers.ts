@@ -10,13 +10,31 @@ const EMPTY_ROADMAP = JSON.stringify({
   tags: [],
 });
 
+const DEFAULT_ONLY = [{ id: 'default', name: 'Default', color: 'blue', hidden: false }];
+
+/** Seeds the calendar list and each calendar's document (unconditional writes). */
+export async function seed(
+  page: Page,
+  docs: Record<string, string>,
+  calendars: { id: string; name: string; color: string; hidden: boolean }[] = DEFAULT_ONLY,
+) {
+  const put = async (path: string, data: string) => {
+    const res = await page.request.put(path, {
+      headers: { 'Content-Type': 'application/json' },
+      data,
+    });
+    if (!res.ok()) throw new Error(`Failed to seed ${path}: ${res.status()}`);
+  };
+  await put(
+    '/api/calendars',
+    JSON.stringify({ format: 'timeline-calendar-calendars', version: 1, calendars }),
+  );
+  for (const [id, doc] of Object.entries(docs)) await put(`/api/calendars/${id}`, doc);
+}
+
 /** Pins the clock (timers keep running), seeds server state, and opens the app. */
 export async function openApp(page: Page, initialRoadmap = EMPTY_ROADMAP) {
-  const res = await page.request.put('/api/roadmap', {
-    headers: { 'Content-Type': 'application/json' },
-    data: initialRoadmap,
-  });
-  if (!res.ok()) throw new Error(`Failed to seed roadmap: ${res.status()}`);
+  await seed(page, { default: initialRoadmap });
   await page.clock.setFixedTime(new Date(`${TODAY}T10:00:00`));
   await page.goto('/');
 }

@@ -25,32 +25,33 @@ Exact versions are whatever is current stable when the project is scaffolded;
 ```
 src/
 ├─ domain/        Pure TypeScript. No React, no DOM, no storage.
-│  ├─ types.ts        Task, Tag, TagColor, RoadmapDoc, file format, limits
+│  ├─ types.ts        Task, Tag, TagColor, RoadmapDoc, Calendar, file formats, limits
 │  ├─ dates.ts        ISODate ⇄ DayIndex, weekday, ISO week, month helpers
 │  ├─ id.ts           newId() (randomUUID, with a fallback outside secure contexts)
-│  ├─ doc.ts          Pure task / tag operations on a RoadmapDoc
-│  ├─ spans.ts        Tag filter → day spans for layout
+│  ├─ doc.ts          Pure task / tag operations on a RoadmapDoc; moveTask between calendars
+│  ├─ spans.ts        Visible calendars → one doc (mergeVisible); tag filter → day spans
 │  ├─ packRows.ts     Row packing (TL-8/TL-9, CAL-3)
 │  ├─ scale.ts        Zoom levels, px per day, timeline header cells, range
 │  ├─ calendar.ts     Month grid, per-week bar segments, tasks-per-day counts
 │  ├─ drag.ts         Pure result of a move / resize / create gesture
 │  ├─ history.ts      Undo / redo stack
 │  ├─ ics.ts          Export tasks to iCalendar (.ics) and import .ics events
-│  └─ schema.ts       Validate + serialise a roadmap file (trust boundary)
+│  └─ schema.ts       Validate + serialise a roadmap file and the calendar list (trust boundary)
 ├─ store/
-│  ├─ roadmapStore.ts Tasks + tags + history; every mutation is one undo step
+│  ├─ roadmapStore.ts Calendar list + every calendar's doc + history; each mutation is one undo step
 │  ├─ prefsStore.ts   View preferences, persisted (not undoable)
 │  ├─ uiStore.ts      Transient UI: open dialog, selection, quick-create
 │  └─ statusStore.ts  Banner message + unreadable data to offer for download
 ├─ storage/
-│  ├─ StorageAdapter.ts      interface { load(), save(), backup() } + ConflictError
-│  ├─ httpStorageAdapter.ts  /api/roadmap HTTP implementation with ETag checks
+│  ├─ StorageAdapter.ts      interface { load(), save(), backup(), remove() }, Backend, ConflictError
+│  ├─ httpStorageAdapter.ts  /api/calendars[/<id>] HTTP implementation with ETag checks
 │  ├─ localStorageAdapter.ts local fallback / test implementation
-│  ├─ boot.ts                loadRoadmap(): safe startup load (DATA-5)
-│  ├─ autosave.ts            store → adapter, debounced
+│  ├─ boot.ts                loadWorkspace() / loadRoadmap(): safe startup load (DATA-5)
+│  ├─ autosave.ts            store → adapters, debounced, only what changed
 │  └─ fileTransfer.ts        Export (download) / Import (file picker)
 ├─ components/    Shared UI: Toolbar (incl. calendar nav), TaskDialog,
 │                 QuickCreate, TodayPanel, ExportDialog, ImportDialog,
+│                 CalendarFilter, CalendarSelect,
 │                 TagInput, TagChip, TagFilter, TagManager, SortableList,
 │                 Popover, StatusBanner
 ├─ views/
@@ -67,9 +68,10 @@ src/
 
 server/           Node HTTP API & static file server (reuses src/domain/schema.ts)
 ├─ store.ts       RoadmapStore interface + StoreConflictError
-├─ fileStore.ts   Atomic JSON persistence in DATA_DIR + backups/
+├─ fileStore.ts   Atomic JSON persistence in DATA_DIR (calendars.json, calendars/<id>.json,
+│                 backups/) + migration of a legacy roadmap.json
 ├─ auth.ts        resolveActor() seam for future login/session support
-├─ handler.ts     /api/health, /api/roadmap, /api/roadmap/backup
+├─ handler.ts     /api/health, /api/calendars, /api/calendars/<id>[/backup]
 └─ index.ts       Standalone HTTP server serving dist/ and /api/*
 ```
 
@@ -120,9 +122,20 @@ few hundred lines of pure, tested functions.
 
 ### 3.5 Undo = snapshots
 
-The undoable document is `{ tasks, tags }`. Each mutation pushes the previous
-document onto `past` (max 100) and clears `future`. Documents are replaced,
-never mutated, so snapshots share unchanged tasks and cost little memory.
+The undoable state is `{ [calendarId]: { tasks, tags } }`: one history for the
+whole app. Each mutation pushes the previous state onto `past` (max 100) and
+clears `future`. Documents are replaced, never mutated, so a snapshot shares
+every calendar it didn't touch and costs little memory; autosave compares
+references to write only the calendars that changed.
+
+The calendar list (name, colour, hidden) lives beside the history, not in it:
+it's settings. Deleting a calendar strips its document from every snapshot so
+undo can't bring back a calendar whose file is gone.
+
+Views read one merged document of the visible calendars (`mergeVisible`) and
+keep working with plain task ids; edits go to the task's own calendar
+(`commitTask`). That needs task ids to be unique across calendars, which import
+(`uniqueIds`) and startup enforce.
 
 During a drag, the bar's preview position lives in component state; the store
 is updated once on release → one undo step per gesture.
@@ -137,17 +150,22 @@ interface StorageAdapter {
 }
 ```
 
-Web browsers use `httpStorageAdapter` against the server's `/api/roadmap`
-endpoints, which validates payloads with `domain/schema.ts`, persists
-`data/roadmap.json` via `RoadmapStore`, and enforces optimistic concurrency via
-`ETag` / `If-Match` (`ConflictError` on `409`). `resolveActor()` in
+A `Backend` is one adapter for the calendar list plus one per calendar. Web
+browsers use `httpBackend()` against `/api/calendars` and `/api/calendars/<id>`;
+the server validates payloads with `domain/schema.ts`, persists
+`data/calendars.json` and `data/calendars/<id>.json` via `RoadmapStore`, and
+enforces optimistic concurrency via `ETag` / `If-Match` (`ConflictError` on
+`409`). Each calendar has its own adapter, ETag and save queue, so a conflict
+or unreadable file in one calendar never blocks another. On first access the
+file store moves a legacy `data/roadmap.json` to `data/calendars/default.json`. `resolveActor()` in
 `server/auth.ts` provides a clean seam for adding authentication and per-user
 roadmaps later without changing the frontend storage contract. The Tauri build
 swaps in a file-based adapter that writes `roadmap.json` to the app data
 folder. Nothing else changes.
 Validation (`domain/schema.ts`) runs on everything loaded or imported.
 
-At startup `main.tsx` calls `loadRoadmap(adapter)` (`storage/boot.ts`). It
+At startup `main.tsx` calls `loadWorkspace(backend)` (`storage/boot.ts`), which
+loads the list and then runs `loadRoadmap(adapter)` for every calendar. It
 never throws on bad data: unreadable text is passed to `backup()`, and only
 after the backup succeeds is an empty document saved over it, so the next
 start doesn't back it up again. If the backup fails, the original data is left
@@ -163,10 +181,10 @@ pointer / keyboard
  view component ── preview state during drag
       │ on release / save
       ▼
- roadmapStore.commit(doc => nextDoc) ──► history (past/future)
+ roadmapStore.commit(calendarId, doc => nextDoc) ──► history (past/future)
       │ subscribe
       ├──► views re-render (filter → pack → position)
-      └──► autosave (300 ms debounce) ──► StorageAdapter
+      └──► autosave (300 ms debounce) ──► changed calendar's StorageAdapter
 ```
 
 ## 5. Running

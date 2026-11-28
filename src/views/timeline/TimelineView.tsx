@@ -25,7 +25,7 @@ import { headerRows, PX_PER_DAY, unitRange } from '../../domain/scale';
 import { visibleSpans, type TaskSpan } from '../../domain/spans';
 import { startNonTaskDrag, startPointerDrag } from '../../hooks/pointerDrag';
 import { usePrefs } from '../../store/prefsStore';
-import { useDoc, useRoadmap } from '../../store/roadmapStore';
+import { useRoadmap, useVisible } from '../../store/roadmapStore';
 import { useStatus } from '../../store/statusStore';
 import { useAgendaDay, useUi } from '../../store/uiStore';
 import { openTask } from '../openTask';
@@ -53,7 +53,7 @@ export interface TimelineHandle {
 }
 
 export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
-  const doc = useDoc();
+  const { doc, calendarOf } = useVisible();
   const zoom = usePrefs((s) => s.zoom);
   const pack = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
@@ -235,7 +235,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
           // One commit per gesture = one undo step; a zero-day drag changes nothing.
           useRoadmap
             .getState()
-            .commit((d) =>
+            .commitTask(s.id, (d) =>
               updateTask(d, s.id, { start: fromDayIndex(start), end: fromDayIndex(end) }),
             );
         } catch (err) {
@@ -321,7 +321,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
                   left={x(start)}
                   width={(end - start + 1) * px}
                   top={layout.tops[r] + BAR_INSET}
-                  color={taskColor(s.task, doc.tags)}
+                  color={taskColor(s.task, calendarOf)}
                   selected={s.id === selectedId}
                   canDrag={dragBehavior === 'task'}
                   tip={p === preview ? formatRange(p.start, p.end) : undefined}

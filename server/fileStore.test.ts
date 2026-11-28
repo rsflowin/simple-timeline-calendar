@@ -1,4 +1,4 @@
-import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
@@ -21,11 +21,11 @@ describe('createFileStore', () => {
     expect(await store.load('default')).toBeNull();
   });
 
-  it('saves and loads default roadmap at dataDir/roadmap.json', async () => {
+  it('saves and loads a calendar at dataDir/calendars/<id>.json', async () => {
     const store = createFileStore(dir);
     const saved = await store.save('default', '{"hello":1}', null);
     expect(saved.revision).toMatch(/^"[a-f0-9]{16}"$/);
-    expect(await readFile(path.join(dir, 'roadmap.json'), 'utf8')).toBe('{"hello":1}');
+    expect(await readFile(path.join(dir, 'calendars', 'default.json'), 'utf8')).toBe('{"hello":1}');
     expect(await store.load('default')).toEqual(saved);
   });
 
@@ -53,6 +53,39 @@ describe('createFileStore', () => {
       files.map((f) => readFile(path.join(dir, 'backups', f), 'utf8')),
     );
     expect(contents.sort()).toEqual(['corrupt-1', 'corrupt-2']);
+  });
+
+  it('migrates a legacy roadmap.json into the Default calendar once', async () => {
+    await writeFile(path.join(dir, 'roadmap.json'), '{"legacy":1}', 'utf8');
+    const store = createFileStore(dir);
+    const index = await store.loadIndex();
+    expect(JSON.parse(index.json).calendars).toEqual([
+      { id: 'default', name: 'Default', color: 'blue', hidden: false },
+    ]);
+    expect((await store.load('default'))?.json).toBe('{"legacy":1}');
+    expect(await readdir(dir)).not.toContain('roadmap.json');
+    // second access (and a fresh store on the same dir) keeps everything as is
+    expect(await createFileStore(dir).loadIndex()).toEqual(index);
+    expect((await store.load('default'))?.json).toBe('{"legacy":1}');
+  });
+
+  it('creates an empty Default calendar when there is no data', async () => {
+    const store = createFileStore(dir);
+    expect(JSON.parse((await store.loadIndex()).json).calendars).toHaveLength(1);
+    expect(await store.load('default')).toBeNull();
+  });
+
+  it('keeps calendars apart: saving or removing one leaves the other alone', async () => {
+    const store = createFileStore(dir);
+    const a = await store.save('a', '{"a":1}', null);
+    await store.save('b', '{"b":1}', null);
+    await store.remove('b');
+    expect(await store.load('b')).toBeNull();
+    expect(await store.load('a')).toEqual(a);
+    const backups = await readdir(path.join(dir, 'backups'));
+    expect(backups).toHaveLength(1);
+    expect(await readFile(path.join(dir, 'backups', backups[0]), 'utf8')).toBe('{"b":1}');
+    await store.remove('never-saved'); // no file: no error
   });
 
   it('rejects invalid roadmap ids', async () => {

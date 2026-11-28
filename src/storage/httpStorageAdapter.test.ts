@@ -14,12 +14,12 @@ describe('httpStorageAdapter', () => {
       );
     vi.stubGlobal('fetch', fetchMock);
 
-    const adapter = httpStorageAdapter();
+    const adapter = httpStorageAdapter('/api/calendars/default');
     expect(await adapter.load()).toBeNull();
     await adapter.save('{"tasks":[]}');
 
     const [url, init] = fetchMock.mock.calls[1];
-    expect(url).toBe('/api/roadmap');
+    expect(url).toBe('/api/calendars/default');
     expect(init?.method).toBe('PUT');
     expect((init?.headers as Record<string, string>)['If-None-Match']).toBe('*');
   });
@@ -34,11 +34,11 @@ describe('httpStorageAdapter', () => {
       .mockResolvedValueOnce(new Response('{"error":"conflict"}', { status: 409 }));
     vi.stubGlobal('fetch', fetchMock);
 
-    const adapter = httpStorageAdapter('http://localhost:8080');
+    const adapter = httpStorageAdapter('/api/calendars/default', 'http://localhost:8080');
     expect(await adapter.load()).toBe('{"v":1}');
 
     await adapter.save('{"v":2}');
-    expect(fetchMock.mock.calls[1][0]).toBe('http://localhost:8080/api/roadmap');
+    expect(fetchMock.mock.calls[1][0]).toBe('http://localhost:8080/api/calendars/default');
     expect((fetchMock.mock.calls[1][1]?.headers as Record<string, string>)['If-Match']).toBe(
       '"r1"',
     );
@@ -49,16 +49,16 @@ describe('httpStorageAdapter', () => {
     );
   });
 
-  it('posts backup payloads to /api/roadmap/backup', async () => {
+  it('posts backup payloads to /api/calendars/default/backup', async () => {
     const fetchMock = vi
       .fn<typeof fetch>()
       .mockResolvedValueOnce(new Response(null, { status: 204 }));
     vi.stubGlobal('fetch', fetchMock);
 
-    const adapter = httpStorageAdapter();
+    const adapter = httpStorageAdapter('/api/calendars/default');
     await adapter.backup('{broken');
     expect(fetchMock).toHaveBeenCalledWith(
-      '/api/roadmap/backup',
+      '/api/calendars/default/backup',
       expect.objectContaining({ method: 'POST', body: '{broken' }),
     );
   });
@@ -82,7 +82,7 @@ describe('httpStorageAdapter', () => {
     expect(largePayload.length).toBeLessThan(60_000);
     expect(new TextEncoder().encode(largePayload).byteLength).toBeGreaterThan(65_536);
 
-    const adapter = httpStorageAdapter();
+    const adapter = httpStorageAdapter('/api/calendars/default');
     await adapter.save('{"v":1}');
     expect(fetchMock.mock.calls[0][1]?.keepalive).toBe(false);
 
@@ -99,7 +99,7 @@ describe('httpStorageAdapter', () => {
     const fetchMock = vi.fn<typeof fetch>().mockResolvedValueOnce(r1).mockResolvedValueOnce(r2);
     vi.stubGlobal('fetch', fetchMock);
 
-    const adapter = httpStorageAdapter();
+    const adapter = httpStorageAdapter('/api/calendars/default');
     await adapter.save('{"v":1}', { keepalive: true });
     await adapter.save('{"v":2}', { keepalive: true });
 
@@ -120,7 +120,7 @@ describe('httpStorageAdapter', () => {
       );
     vi.stubGlobal('fetch', fetchMock);
 
-    const adapter = httpStorageAdapter();
+    const adapter = httpStorageAdapter('/api/calendars/default');
     const p1 = adapter.save('{"v":1}');
     const p2 = adapter.save('{"v":2}');
 

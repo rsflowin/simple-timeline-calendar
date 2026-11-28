@@ -11,6 +11,7 @@ import {
 import { useRoadmap } from '../../store/roadmapStore';
 import { useUi } from '../../store/uiStore';
 import { calendarTitle } from '../../views/calendar/nav';
+import { CalendarFilter } from '../CalendarFilter';
 import { ExportDialog } from '../ExportDialog';
 import { Icon } from '../Icon';
 import { ImportDialog } from '../ImportDialog';
@@ -358,6 +359,7 @@ export function Toolbar({ onToday, onStep }: ToolbarProps) {
             onChange={(m) => setPrefs({ calendarMode: m })}
           />
         )}
+        <CalendarFilter />
         <TagFilter />
         <DisplayButton />
         <button

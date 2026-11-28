@@ -21,9 +21,10 @@ plan and from tests, so each behaviour can be traced to the code that does it.
 | Tasks | Title, details, start date, end date, tags; create / edit / move / resize / delete |
 | Row packing | Non-overlapping tasks share a row, grouped by primary tag (Dedicated or Compact); user can turn it off |
 | Tags | Notion-style: type to filter, Enter to create, colour per tag; tag manager (add, rename, recolour, reorder, delete) |
+| Calendars | Several calendars, each with its own tasks and tags; show / hide each (or all), colour, rename, add, delete (§2.4) |
 | Filter | Show only tasks with any of the selected tags |
 | History | Undo / redo |
-| Data | Saved automatically on the server (`data/roadmap.json`); Export / Import as JSON or iCalendar (`.ics`) |
+| Data | Saved automatically on the server (`data/calendars.json` + `data/calendars/<id>.json`); Export / Import as JSON or iCalendar (`.ics`) |
 | Run | `npm run dev`, `npm run build && npm start`, or Docker (`docker compose up`) |
 
 ### Later (not v1, but the design must not block them)
@@ -32,7 +33,6 @@ plan and from tests, so each behaviour can be traced to the code that does it.
 |---|---|
 | Vertical timeline | Layout math is axis-free (`DayIndex → px`); only the renderer is horizontal |
 | Desktop app (Tauri) | All persistence goes through one `StorageAdapter` interface |
-| Multiple roadmaps | The roadmap file is one self-contained JSON document |
 | Export to image | — |
 | Themes / dark mode | All colours are CSS custom properties in one file |
 | Localisation | Month/weekday names come from `Intl`, locale in one constant |
@@ -80,8 +80,36 @@ multi-user real-time sync, accounts.
 | `name` | string | Required, unique case-insensitively, 1–50 chars |
 | `color` | `TagColor` | One of: `gray`, `brown`, `orange`, `yellow`, `green`, `blue`, `purple`, `pink`, `red`, `teal`, `indigo`, `lime`, `magenta`, `cyan`, `olive` |
 
-A task bar is drawn in the colour of its **first** tag, or neutral grey with no
-tags.
+Tags belong to one calendar: each calendar has its own tag list.
+
+### 2.4 Calendar
+
+| Field | Type | Rules |
+|---|---|---|
+| `id` | string | Letters, digits, `-`, `_`; also the file name. Existing data lives in `default` |
+| `name` | string | Required, 1–50 chars; need not be unique |
+| `color` | `TagColor` | Same palette as tags; a new calendar gets the least-used colour |
+| `hidden` | boolean | Hidden calendars' tasks and tags are not shown anywhere |
+
+- **CALS-1** The **Calendars** toolbar popover lists every calendar: a checkbox
+  shows/hides it, the dot opens the colour palette, the name is edited in place,
+  **×** deletes it after a confirm (the last calendar can't be deleted).
+  **Show all** / **Hide all** toggle every calendar; a field at the bottom adds one.
+- **CALS-2** Calendar settings (show/hide, colour, name, add, delete) are saved on
+  the server, so every device sees the same list, and are **not** undoable.
+  Deleting a calendar removes it from undo history too.
+- **CALS-3** A task bar is drawn in its **calendar's** colour; tag colours show on
+  tag chips only.
+- **CALS-4** Calendars are isolated: an edit, a save conflict, an unreadable file
+  or an import in one calendar never changes or blocks another. Task ids are
+  unique across calendars (an import re-ids clashes).
+- **CALS-5** A new task goes to the first visible calendar. The task dialog has a
+  **Calendar** field (when there are two or more); moving a task keeps tags whose
+  name exists in the target calendar and drops the rest. Saving into a hidden
+  calendar shows it, so the task doesn't vanish.
+- **CALS-6** The tag filter lists the visible calendars' tags, under each
+  calendar's name when more than one is visible. Tag manager, Export and Import
+  each work on one chosen calendar.
 
 ---
 
@@ -266,17 +294,29 @@ Keyboard shortcuts (ignored while typing in a field):
 ### 6.1 Undo / redo
 
 - **UR-1** Undo covers every change to tasks and tags (create, edit, move,
-  resize, delete, tag create/rename/recolour/delete, import).
-- **UR-2** It does **not** cover view state (zoom, scroll, filter, toggle).
+  resize, delete, tag create/rename/recolour/delete, import) in every calendar,
+  as one history.
+- **UR-2** It does **not** cover view state (zoom, scroll, filter, toggle) or
+  calendar settings (CALS-2).
 - **UR-3** History keeps the last 100 steps and is not saved between sessions.
 
 ---
 
 ## 7. Data and storage
 
-- **DATA-1** Every change is saved automatically to the server (`data/roadmap.json`)
-  (debounced 300 ms) and flushed when the page is hidden/closed.
-- **DATA-2** Roadmap file format:
+- **DATA-1** Every change is saved automatically to the server (debounced 300 ms)
+  and flushed when the page is hidden/closed. Only what changed is written:
+
+  ```
+  data/
+  ├─ calendars.json        calendar list (id, name, color, hidden; order = display order)
+  ├─ calendars/<id>.json   one roadmap file (DATA-2) per calendar
+  └─ backups/              unreadable data (DATA-5) and deleted calendars
+  ```
+
+  On first start after upgrading, an existing `data/roadmap.json` is moved to
+  `data/calendars/default.json` and becomes the **Default** calendar.
+- **DATA-2** Roadmap (= one calendar) file format:
 
   ```json
   {
@@ -292,21 +332,23 @@ Keyboard shortcuts (ignored while typing in a field):
 - **DATA-3** Export opens one dialog: format (JSON in this format, or iCalendar
   `.ics` with one all-day event per task), an optional From/To range (tasks
   overlapping it are kept) and tags (none = all; otherwise tasks with any
-  checked tag, pre-filled from the tag filter). It downloads
-  `roadmap-YYYY-MM-DD.json` or `.ics`. Filtered JSON keeps every tag.
-- **DATA-4** Import opens one dialog: mode **Add** (default) or **Replace**,
+  checked tag, pre-filled from the tag filter) for one chosen calendar. It
+  downloads `roadmap-YYYY-MM-DD.json` or `.ics` (`roadmap-<calendar>-YYYY-MM-DD.…`
+  with several calendars). Filtered JSON keeps every tag.
+- **DATA-4** Import opens one dialog: the target calendar, mode **Add** (default) or **Replace**,
   then one file, `.json` or `.ics`. Either mode is one undoable step. JSON is
   validated first; if invalid, nothing changes and the error says what's wrong
-  (e.g. `tasks[3].end is before start`). **Replace** swaps the whole roadmap for
+  (e.g. `tasks[3].end is before start`). **Replace** swaps the target calendar for
   the file's tasks and tags. **Add** merges: existing tags are never changed: an
   incoming tag (JSON tag or `.ics` CATEGORIES) maps onto the existing tag with
   the same id, else the same name, else is added. A task (or `.ics` event UID)
   whose id matches an existing task updates it; others are added. Unknown tag
   ids are dropped; invalid tasks and `.ics` events without a start date are
   skipped.
-- **DATA-5** If the saved data on the server can't be read, the raw text is
-  kept in `data/backups/`, the app starts empty, and a banner says so and
-  offers to download the backup. Data is never silently discarded.
+- **DATA-5** If a calendar's saved data on the server can't be read, the raw
+  text is kept in `data/backups/`, that calendar starts empty (others load
+  normally), and a banner names it and offers to download the backup. Data is
+  never silently discarded.
 - **DATA-6** View preferences (view, zoom, calendar mode, pack rows, tag display
   mode, tag filter, click-to-create, drag behavior, Agenda panel open, tag headers
   state) are saved separately per browser in `localStorage`.

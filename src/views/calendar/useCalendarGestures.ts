@@ -138,7 +138,7 @@ export function useCalendarGestures(
           // One commit per gesture = one undo step; a zero-day drag changes nothing.
           useRoadmap
             .getState()
-            .commit((d) =>
+            .commitTask(s.id, (d) =>
               updateTask(d, s.id, { start: fromDayIndex(start), end: fromDayIndex(end) }),
             );
         } catch (err) {

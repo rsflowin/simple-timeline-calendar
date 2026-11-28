@@ -31,7 +31,7 @@ const imported: RoadmapDoc = {
     },
   ],
 };
-const present = () => useRoadmap.getState().history.present;
+const present = () => useRoadmap.getState().history.present.default;
 
 async function chooseFromMenu(item: RegExp) {
   const user = userEvent.setup();

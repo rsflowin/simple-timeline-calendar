@@ -1,6 +1,11 @@
 import { describe, expect, it, vi } from 'vitest';
-import { parseRoadmap, serializeRoadmap } from '../domain/schema';
-import { loadRoadmap } from './boot';
+import { addTask, EMPTY_DOC } from '../domain/doc';
+import { parseRoadmap, serializeCalendarIndex, serializeRoadmap } from '../domain/schema';
+import { DEFAULT_CALENDAR } from '../domain/types';
+import { HELD_INDEX, loadRoadmap, loadWorkspace } from './boot';
+import { memoBackend } from './StorageAdapter';
+
+const input = { title: 'A', details: '', start: '2026-01-05', end: '2026-01-06', tagIds: [] };
 
 const adapter = (raw: string | null) => ({
   load: async () => raw,
@@ -90,5 +95,58 @@ describe('loadRoadmap', () => {
     expect(result.error).toMatch("Couldn't load saved roadmap (network down)");
     expect(result.unreadable).toBeNull();
     expect(result.backedUp).toBe(false);
+  });
+});
+
+describe('loadWorkspace', () => {
+  const work = { id: 'work', name: 'Work', color: 'green' as const, hidden: false };
+  const fake = (files: Record<string, string | null>, failBackup = false) =>
+    memoBackend(
+      { load: async () => files.index, save: vi.fn(), backup: vi.fn(), remove: vi.fn() },
+      (id) => ({
+        load: async () => files[id] ?? null,
+        save: vi.fn(async () => {}),
+        backup: vi.fn(async () => {
+          if (failBackup) throw new Error('disk full');
+        }),
+        remove: vi.fn(),
+      }),
+    );
+
+  it('starts with just Default when no list is saved (local storage, first run)', async () => {
+    const r = await loadWorkspace(fake({ index: null }));
+    expect(r.calendars).toEqual([DEFAULT_CALENDAR]);
+    expect(r.docs).toEqual({ default: EMPTY_DOC });
+    expect(r.held).toEqual([]);
+  });
+
+  it('an unreadable calendar leaves the others loaded and holds back only itself', async () => {
+    const good = serializeRoadmap(addTask(EMPTY_DOC, input, 't1'));
+    const r = await loadWorkspace(
+      fake(
+        { index: serializeCalendarIndex([DEFAULT_CALENDAR, work]), default: good, work: '{x' },
+        true,
+      ),
+    );
+    expect(r.docs.default.tasks).toHaveLength(1);
+    expect(r.docs.work).toEqual(EMPTY_DOC);
+    expect(r.error).toMatch(/^Work: Saved roadmap couldn't be read/);
+    expect(r.unreadable).toBe('{x');
+    expect(r.held).toEqual(['work']);
+  });
+
+  it('holds everything when the list itself cannot be read', async () => {
+    const r = await loadWorkspace(fake({ index: '{broken' }));
+    expect(r.error).toMatch("Couldn't load the calendar list");
+    expect(r.held).toEqual([HELD_INDEX, 'default']);
+  });
+
+  it('re-ids a task id that two calendar files share', async () => {
+    const same = serializeRoadmap(addTask(EMPTY_DOC, input, 'dup'));
+    const r = await loadWorkspace(
+      fake({ index: serializeCalendarIndex([DEFAULT_CALENDAR, work]), default: same, work: same }),
+    );
+    expect(r.docs.default.tasks[0].id).toBe('dup');
+    expect(r.docs.work.tasks[0].id).not.toBe('dup');
   });
 });

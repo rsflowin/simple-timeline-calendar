@@ -8,7 +8,7 @@ import { useRoadmap } from '../store/roadmapStore';
 import { useUi } from '../store/uiStore';
 import { QuickCreate } from './QuickCreate';
 
-const tasks = () => useRoadmap.getState().history.present.tasks;
+const tasks = () => useRoadmap.getState().history.present.default.tasks;
 const anchor = { left: 100, top: 100, right: 160, bottom: 120, width: 60, height: 20 } as DOMRect;
 
 function open() {
