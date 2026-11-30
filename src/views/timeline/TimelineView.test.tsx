@@ -104,6 +104,22 @@ describe('TimelineView', () => {
     expect(tops(['a', 'c', 'w'])).toEqual(['28px', '28px', '84px']);
   });
 
+  it('All calendars: same-named tags from different calendars share one group and row', () => {
+    const work = { id: 'work', name: 'Work', color: 'green' as const, hidden: false };
+    useRoadmap.getState().load([DEFAULT_CALENDAR, work], {
+      default: doc,
+      work: {
+        tags: [{ id: 'red2', name: 'Urgent', color: 'blue' }],
+        tasks: [task('w', 4, 5, ['red2'])],
+      },
+    });
+    usePrefs.setState({ groupLabels: true, groupBy: 'tag' });
+    render(<TimelineView />);
+    expect(screen.getAllByText('Urgent')).toHaveLength(1);
+    // Urgent: header, a and w on one row; No tag: header, b and c
+    expect(tops(['a', 'w', 'b', 'c'])).toEqual(['28px', '28px', '84px', '84px']);
+  });
+
   it('publishes the month at the centre for the toolbar title', () => {
     render(<TimelineView />);
     expect(useUi.getState().timelineTitle).toMatch(/^[A-Z][a-z]+ \d{4}$/);

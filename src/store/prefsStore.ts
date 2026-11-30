@@ -11,7 +11,10 @@ export type DragBehavior = 'none' | 'scroll' | 'task';
 export type ColorBy = 'tag' | 'calendar';
 /** Multi view: which end of a lane its first (longest) row sits at. Vertical: top = left. */
 export type RowStart = 'top' | 'bottom';
-/** Timeline row groups: by the task's first tag, or by its calendar. */
+/**
+ * Timeline row groups: 'tag' = all visible calendars as one, grouped by first-tag name
+ * (shown as "All calendars"; value kept for saved prefs), or 'calendar' = each calendar apart.
+ */
 export type GroupBy = 'tag' | 'calendar';
 
 export const PANEL_MIN = 260;

@@ -80,7 +80,11 @@ const TAG_ROW_OPTIONS: readonly { value: TagRowMode; label: string; description:
 ];
 
 const GROUP_BY_OPTIONS: readonly { value: GroupBy; label: string; description: string }[] = [
-  { value: 'tag', label: 'Tag', description: "Timeline rows grouped by each task's first tag." },
+  {
+    value: 'tag',
+    label: 'All calendars',
+    description: 'Visible calendars as one timeline; rows grouped by tag name.',
+  },
   { value: 'calendar', label: 'Calendar', description: 'Timeline rows grouped by calendar.' },
 ];
 

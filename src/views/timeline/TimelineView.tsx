@@ -23,6 +23,7 @@ import { applyDrag, rangeBetween, type DayRange, type DragKind } from '../../dom
 import { packRows } from '../../domain/packRows';
 import { headerRows, PX_PER_DAY, unitRange } from '../../domain/scale';
 import { visibleSpans, type TaskSpan } from '../../domain/spans';
+import type { Calendar, Tag, Task } from '../../domain/types';
 import { startNonTaskDrag, startPointerDrag } from '../../hooks/pointerDrag';
 import { usePrefs } from '../../store/prefsStore';
 import { useRoadmap, useVisible } from '../../store/roadmapStore';
@@ -112,24 +113,29 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
   );
 
   const spans = useMemo(() => visibleSpans(doc, tagFilter), [doc, tagFilter]);
-  // Row groups, in order: the tags, or the visible calendars (Display → Group rows by).
-  const groups = useMemo(
-    () =>
-      new Map(
-        (groupBy === 'calendar' ? [...new Set(calendarOf.values())] : doc.tags).map((g) => [
-          g.id,
-          g,
-        ]),
-      ),
-    [groupBy, calendarOf, doc.tags],
-  );
+  const tagById = useMemo(() => new Map(doc.tags.map((t) => [t.id, t])), [doc.tags]);
+  // Row groups, in order: the visible calendars, or (All calendars) tags keyed by name, so
+  // same-named tags from different calendars share one group as if it were one calendar.
+  const groups = useMemo(() => {
+    const m = new Map<string, Tag | Calendar>();
+    if (groupBy === 'calendar') for (const c of calendarOf.values()) m.set(c.id, c);
+    else for (const t of doc.tags) if (!m.has(t.name)) m.set(t.name, t);
+    return m;
+  }, [groupBy, calendarOf, doc.tags]);
+  const groupOf = (t: Task) =>
+    groupBy === 'calendar' ? calendarOf.get(t.id)?.id : tagById.get(t.tagIds[0])?.name;
   const rows = useMemo(() => {
+    if (groupBy !== 'calendar')
+      return packRows(spans, pack, {
+        tagOrder: [...groups.keys()],
+        tagOf: (s) => groupOf(s.task),
+        mode: tagRowMode,
+      });
     const byTag = {
       tagOrder: doc.tags.map((t) => t.id),
       tagOf: (s: TaskSpan) => s.task.tagIds[0],
       mode: tagRowMode,
     };
-    if (groupBy !== 'calendar') return packRows(spans, pack, byTag);
     // Calendars never share rows; inside each one, tags follow Packed rows as usual.
     const buckets = new Map<string, TaskSpan[]>([...groups.keys(), ''].map((id) => [id, []]));
     for (const s of spans) {
@@ -137,7 +143,9 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
       buckets.get(id !== undefined && groups.has(id) ? id : '')!.push(s);
     }
     return [...buckets.values()].flatMap((b) => packRows(b, pack, byTag));
-  }, [spans, pack, groups, groupBy, calendarOf, tagRowMode, doc.tags]);
+    // groupOf reads only groupBy, calendarOf and tagById
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [spans, pack, groups, groupBy, calendarOf, tagById, tagRowMode, doc.tags]);
   // Headers need one group per row: calendars always are; tags only when packed one row per tag.
   const showGroups =
     groupLabels && (groupBy === 'calendar' || (pack && tagRowMode === 'dedicated'));
@@ -148,8 +156,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
     let prev: string | null = null;
     for (const row of rows) {
       if (showGroups) {
-        const t = row[0].task;
-        const id = groupBy === 'calendar' ? calendarOf.get(t.id)?.id : t.tagIds[0];
+        const id = groupOf(row[0].task);
         const tagId = id !== undefined && groups.has(id) ? id : '';
         if (tagId !== prev) {
           heads.push({ top: y, tagId });
@@ -161,7 +168,8 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
       y += ROW_HEIGHT;
     }
     return { tops, heads, height: y };
-  }, [rows, showGroups, groups, groupBy, calendarOf]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [rows, showGroups, groups, groupBy, calendarOf, tagById]);
   /** y of the row slot under a point `py` px below the grid top; past the last row, empty slots. */
   const slotTop = (py: number) => {
     for (const t of layout.tops) if (py < t + ROW_HEIGHT) return t;
