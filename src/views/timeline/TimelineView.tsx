@@ -124,16 +124,23 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
     [groupBy, calendarOf, doc.tags],
   );
   const rows = useMemo(() => {
-    const groupOf = (s: TaskSpan) =>
-      groupBy === 'calendar' ? calendarOf.get(s.task.id)?.id : s.task.tagIds[0];
-    return packRows(spans, pack, {
-      tagOrder: [...groups.keys()],
-      tagOf: groupOf,
+    const byTag = {
+      tagOrder: doc.tags.map((t) => t.id),
+      tagOf: (s: TaskSpan) => s.task.tagIds[0],
       mode: tagRowMode,
-    });
-  }, [spans, pack, groups, groupBy, calendarOf, tagRowMode]);
-  // Headers only make sense when each row holds one tag: Pack rows on, one row per tag.
-  const showGroups = groupLabels && pack && tagRowMode === 'dedicated';
+    };
+    if (groupBy !== 'calendar') return packRows(spans, pack, byTag);
+    // Calendars never share rows; inside each one, tags follow Packed rows as usual.
+    const buckets = new Map<string, TaskSpan[]>([...groups.keys(), ''].map((id) => [id, []]));
+    for (const s of spans) {
+      const id = calendarOf.get(s.task.id)?.id;
+      buckets.get(id !== undefined && groups.has(id) ? id : '')!.push(s);
+    }
+    return [...buckets.values()].flatMap((b) => packRows(b, pack, byTag));
+  }, [spans, pack, groups, groupBy, calendarOf, tagRowMode, doc.tags]);
+  // Headers need one group per row: calendars always are; tags only when packed one row per tag.
+  const showGroups =
+    groupLabels && (groupBy === 'calendar' || (pack && tagRowMode === 'dedicated'));
   const layout = useMemo(() => {
     const tops: number[] = [];
     const heads: { top: number; tagId: string }[] = [];

@@ -91,8 +91,17 @@ describe('TimelineView', () => {
     render(<TimelineView />);
     expect(screen.getByText(DEFAULT_CALENDAR.name)).toBeInTheDocument();
     expect(screen.getByText('Work')).toBeInTheDocument();
-    // Default: header, a+c then b; Work: header, w — w's tag doesn't pull it into Default's rows
-    expect(tops(['a', 'b', 'c', 'w'])).toEqual(['28px', '60px', '28px', '116px']);
+    // Default: header, red [a] then untagged [b, c] on their own row; Work: header, w
+    expect(tops(['a', 'b', 'c', 'w'])).toEqual(['28px', '60px', '60px', '116px']);
+    // Compact merges tag tracks inside a calendar, never across calendars
+    act(() => usePrefs.setState({ tagRowMode: 'compact' }));
+    expect(tops(['a', 'b', 'c', 'w'])).toEqual(['28px', '60px', '60px', '116px']);
+    act(() =>
+      useRoadmap
+        .getState()
+        .commit('default', (d) => ({ ...d, tasks: d.tasks.filter((t) => t.id !== 'b') })),
+    );
+    expect(tops(['a', 'c', 'w'])).toEqual(['28px', '28px', '84px']);
   });
 
   it('publishes the month at the centre for the toolbar title', () => {
