@@ -4,9 +4,20 @@ import { todayISO, type ISODate } from '../domain/dates';
 import type { TagRowMode } from '../domain/packRows';
 import type { Zoom } from '../domain/scale';
 
-export type ViewMode = 'timeline' | 'calendar';
+export type ViewMode = 'timeline' | 'calendar' | 'multi';
 export type CalendarMode = 'week' | 'month' | 'year';
 export type DragBehavior = 'none' | 'scroll' | 'task';
+/** Bar colour source: the task's first tag, or its calendar. */
+export type ColorBy = 'tag' | 'calendar';
+/** Multi view: which end of a lane its first (longest) row sits at. Vertical: top = left. */
+export type RowStart = 'top' | 'bottom';
+/** Timeline row groups: by the task's first tag, or by its calendar. */
+export type GroupBy = 'tag' | 'calendar';
+
+export const PANEL_MIN = 260;
+export const PANEL_MAX = 720;
+export const clampPanelWidth = (w: number) =>
+  Math.round(Math.min(PANEL_MAX, Math.max(PANEL_MIN, w)));
 
 interface Prefs {
   view: ViewMode;
@@ -18,11 +29,22 @@ interface Prefs {
   tagRowMode: TagRowMode;
   /** Timeline: a header above each tag's rows (with Pack rows on, one row per tag). */
   groupLabels: boolean;
+  groupBy: GroupBy;
+  colorBy: ColorBy;
   tagFilter: string[];
   clickCreate: boolean;
   dragBehavior: DragBehavior;
   /** Today's tasks side panel. */
   agendaOpen: boolean;
+  /** Width in px of the side panel (agenda and task peek). */
+  panelWidth: number;
+  /** Multi view: lane order, calendar ids with MULTI_AXIS where the date axis sits. */
+  multiOrder: string[];
+  /** Multi view: dates run down the middle, calendars left and right. */
+  multiVertical: boolean;
+  /** Multi view: row stacking of the lanes above / below the date axis. */
+  multiRowsAbove: RowStart;
+  multiRowsBelow: RowStart;
   set(patch: Partial<Omit<Prefs, 'set'>>): void;
 }
 
@@ -36,10 +58,17 @@ export const usePrefs = create<Prefs>()(
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: true,
+      groupBy: 'tag',
+      colorBy: 'tag',
       tagFilter: [],
       clickCreate: true,
       dragBehavior: 'task',
       agendaOpen: false,
+      panelWidth: 320,
+      multiOrder: [],
+      multiVertical: false,
+      multiRowsAbove: 'top',
+      multiRowsBelow: 'top',
       set: (patch) => set(patch),
     }),
     {
@@ -51,10 +80,17 @@ export const usePrefs = create<Prefs>()(
         packRows,
         tagRowMode,
         groupLabels,
+        groupBy,
+        colorBy,
         tagFilter,
         clickCreate,
         dragBehavior,
         agendaOpen,
+        panelWidth,
+        multiOrder,
+        multiVertical,
+        multiRowsAbove,
+        multiRowsBelow,
       }) => ({
         view,
         zoom,
@@ -62,10 +98,17 @@ export const usePrefs = create<Prefs>()(
         packRows,
         tagRowMode,
         groupLabels,
+        groupBy,
+        colorBy,
         tagFilter,
         clickCreate,
         dragBehavior,
         agendaOpen,
+        panelWidth,
+        multiOrder,
+        multiVertical,
+        multiRowsAbove,
+        multiRowsBelow,
       }),
     },
   ),

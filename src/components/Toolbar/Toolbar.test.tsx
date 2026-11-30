@@ -31,7 +31,7 @@ const imported: RoadmapDoc = {
     },
   ],
 };
-const present = () => useRoadmap.getState().history.present;
+const present = () => useRoadmap.getState().history.present.default;
 
 async function chooseFromMenu(item: RegExp) {
   const user = userEvent.setup();
@@ -49,6 +49,8 @@ async function chooseFromMenu(item: RegExp) {
 async function importFromMenu(mode: 'Add' | 'Replace' = 'Add') {
   const user = await chooseFromMenu(/^Import…/);
   const dialog = screen.getByRole('dialog', { name: 'Import' });
+  // The target calendar shows even when it is the only one.
+  expect(within(dialog).getByRole('combobox', { name: 'Into calendar' })).toHaveValue('default');
   await user.click(within(dialog).getByRole('radio', { name: new RegExp(`^${mode}`) }));
   await user.click(within(dialog).getByRole('button', { name: 'Choose file…' }));
   return dialog;
@@ -199,8 +201,14 @@ describe('Toolbar menu', () => {
     expect(screen.getByRole('dialog', { name: 'Manage tags' })).toBeInTheDocument();
   });
 
-  it('Display sets Pack rows, tag rows and tag headers', async () => {
-    usePrefs.setState({ packRows: true, tagRowMode: 'dedicated', groupLabels: true });
+  it('Display sets Pack rows, tag rows, tag headers and bar colour', async () => {
+    usePrefs.setState({
+      packRows: true,
+      tagRowMode: 'dedicated',
+      groupLabels: true,
+      groupBy: 'tag',
+      colorBy: 'tag',
+    });
     const user = userEvent.setup();
     render(<Toolbar onToday={() => {}} onStep={() => {}} />);
 
@@ -212,6 +220,11 @@ describe('Toolbar menu', () => {
     expect(headers).toBeChecked();
     expect(headers).toBeEnabled();
 
+    const groupBy = within(screen.getByRole('radiogroup', { name: 'Group rows by' }));
+    await user.click(groupBy.getByRole('radio', { name: /^Calendar/ }));
+    expect(usePrefs.getState().groupBy).toBe('calendar');
+    expect(headers).toHaveAccessibleName(/Show calendar headers/);
+
     await user.click(headers);
     expect(usePrefs.getState().groupLabels).toBe(false);
     await user.click(together);
@@ -222,6 +235,10 @@ describe('Toolbar menu', () => {
     expect(usePrefs.getState().packRows).toBe(false);
     expect(perTag).toBeDisabled();
     expect(screen.getByText('Tag headers need Pack rows and One row per tag.')).toBeInTheDocument();
+
+    expect(screen.getByRole('radio', { name: /Tag colour/ })).toBeChecked();
+    await user.click(screen.getByRole('radio', { name: /Calendar colour/ }));
+    expect(usePrefs.getState().colorBy).toBe('calendar');
   });
 
   it('configures click-to-create and drag behavior in Mouse & drag submenu', async () => {
@@ -275,5 +292,33 @@ describe('Toolbar menu', () => {
     act(() => usePrefs.setState({ view: 'calendar', calendarMode: 'year', cursor: '2026-11-13' }));
     expect(screen.getByRole('button', { name: 'Next year' })).toBeInTheDocument();
     expect(screen.getByText('2026')).toBeInTheDocument();
+  });
+});
+
+describe('Toolbar view controls', () => {
+  it('Multi view keeps the timeline zoom (with Year) and adds a direction switch', async () => {
+    const user = userEvent.setup();
+    usePrefs.setState({ view: 'timeline', zoom: 'week', multiVertical: false });
+    render(<Toolbar onToday={() => {}} onStep={() => {}} />);
+    expect(screen.queryByRole('group', { name: 'Direction' })).toBeNull();
+    await user.click(screen.getByRole('button', { name: 'Multi' }));
+    expect(usePrefs.getState().view).toBe('multi');
+    await user.click(screen.getByRole('button', { name: 'Year' }));
+    expect(usePrefs.getState().zoom).toBe('year');
+    const direction = screen.getByRole('group', { name: 'Direction' });
+    await user.click(within(direction).getByRole('button', { name: 'Vertical' }));
+    expect(usePrefs.getState().multiVertical).toBe(true);
+  });
+
+  it('Display sets each side of the Multi view axis to Top first or Bottom first', async () => {
+    const user = userEvent.setup();
+    usePrefs.setState({ view: 'multi', multiRowsAbove: 'top', multiRowsBelow: 'top' });
+    render(<Toolbar onToday={() => {}} onStep={() => {}} />);
+    await user.click(screen.getByRole('button', { name: /Display/ }));
+    const above = screen.getByRole('radiogroup', { name: 'Lanes above the date axis' });
+    await user.click(within(above).getByRole('radio', { name: /^Bottom first/ }));
+    expect(usePrefs.getState()).toMatchObject({ multiRowsAbove: 'bottom', multiRowsBelow: 'top' });
+    act(() => usePrefs.setState({ view: 'timeline' }));
+    expect(screen.queryByRole('radiogroup', { name: 'Lanes above the date axis' })).toBeNull();
   });
 });

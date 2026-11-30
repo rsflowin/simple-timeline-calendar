@@ -1,7 +1,12 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { parseRoadmap, serializeRoadmap } from '../src/domain/schema.ts';
+import {
+  parseCalendarIndex,
+  parseRoadmap,
+  serializeCalendarIndex,
+  serializeRoadmap,
+} from '../src/domain/schema.ts';
 import { resolveActor, type Actor } from './auth.ts';
-import { StoreConflictError, type RoadmapStore } from './store.ts';
+import { StoreConflictError, type RoadmapStore, type StoredRoadmap } from './store.ts';
 
 const MAX_BODY_BYTES = 5 * 1024 * 1024;
 
@@ -33,6 +38,37 @@ function sendJson(
   res.end(JSON.stringify(data));
 }
 
+function sendStored(res: ServerResponse, item: StoredRoadmap | null) {
+  if (!item) {
+    res.writeHead(204, { 'Cache-Control': 'no-store' });
+    res.end();
+    return;
+  }
+  res.writeHead(200, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store',
+    ETag: item.revision,
+  });
+  res.end(item.json);
+}
+
+/** Validates and canonicalises a body, or answers 400 and returns null. */
+async function readValid(
+  req: IncomingMessage,
+  res: ServerResponse,
+  canonical: (raw: string) => string,
+): Promise<string | null> {
+  const raw = await readBody(req);
+  try {
+    return canonical(raw);
+  } catch (err) {
+    sendJson(res, 400, { error: err instanceof Error ? err.message : String(err) });
+    return null;
+  }
+}
+
+const CALENDAR_PATH = /^\/api\/calendars\/([a-zA-Z0-9_-]{1,64})(\/backup)?$/;
+
 function parseExpectedRevision(req: IncomingMessage): string | null | undefined {
   if (req.headers['if-none-match'] === '*') return null;
   const ifMatch = req.headers['if-match'];
@@ -54,7 +90,7 @@ export function createApiHandler(store: RoadmapStore, options: ApiHandlerOptions
     if (options.corsOrigin) {
       res.setHeader('Access-Control-Allow-Origin', options.corsOrigin);
       res.setHeader('Access-Control-Allow-Credentials', 'true');
-      res.setHeader('Access-Control-Allow-Methods', 'GET, PUT, POST, OPTIONS');
+      res.setHeader('Access-Control-Allow-Methods', 'GET, PUT, POST, DELETE, OPTIONS');
       res.setHeader('Access-Control-Allow-Headers', 'Content-Type, If-Match, If-None-Match');
       res.setHeader('Access-Control-Expose-Headers', 'ETag');
     }
@@ -81,50 +117,40 @@ export function createApiHandler(store: RoadmapStore, options: ApiHandlerOptions
     }
 
     try {
-      if (url.pathname === '/api/roadmap') {
-        if (req.method === 'GET') {
-          const item = await store.load(actor.roadmapId);
-          if (!item) {
-            res.writeHead(204, { 'Cache-Control': 'no-store' });
-            res.end();
-            return true;
-          }
-          res.writeHead(200, {
-            'Content-Type': 'application/json; charset=utf-8',
-            'Cache-Control': 'no-store',
-            ETag: item.revision,
-          });
-          res.end(item.json);
-          return true;
-        }
+      const methodNotAllowed = () => sendJson(res, 405, { error: 'Method not allowed' });
 
-        if (req.method === 'PUT') {
-          const raw = await readBody(req);
-          let canonical: string;
-          try {
-            canonical = serializeRoadmap(parseRoadmap(raw));
-          } catch (err) {
-            sendJson(res, 400, { error: err instanceof Error ? err.message : String(err) });
-            return true;
-          }
-          const saved = await store.save(actor.roadmapId, canonical, parseExpectedRevision(req));
+      if (url.pathname === '/api/calendars') {
+        if (req.method === 'GET') sendStored(res, await store.loadIndex());
+        else if (req.method === 'PUT') {
+          const json = await readValid(req, res, (raw) =>
+            serializeCalendarIndex(parseCalendarIndex(raw)),
+          );
+          if (json === null) return true;
+          const saved = await store.saveIndex(json, parseExpectedRevision(req));
           sendJson(res, 200, { revision: saved.revision }, { ETag: saved.revision });
-          return true;
-        }
-
-        sendJson(res, 405, { error: 'Method not allowed' });
+        } else methodNotAllowed();
         return true;
       }
 
-      if (url.pathname === '/api/roadmap/backup') {
-        if (req.method !== 'POST') {
-          sendJson(res, 405, { error: 'Method not allowed' });
-          return true;
-        }
-        const raw = await readBody(req);
-        await store.backup(actor.roadmapId, raw);
-        res.writeHead(204, { 'Cache-Control': 'no-store' });
-        res.end();
+      const match = CALENDAR_PATH.exec(url.pathname);
+      if (match) {
+        const [, id, backup] = match;
+        if (backup) {
+          if (req.method !== 'POST') return (methodNotAllowed(), true);
+          await store.backup(id, await readBody(req));
+          res.writeHead(204, { 'Cache-Control': 'no-store' });
+          res.end();
+        } else if (req.method === 'GET') sendStored(res, await store.load(id));
+        else if (req.method === 'PUT') {
+          const json = await readValid(req, res, (raw) => serializeRoadmap(parseRoadmap(raw)));
+          if (json === null) return true;
+          const saved = await store.save(id, json, parseExpectedRevision(req));
+          sendJson(res, 200, { revision: saved.revision }, { ETag: saved.revision });
+        } else if (req.method === 'DELETE') {
+          await store.remove(id);
+          res.writeHead(204, { 'Cache-Control': 'no-store' });
+          res.end();
+        } else methodNotAllowed();
         return true;
       }
 

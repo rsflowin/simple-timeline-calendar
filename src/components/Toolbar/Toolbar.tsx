@@ -5,12 +5,16 @@ import type { Zoom } from '../../domain/scale';
 import {
   usePrefs,
   type CalendarMode,
+  type ColorBy,
+  type GroupBy,
   type DragBehavior,
+  type RowStart,
   type ViewMode,
 } from '../../store/prefsStore';
 import { useRoadmap } from '../../store/roadmapStore';
 import { useUi } from '../../store/uiStore';
 import { calendarTitle } from '../../views/calendar/nav';
+import { CalendarFilter } from '../CalendarFilter';
 import { ExportDialog } from '../ExportDialog';
 import { Icon } from '../Icon';
 import { ImportDialog } from '../ImportDialog';
@@ -41,12 +45,19 @@ function Segmented<T extends string>({ label, options, value, onChange }: Segmen
 const VIEWS: readonly (readonly [ViewMode, string])[] = [
   ['timeline', 'Timeline'],
   ['calendar', 'Calendar'],
+  ['multi', 'Multi'],
+];
+
+const DIRECTIONS: readonly (readonly ['h' | 'v', string])[] = [
+  ['h', 'Horizontal'],
+  ['v', 'Vertical'],
 ];
 
 const ZOOMS: readonly (readonly [Zoom, string])[] = [
   ['day', 'Day'],
   ['week', 'Week'],
   ['month', 'Month'],
+  ['year', 'Year'],
 ];
 
 const MODES: readonly (readonly [CalendarMode, string])[] = [
@@ -66,6 +77,35 @@ const TAG_ROW_OPTIONS: readonly { value: TagRowMode; label: string; description:
     label: 'Pack tags together',
     description: "Tags whose tasks don't overlap share rows, to save space.",
   },
+];
+
+const GROUP_BY_OPTIONS: readonly { value: GroupBy; label: string; description: string }[] = [
+  { value: 'tag', label: 'Tag', description: "Timeline rows grouped by each task's first tag." },
+  { value: 'calendar', label: 'Calendar', description: 'Timeline rows grouped by calendar.' },
+];
+
+const ROW_START_OPTIONS: readonly { value: RowStart; label: string; description: string }[] = [
+  {
+    value: 'top',
+    label: 'Top first',
+    description: 'The longest row at the top of the lane (left when vertical).',
+  },
+  {
+    value: 'bottom',
+    label: 'Bottom first',
+    description: 'The longest row at the bottom of the lane (right when vertical).',
+  },
+];
+
+/** Multi view: lanes on one side of the date axis. */
+const AXIS_SIDES = [
+  { key: 'multiRowsAbove', label: 'Lanes above the date axis' },
+  { key: 'multiRowsBelow', label: 'Lanes below the date axis' },
+] as const;
+
+const COLOR_BY_OPTIONS: readonly { value: ColorBy; label: string; description: string }[] = [
+  { value: 'tag', label: 'Tag colour', description: "Bars use their first tag's colour." },
+  { value: 'calendar', label: 'Calendar colour', description: "Bars use their calendar's colour." },
 ];
 
 const DRAG_BEHAVIOR_OPTIONS: readonly {
@@ -179,12 +219,21 @@ function Option({
   );
 }
 
-/** Toolbar "Display" popover: how tasks are laid out in rows. */
+/** Toolbar "Display" popover: how tasks are laid out in rows and coloured. */
 function DisplayButton() {
   const view = usePrefs((s) => s.view);
+  const colorBy = usePrefs((s) => s.colorBy);
+  const colorGroupId = useId();
   const packRows = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
   const groupLabels = usePrefs((s) => s.groupLabels);
+  const groupBy = usePrefs((s) => s.groupBy);
+  const groupById = useId();
+  const sideId = useId();
+  const rowStart = {
+    multiRowsAbove: usePrefs((s) => s.multiRowsAbove),
+    multiRowsBelow: usePrefs((s) => s.multiRowsBelow),
+  };
   const setPrefs = usePrefs((s) => s.set);
   const [anchor, setAnchor] = useState<DOMRect | null>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -212,6 +261,53 @@ function DisplayButton() {
       {anchor && (
         <Popover anchor={anchor} label="Display" onClose={close}>
           <div className={cx(styles.panel, styles.submenu)}>
+            {view === 'multi' && (
+              <>
+                {AXIS_SIDES.map(({ key, label }) => (
+                  <div key={key}>
+                    <div id={`${sideId}${key}`} className={styles.sectionLabel}>
+                      {label}
+                    </div>
+                    <div
+                      role="radiogroup"
+                      aria-labelledby={`${sideId}${key}`}
+                      className={styles.radioGroup}
+                    >
+                      {ROW_START_OPTIONS.map((opt) => (
+                        <Option
+                          key={opt.value}
+                          type="radio"
+                          name={key}
+                          checked={rowStart[key] === opt.value}
+                          label={opt.label}
+                          description={opt.description}
+                          onChange={() => setPrefs({ [key]: opt.value })}
+                        />
+                      ))}
+                    </div>
+                  </div>
+                ))}
+                <p className={styles.note}>Vertical: above is left of the axis, below is right.</p>
+                <hr className={styles.sep} />
+              </>
+            )}
+            <div id={groupById} className={styles.sectionLabel}>
+              Group rows by
+            </div>
+            <div role="radiogroup" aria-labelledby={groupById} className={styles.radioGroup}>
+              {GROUP_BY_OPTIONS.map((opt) => (
+                <Option
+                  key={opt.value}
+                  type="radio"
+                  name="groupBy"
+                  checked={groupBy === opt.value}
+                  label={opt.label}
+                  description={opt.description}
+                  onChange={() => setPrefs({ groupBy: opt.value })}
+                />
+              ))}
+            </div>
+            <hr className={styles.sep} />
             <Option
               type="checkbox"
               checked={packRows}
@@ -238,8 +334,8 @@ function DisplayButton() {
               type="checkbox"
               checked={groupLabels}
               disabled={!headersApply}
-              label="Show tag headers"
-              description="Timeline: a label above each tag's rows."
+              label={groupBy === 'calendar' ? 'Show calendar headers' : 'Show tag headers'}
+              description={`Timeline: a label above each ${groupBy === 'calendar' ? 'calendar' : 'tag'}'s rows.`}
               onChange={(v) => setPrefs({ groupLabels: v })}
             />
             {!headersApply && (
@@ -248,6 +344,23 @@ function DisplayButton() {
             {headersApply && view === 'calendar' && (
               <p className={styles.note}>Tag headers show on the Timeline.</p>
             )}
+            <hr className={styles.sep} />
+            <div id={colorGroupId} className={styles.sectionLabel}>
+              Bar colour
+            </div>
+            <div role="radiogroup" aria-labelledby={colorGroupId} className={styles.radioGroup}>
+              {COLOR_BY_OPTIONS.map((opt) => (
+                <Option
+                  key={opt.value}
+                  type="radio"
+                  name="colorBy"
+                  checked={colorBy === opt.value}
+                  label={opt.label}
+                  description={opt.description}
+                  onChange={() => setPrefs({ colorBy: opt.value })}
+                />
+              ))}
+            </div>
           </div>
         </Popover>
       )}
@@ -264,6 +377,7 @@ interface ToolbarProps {
 export function Toolbar({ onToday, onStep }: ToolbarProps) {
   const view = usePrefs((s) => s.view);
   const zoom = usePrefs((s) => s.zoom);
+  const multiVertical = usePrefs((s) => s.multiVertical);
   const mode = usePrefs((s) => s.calendarMode);
   const cursor = toDayIndex(usePrefs((s) => s.cursor));
   const timelineTitle = useUi((s) => s.timelineTitle);
@@ -343,7 +457,15 @@ export function Toolbar({ onToday, onStep }: ToolbarProps) {
       <div className={styles.spacer} />
       {/* What you see */}
       <div className={styles.group}>
-        {view === 'timeline' ? (
+        {view === 'multi' && (
+          <Segmented
+            label="Direction"
+            options={DIRECTIONS}
+            value={multiVertical ? 'v' : 'h'}
+            onChange={(d) => setPrefs({ multiVertical: d === 'v' })}
+          />
+        )}
+        {view !== 'calendar' ? (
           <Segmented
             label="Zoom"
             options={ZOOMS}
@@ -358,6 +480,7 @@ export function Toolbar({ onToday, onStep }: ToolbarProps) {
             onChange={(m) => setPrefs({ calendarMode: m })}
           />
         )}
+        <CalendarFilter />
         <TagFilter />
         <DisplayButton />
         <button

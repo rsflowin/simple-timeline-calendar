@@ -9,7 +9,7 @@ import {
   todayISO,
   toDayIndex,
 } from '../../domain/dates';
-import type { RoadmapDoc, Task } from '../../domain/types';
+import { DEFAULT_CALENDAR, type RoadmapDoc, type Task } from '../../domain/types';
 import { PX_PER_DAY } from '../../domain/scale';
 import { usePrefs } from '../../store/prefsStore';
 import { useRoadmap } from '../../store/roadmapStore';
@@ -53,6 +53,8 @@ describe('TimelineView', () => {
       packRows: true,
       tagRowMode: 'dedicated',
       groupLabels: false,
+      groupBy: 'tag',
+      colorBy: 'tag',
       tagFilter: [],
       clickCreate: true,
       dragBehavior: 'task',
@@ -77,6 +79,20 @@ describe('TimelineView', () => {
     expect(tops()).toEqual(['28px', '84px', '84px']);
     act(() => usePrefs.setState({ tagRowMode: 'compact' }));
     expect(screen.queryByText('No tag')).toBeNull();
+  });
+
+  it('groups rows by calendar under calendar-name headers when Group rows by is Calendar', () => {
+    const work = { id: 'work', name: 'Work', color: 'green' as const, hidden: false };
+    useRoadmap.getState().load([DEFAULT_CALENDAR, work], {
+      default: doc,
+      work: { tags: [], tasks: [task('w', 0, 1, ['red'])] },
+    });
+    usePrefs.setState({ groupLabels: true, groupBy: 'calendar' });
+    render(<TimelineView />);
+    expect(screen.getByText(DEFAULT_CALENDAR.name)).toBeInTheDocument();
+    expect(screen.getByText('Work')).toBeInTheDocument();
+    // Default: header, a+c then b; Work: header, w — w's tag doesn't pull it into Default's rows
+    expect(tops(['a', 'b', 'c', 'w'])).toEqual(['28px', '60px', '28px', '116px']);
   });
 
   it('publishes the month at the centre for the toolbar title', () => {
@@ -115,16 +131,34 @@ describe('TimelineView', () => {
     // dedicated respects reordered tags: blue [b] moves above red [a, c]
     act(() => {
       usePrefs.setState({ tagRowMode: 'dedicated' });
-      useRoadmap.getState().commit((d) => ({ ...d, tags: [...d.tags].reverse() }));
+      useRoadmap.getState().commit('default', (d) => ({ ...d, tags: [...d.tags].reverse() }));
     });
     expect(tops(['a', 'b', 'c', 'd'])).toEqual(['36px', '4px', '36px', '68px']);
   });
 
-  it('colours a bar by its first tag', () => {
+  it('colours a bar by its first tag, or by its calendar when Colour by is calendar', () => {
     render(<TimelineView />);
-    expect(screen.getByRole('button', { name: /^Task a,/ }).style.background).toBe(
-      'var(--tag-red-bg)',
+    const bg = (id: string) =>
+      screen.getByRole('button', { name: new RegExp(`^Task ${id},`) }).style.background;
+    expect([bg('a'), bg('b')]).toEqual(['var(--tag-red-bg)', 'var(--tag-gray-bg)']);
+    act(() => usePrefs.setState({ colorBy: 'calendar' }));
+    expect([bg('a'), bg('b')]).toEqual(['var(--tag-blue-bg)', 'var(--tag-blue-bg)']);
+  });
+
+  it('shows the tasks of every visible calendar and none of a hidden one', () => {
+    const work = { id: 'work', name: 'Work', color: 'green' as const, hidden: false };
+    useRoadmap.getState().load([{ ...DEFAULT_CALENDAR, hidden: true }, work], {
+      default: doc,
+      work: { tags: [], tasks: [task('w', 0, 1)] },
+    });
+    usePrefs.setState({ colorBy: 'calendar' });
+    render(<TimelineView />);
+    expect(screen.queryByRole('button', { name: /^Task a,/ })).toBeNull();
+    expect(screen.getByRole('button', { name: /^Task w,/ }).style.background).toBe(
+      'var(--tag-green-bg)',
     );
+    act(() => useRoadmap.getState().setCalendars((cs) => cs.map((c) => ({ ...c, hidden: false }))));
+    expect(screen.getByRole('button', { name: /^Task a,/ })).toBeTruthy();
   });
 
   it('hides tasks without a selected tag', () => {
@@ -217,13 +251,13 @@ describe('TimelineView', () => {
     expect(useUi.getState().quickCreate).not.toBeNull();
 
     // Dragging a bar does not move it or open edit dialog
-    const before = useRoadmap.getState().history.present.tasks[0];
+    const before = useRoadmap.getState().history.present.default.tasks[0];
     fireEvent.pointerDown(bar, { button: 0, clientX: 50, clientY: 10 });
     act(() => {
       window.dispatchEvent(new MouseEvent('pointermove', { clientX: 150, clientY: 10 }));
       window.dispatchEvent(new MouseEvent('pointerup', { clientX: 150, clientY: 10 }));
     });
-    expect(useRoadmap.getState().history.present.tasks[0]).toEqual(before);
+    expect(useRoadmap.getState().history.present.default.tasks[0]).toEqual(before);
     expect(useUi.getState().editing).toBeNull();
 
     // Clicking a bar still previews it; a double-click opens the Edit task dialog

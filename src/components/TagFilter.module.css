@@ -50,3 +50,9 @@
   justify-self: start;
   margin-top: 4px;
 }
+
+.group {
+  margin: 4px 4px 2px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}

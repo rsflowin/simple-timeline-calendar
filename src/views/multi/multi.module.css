@@ -1,0 +1,169 @@
+/* Multi Calendar view. Bars, the draft box and the header come from timeline.module.css;
+   the scroller also carries timeline's .scroller class so its bar cursor rules apply. */
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.scroller[data-vertical] .content {
+  flex-direction: row;
+  min-width: 100%;
+  min-height: 0;
+}
+
+/* Grid lines, weekends, today: drawn once behind every lane */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.backdrop > * {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+
+.scroller[data-vertical] .backdrop > * {
+  top: auto;
+  bottom: auto;
+  left: 0;
+  right: 0;
+}
+
+.line {
+  background: var(--color-grid-line);
+}
+
+.weekend {
+  background: var(--color-weekend);
+}
+
+.today {
+  z-index: 2;
+  background: var(--color-today-line);
+}
+
+.agendaLine {
+  z-index: 2;
+  background: var(--color-selection);
+  opacity: 0.65;
+}
+
+.lane {
+  position: relative;
+  flex: none;
+  border-bottom: 1px solid var(--color-border);
+  box-sizing: content-box;
+}
+
+.scroller[data-vertical] .lane {
+  border-bottom: none;
+  border-right: 1px solid var(--color-border);
+}
+
+.lane[data-dragging] {
+  z-index: 4;
+  background: var(--color-accent-bg);
+  outline: 2px solid var(--color-selection);
+  outline-offset: -2px;
+}
+
+.scroller[data-drag='scroll'] .lane {
+  cursor: grab;
+}
+
+.scroller[data-drag='scroll'] .lane,
+.scroller[data-drag='task'] .lane {
+  touch-action: none;
+}
+
+.scroller[data-panning] .lane {
+  cursor: grabbing;
+}
+
+/* Lane name: pinned to the left edge (horizontal) or the top (vertical) */
+.label {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  max-width: 100%;
+  height: 24px;
+  padding: 0 8px 0 2px;
+  color: var(--color-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.scroller[data-vertical] .label {
+  top: 0;
+  width: auto;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.grip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: none;
+}
+
+.grip:hover {
+  background: var(--color-hover);
+}
+
+.dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The date axis between the lanes: stays on screen while the lanes scroll past */
+.axis {
+  position: sticky;
+  top: 0;
+  bottom: 0;
+  z-index: 5;
+  flex: none;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.scroller[data-vertical] .axis {
+  top: auto;
+  bottom: auto;
+  left: 0;
+  right: 0;
+  display: flex;
+  border-top: none;
+  border-right: 1px solid var(--color-border);
+}
+
+.axis .axisHeader {
+  position: relative;
+}

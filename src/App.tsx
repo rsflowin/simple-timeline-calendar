@@ -1,4 +1,5 @@
-import { createRef } from 'react';
+import { createRef, type CSSProperties } from 'react';
+import { PanelResizer } from './components/PanelResizer';
 import { Toolbar } from './components/Toolbar/Toolbar';
 import { QuickCreate } from './components/QuickCreate';
 import { ShortcutsDialog } from './components/ShortcutsDialog';
@@ -14,6 +15,7 @@ import { useRoadmap } from './store/roadmapStore';
 import { useUi } from './store/uiStore';
 import { CalendarView, type CalendarHandle } from './views/calendar/CalendarView';
 import { stepCursor } from './views/calendar/nav';
+import { MultiCalendarView } from './views/multi/MultiCalendarView';
 import { TimelineView, type TimelineHandle } from './views/timeline/TimelineView';
 import styles from './App.module.css';
 
@@ -31,7 +33,7 @@ const deleteSelected = () => {
   const id = useUi.getState().selectedId;
   // only from inside the view: Delete on a toolbar button must not hit an off-screen selection
   if (!id || !document.activeElement?.closest('main')) return;
-  roadmap.commit((d) => deleteTask(d, id));
+  roadmap.commitTask(id, (d) => deleteTask(d, id));
   ui.select(null);
   ui.peek(null);
   focusView();
@@ -44,7 +46,7 @@ const goToToday = () => {
 };
 const step = (dir: 1 | -1) => {
   const { view, calendarMode, cursor } = usePrefs.getState();
-  if (view === 'timeline') timeline.current?.step(dir);
+  if (view !== 'calendar') timeline.current?.step(dir);
   else setPrefs({ cursor: fromDayIndex(stepCursor(calendarMode, toDayIndex(cursor), dir)) });
 };
 const showShortcuts = () => ui.setShortcutsOpen(true);
@@ -61,6 +63,7 @@ const SHORTCUTS: Record<string, () => void> = {
   '1': () => setPrefs({ zoom: 'day' }),
   '2': () => setPrefs({ zoom: 'week' }),
   '3': () => setPrefs({ zoom: 'month' }),
+  '4': () => setPrefs({ zoom: 'year' }),
   '?': showShortcuts,
   'shift+?': showShortcuts,
   escape: () => {
@@ -74,15 +77,26 @@ export default function App() {
   const view = usePrefs((s) => s.view);
   const agendaOpen = usePrefs((s) => s.agendaOpen);
   const peekId = useUi((s) => s.peekId);
+  const panelWidth = usePrefs((s) => s.panelWidth);
   useShortcuts(SHORTCUTS);
   return (
     <div className={styles.app}>
       <Toolbar onToday={goToToday} onStep={step} />
       <StatusBanner />
-      <div className={styles.row}>
+      <div
+        className={styles.row}
+        style={{ '--panel-width': `${panelWidth}px` } as CSSProperties}
+      >
         <main className={styles.body}>
-          {view === 'timeline' ? <TimelineView ref={timeline} /> : <CalendarView ref={calendar} />}
+          {view === 'calendar' ? (
+            <CalendarView ref={calendar} />
+          ) : view === 'multi' ? (
+            <MultiCalendarView ref={timeline} />
+          ) : (
+            <TimelineView ref={timeline} />
+          )}
         </main>
+        {(peekId || agendaOpen) && <PanelResizer />}
         {peekId ? <TaskPeek id={peekId} onDeleted={focusView} /> : agendaOpen && <TodayPanel />}
       </div>
       <TaskDialog onDeleted={focusView} />

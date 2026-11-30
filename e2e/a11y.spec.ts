@@ -77,7 +77,7 @@ test('axe: no serious or critical violations', async ({ page }) => {
   await expectNoSeriousViolations(page, 'Keyboard shortcuts');
   await page.keyboard.press('Escape');
 
-  await page.getByRole('button', { name: 'Calendar' }).click();
+  await page.getByRole('button', { name: 'Calendar', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Task blue, Nov 2 – Nov 4' })).toBeVisible();
   await expectNoSeriousViolations(page, 'Calendar Month');
 
@@ -112,7 +112,7 @@ test('keyboard: Tab reaches a bar, Enter opens it, Delete deletes it', async ({ 
 test('keyboard: Year view day opens its agenda briefing and new task dialog', async ({
   page,
 }) => {
-  await page.getByRole('button', { name: 'Calendar' }).click();
+  await page.getByRole('button', { name: 'Calendar', exact: true }).click();
   await page.getByRole('button', { name: 'Year' }).click();
   await page.getByRole('button', { name: 'Nov 3, 2 tasks' }).focus();
   await page.keyboard.press('Enter');
@@ -130,7 +130,7 @@ test('no horizontal page scroll at 375 px', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 700 });
   const pageWidth = () => page.evaluate(() => document.documentElement.scrollWidth);
   expect(await pageWidth()).toBeLessThanOrEqual(375);
-  await page.getByRole('button', { name: 'Calendar' }).click();
+  await page.getByRole('button', { name: 'Calendar', exact: true }).click();
   for (const mode of ['Week', 'Month', 'Year']) {
     await page
       .getByRole('group', { name: 'Calendar mode' })

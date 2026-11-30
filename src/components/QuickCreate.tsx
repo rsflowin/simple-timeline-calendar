@@ -4,7 +4,7 @@ import { addTask } from '../domain/doc';
 import { LIMITS } from '../domain/types';
 import { flushAutosave } from '../storage/autosave';
 import { usePrefs } from '../store/prefsStore';
-import { useRoadmap } from '../store/roadmapStore';
+import { defaultCalendarId, showCalendar, useRoadmap } from '../store/roadmapStore';
 import { useUi } from '../store/uiStore';
 import { Popover } from './Popover';
 import styles from './QuickCreate.module.css';
@@ -19,10 +19,12 @@ function QuickCreateForm({
   start,
   end,
   anchor,
+  calendarId: lane,
 }: {
   start: ISODate;
   end: ISODate;
   anchor: DOMRect;
+  calendarId?: string;
 }) {
   const commit = useRoadmap((s) => s.commit);
   const closeQuickCreate = useUi((s) => s.closeQuickCreate);
@@ -37,7 +39,9 @@ function QuickCreateForm({
       try {
         // the active filter's tags, so the new task doesn't vanish
         const tagIds = usePrefs.getState().tagFilter;
-        commit((d) => addTask(d, { title, details: '', start, end, tagIds }));
+        const calendarId = lane ?? defaultCalendarId();
+        commit(calendarId, (d) => addTask(d, { title, details: '', start, end, tagIds }));
+        showCalendar(calendarId);
         flushAutosave();
       } catch (err) {
         setError((err as Error).message);
@@ -73,7 +77,7 @@ function QuickCreateForm({
           className={styles.more}
           onClick={() => {
             closeQuickCreate();
-            openNew({ title, start, end });
+            openNew({ title, start, end }, lane);
           }}
         >
           More options

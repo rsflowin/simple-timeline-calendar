@@ -27,7 +27,9 @@ and access it from any browser or device on your network.
   undo and redo.
 - Export and import the roadmap as **JSON** or **iCalendar (`.ics`)** (with
   date-range and tag filters on export, and **Add** or **Replace** on import).
-- Saves automatically on the server (`data/roadmap.json`).
+- Several **calendars**, Google Calendar style: show or hide each one (or all),
+  pick its colour, rename, add, delete. Each has its own tasks and tags.
+- Saves automatically on the server (`data/calendars/`).
 
 | Calendar (Month)                                       | Task dialog                                 |
 | ------------------------------------------------------ | ------------------------------------------- |
@@ -57,9 +59,12 @@ docker compose up --build   # http://localhost:8080
 
 ## Where is my data?
 
-Tasks and tags are stored on the server as JSON in `data/roadmap.json`
-(configurable with `DATA_DIR`; mounted at `./data:/app/data` in Docker), so any
-browser or machine opening the server URL loads and edits the same roadmap.
+Each calendar is stored on the server as its own JSON file,
+`data/calendars/<id>.json`, with the list of calendars (names, colours, shown or
+hidden) in `data/calendars.json` (configurable with `DATA_DIR`; mounted at
+`./data:/app/data` in Docker), so any browser or machine opening the server URL
+loads and edits the same calendars. An older `data/roadmap.json` is moved into
+the **Default** calendar on first start.
 Changes are saved automatically 300 ms after an edit and when leaving the page.
 
 View preferences (Timeline vs Calendar, zoom level, Pack rows, Tag display,

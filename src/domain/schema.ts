@@ -1,9 +1,12 @@
 import { isValidISODate } from './dates.ts';
 import {
+  CALENDARS_FORMAT,
+  CALENDARS_VERSION,
   FILE_FORMAT,
   FILE_VERSION,
   LIMITS,
   TAG_COLORS,
+  type Calendar,
   type RoadmapDoc,
   type Tag,
   type TagColor,
@@ -115,6 +118,39 @@ export function parseRoadmap(json: string): RoadmapDoc {
 export function serializeRoadmap(doc: RoadmapDoc): string {
   return JSON.stringify(
     { format: FILE_FORMAT, version: FILE_VERSION, tasks: doc.tasks, tags: doc.tags },
+    null,
+    2,
+  );
+}
+
+/** Validates the calendar list (`calendars.json`). Ids must be safe file names. */
+export function parseCalendarIndex(json: string): Calendar[] {
+  const raw = parseJson(json);
+  if (!isObj(raw) || raw.format !== CALENDARS_FORMAT) throw new Error('Not a calendar list');
+  if (raw.version !== CALENDARS_VERSION)
+    throw new Error(`Unsupported calendar list version ${String(raw.version)}`);
+  const calendars: Calendar[] = list(raw, 'calendars').map((c, i) => {
+    const p = `calendars[${i}]`;
+    if (!isObj(c)) fail(p, 'must be an object');
+    if (!TAG_COLORS.includes(c.color as TagColor))
+      fail(`${p}.color`, `must be one of ${TAG_COLORS.join(', ')}`);
+    const id = text(c, 'id', p, 64, true, false);
+    if (!/^[a-zA-Z0-9_-]+$/.test(id)) fail(`${p}.id`, 'may only contain letters, digits, - and _');
+    return {
+      id,
+      name: text(c, 'name', p, LIMITS.calendarName),
+      color: c.color as TagColor,
+      hidden: c.hidden === true,
+    };
+  });
+  if (calendars.length === 0) fail('calendars', 'must not be empty');
+  unique(calendars, 'calendars');
+  return calendars;
+}
+
+export function serializeCalendarIndex(calendars: readonly Calendar[]): string {
+  return JSON.stringify(
+    { format: CALENDARS_FORMAT, version: CALENDARS_VERSION, calendars },
     null,
     2,
   );

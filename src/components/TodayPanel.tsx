@@ -16,7 +16,7 @@ import { usePrefs } from '../store/prefsStore';
 import { useDoc } from '../store/roadmapStore';
 import { useUi } from '../store/uiStore';
 import { editTask } from '../views/openTask';
-import { taskColor } from '../views/taskColor';
+import { useTaskColor } from '../views/taskColor';
 import { Icon } from './Icon';
 import { TagChip } from './TagChip';
 import { TaskForm } from './TaskDialog/TaskDialog';
@@ -50,9 +50,10 @@ function TaskSummary({
   tags: readonly Tag[];
 }) {
   const tagsById = new Map(tags.map((t) => [t.id, t]));
+  const taskColor = useTaskColor();
   const p = progress(start, end, day);
   return (
-    <div className={styles.item} style={{ borderLeftColor: taskColor(task, tags).color }}>
+    <div className={styles.item} style={{ borderLeftColor: taskColor(task).color }}>
       <button type="button" className={styles.title} onClick={() => editTask(task.id)}>
         {task.title}
       </button>

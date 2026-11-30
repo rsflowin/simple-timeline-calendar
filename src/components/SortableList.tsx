@@ -9,6 +9,7 @@ import {
   type ReactNode,
 } from 'react';
 import { startPointerDrag } from '../hooks/pointerDrag';
+import { arrayMove, reorderAtPointer } from './reorder';
 import styles from './SortableList.module.css';
 
 export interface SortableListProps<T extends { id: string }> {
@@ -28,45 +29,10 @@ interface DragState {
   startSlotY: number;
 }
 
-function arrayMove<T>(list: readonly T[], from: number, to: number): T[] {
-  const copy = [...list];
-  const [item] = copy.splice(from, 1);
-  copy.splice(to, 0, item);
-  return copy;
-}
-
-function reorderAtPointer(
-  order: readonly string[],
-  dragId: string,
-  clientY: number,
-  getRect: (id: string) => { top: number; height: number } | undefined,
-): string[] | null {
-  const curIdx = order.indexOf(dragId);
-  if (curIdx === -1) return null;
-  let nextIdx = curIdx;
-  for (let i = 0; i < curIdx; i++) {
-    const r = getRect(order[i]);
-    if (r && r.height > 0 && clientY < r.top + r.height / 2) {
-      nextIdx = i;
-      break;
-    }
-  }
-  if (nextIdx === curIdx) {
-    for (let i = order.length - 1; i > curIdx; i--) {
-      const r = getRect(order[i]);
-      if (r && r.height > 0 && clientY > r.top + r.height / 2) {
-        nextIdx = i;
-        break;
-      }
-    }
-  }
-  return nextIdx === curIdx ? null : arrayMove(order, curIdx, nextIdx);
-}
-
 const sameIds = (a: readonly string[], b: readonly { id: string }[]) =>
   a.length === b.length && a.every((id, i) => id === b[i].id);
 
-function GripIcon() {
+export function GripIcon() {
   return (
     <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
       <circle cx="4.5" cy="3" r="1.15" />

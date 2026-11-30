@@ -218,7 +218,7 @@ describe('CalendarView — gestures', () => {
     win('pointermove', '2026-11-15');
     expect(bars('a')).toHaveLength(2); // the preview reflows into the next week
     win('pointerup', '2026-11-15');
-    expect(useRoadmap.getState().history.present.tasks[0]).toMatchObject({
+    expect(useRoadmap.getState().history.present.default.tasks[0]).toMatchObject({
       start: '2026-11-15',
       end: '2026-11-16',
     });
@@ -327,7 +327,13 @@ describe('CalendarView — gestures', () => {
 
 describe('CalendarView — week', () => {
   beforeEach(() => {
-    useUi.setState({ quickCreate: null, editing: null, selectedId: null, peekId: null, agendaDate: todayISO() });
+    useUi.setState({
+      quickCreate: null,
+      editing: null,
+      selectedId: null,
+      peekId: null,
+      agendaDate: todayISO(),
+    });
     usePrefs.setState({
       calendarMode: 'week',
       cursor: '2026-11-13',

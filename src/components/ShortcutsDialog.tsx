@@ -6,7 +6,7 @@ const SHORTCUTS: readonly (readonly [keys: string[], what: string])[] = [
   [['N'], 'New task'],
   [['T'], 'Go to today'],
   [['A'], 'Show or hide the agenda'],
-  [['1', '2', '3'], 'Timeline zoom: Day, Week, Month'],
+  [['1', '2', '3', '4'], 'Timeline zoom: Day, Week, Month, Year'],
   [['Enter'], 'Edit the selected task (or double-click it)'],
   [['Delete'], 'Delete the selected task'],
   [['Ctrl', 'Z'], 'Undo'],

@@ -25,11 +25,11 @@ import { headerRows, PX_PER_DAY, unitRange } from '../../domain/scale';
 import { visibleSpans, type TaskSpan } from '../../domain/spans';
 import { startNonTaskDrag, startPointerDrag } from '../../hooks/pointerDrag';
 import { usePrefs } from '../../store/prefsStore';
-import { useDoc, useRoadmap } from '../../store/roadmapStore';
+import { useRoadmap, useVisible } from '../../store/roadmapStore';
 import { useStatus } from '../../store/statusStore';
 import { useAgendaDay, useUi } from '../../store/uiStore';
 import { openTask } from '../openTask';
-import { taskColor } from '../taskColor';
+import { useTaskColor } from '../taskColor';
 import { TagChip } from '../../components/TagChip';
 import { centreDay, dayAt } from './layout';
 import { TaskBar } from './TaskBar';
@@ -43,7 +43,7 @@ const BAR_INSET = (ROW_HEIGHT - BAR_HEIGHT) / 2;
 /** Tag header above each tag's rows (when group labels are on). */
 const GROUP_HEAD = 24;
 /** Days ‹ › moves the timeline, per zoom. */
-const STEP_DAYS = { day: 7, week: 28, month: 91 } as const;
+const STEP_DAYS = { day: 7, week: 28, month: 91, year: 365 } as const;
 
 export interface TimelineHandle {
   scrollToDay(day: DayIndex): void;
@@ -53,11 +53,13 @@ export interface TimelineHandle {
 }
 
 export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
-  const doc = useDoc();
+  const { doc, calendarOf } = useVisible();
+  const taskColor = useTaskColor();
   const zoom = usePrefs((s) => s.zoom);
   const pack = usePrefs((s) => s.packRows);
   const tagRowMode = usePrefs((s) => s.tagRowMode);
   const groupLabels = usePrefs((s) => s.groupLabels);
+  const groupBy = usePrefs((s) => s.groupBy);
   const tagFilter = usePrefs((s) => s.tagFilter);
   const clickCreate = usePrefs((s) => s.clickCreate);
   const dragBehavior = usePrefs((s) => s.dragBehavior);
@@ -110,23 +112,38 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
   );
 
   const spans = useMemo(() => visibleSpans(doc, tagFilter), [doc, tagFilter]);
-  const tagOrder = useMemo(() => doc.tags.map((t) => t.id), [doc.tags]);
-  const rows = useMemo(
-    () => packRows(spans, pack, { tagOrder, tagOf: (s) => s.task.tagIds[0], mode: tagRowMode }),
-    [spans, pack, tagOrder, tagRowMode],
+  // Row groups, in order: the tags, or the visible calendars (Display → Group rows by).
+  const groups = useMemo(
+    () =>
+      new Map(
+        (groupBy === 'calendar' ? [...new Set(calendarOf.values())] : doc.tags).map((g) => [
+          g.id,
+          g,
+        ]),
+      ),
+    [groupBy, calendarOf, doc.tags],
   );
+  const rows = useMemo(() => {
+    const groupOf = (s: TaskSpan) =>
+      groupBy === 'calendar' ? calendarOf.get(s.task.id)?.id : s.task.tagIds[0];
+    return packRows(spans, pack, {
+      tagOrder: [...groups.keys()],
+      tagOf: groupOf,
+      mode: tagRowMode,
+    });
+  }, [spans, pack, groups, groupBy, calendarOf, tagRowMode]);
   // Headers only make sense when each row holds one tag: Pack rows on, one row per tag.
   const showGroups = groupLabels && pack && tagRowMode === 'dedicated';
   const layout = useMemo(() => {
-    const tagsById = new Map(doc.tags.map((t) => [t.id, t]));
     const tops: number[] = [];
     const heads: { top: number; tagId: string }[] = [];
     let y = 0;
     let prev: string | null = null;
     for (const row of rows) {
       if (showGroups) {
-        const id = row[0].task.tagIds[0];
-        const tagId = id !== undefined && tagsById.has(id) ? id : '';
+        const t = row[0].task;
+        const id = groupBy === 'calendar' ? calendarOf.get(t.id)?.id : t.tagIds[0];
+        const tagId = id !== undefined && groups.has(id) ? id : '';
         if (tagId !== prev) {
           heads.push({ top: y, tagId });
           y += GROUP_HEAD;
@@ -136,8 +153,8 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
       tops.push(y);
       y += ROW_HEIGHT;
     }
-    return { tops, heads, height: y, tagsById };
-  }, [rows, showGroups, doc.tags]);
+    return { tops, heads, height: y };
+  }, [rows, showGroups, groups, groupBy, calendarOf]);
   /** y of the row slot under a point `py` px below the grid top; past the last row, empty slots. */
   const slotTop = (py: number) => {
     for (const t of layout.tops) if (py < t + ROW_HEIGHT) return t;
@@ -235,7 +252,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
           // One commit per gesture = one undo step; a zero-day drag changes nothing.
           useRoadmap
             .getState()
-            .commit((d) =>
+            .commitTask(s.id, (d) =>
               updateTask(d, s.id, { start: fromDayIndex(start), end: fromDayIndex(end) }),
             );
         } catch (err) {
@@ -279,7 +296,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
           onPointerDown={onGridPointerDown}
         >
           {layout.heads.map(({ top, tagId }) => {
-            const tag = layout.tagsById.get(tagId);
+            const tag = groups.get(tagId);
             return (
               <div key={`g${tagId}`} className={styles.groupHead} style={{ top }}>
                 <span className={styles.groupLabel}>{tag ? <TagChip tag={tag} /> : 'No tag'}</span>
@@ -321,7 +338,7 @@ export function TimelineView({ ref }: { ref?: Ref<TimelineHandle> }) {
                   left={x(start)}
                   width={(end - start + 1) * px}
                   top={layout.tops[r] + BAR_INSET}
-                  color={taskColor(s.task, doc.tags)}
+                  color={taskColor(s.task)}
                   selected={s.id === selectedId}
                   canDrag={dragBehavior === 'task'}
                   tip={p === preview ? formatRange(p.start, p.end) : undefined}

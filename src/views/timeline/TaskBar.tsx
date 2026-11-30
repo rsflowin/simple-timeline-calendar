@@ -10,6 +10,8 @@ interface Props {
   left: number;
   width: number;
   top: number;
+  /** Set for vertical bars (Multi view); otherwise the CSS height. */
+  height?: number;
   color: { background: string; color: string };
   selected: boolean;
   canDrag?: boolean;
@@ -23,6 +25,7 @@ export function TaskBar({
   left,
   width,
   top,
+  height,
   color,
   selected,
   canDrag = true,
@@ -35,7 +38,7 @@ export function TaskBar({
     <button
       type="button"
       className={cls.filter(Boolean).join(' ')}
-      style={{ left, width, top, ...color }}
+      style={{ left, width, top, height, ...color }}
       aria-label={label}
       {...hoverProps(span.id)}
       onPointerDown={(e) => {

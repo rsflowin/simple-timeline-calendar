@@ -25,7 +25,7 @@ const doc: RoadmapDoc = {
   ],
 };
 
-const present = () => useRoadmap.getState().history.present;
+const present = () => useRoadmap.getState().history.present.default;
 
 describe('TagManager', () => {
   beforeEach(() => useRoadmap.getState().reset(doc));
@@ -70,7 +70,7 @@ describe('TagManager', () => {
     await user.type(input, 'Hot');
     await user.tab();
     expect(present().tags[0].name).toBe('Hot');
-    expect(useRoadmap.getState().history.past).toEqual([doc]);
+    expect(useRoadmap.getState().history.past).toEqual([{ default: doc }]);
   });
 
   it('changes colour with a swatch', async () => {
@@ -110,7 +110,7 @@ describe('TagManager', () => {
     });
 
     expect(present().tags.map((t) => t.id)).toEqual(['b', 'r']);
-    expect(useRoadmap.getState().history.past).toEqual([doc]);
+    expect(useRoadmap.getState().history.past).toEqual([{ default: doc }]);
 
     useRoadmap.getState().undo();
     expect(present().tags.map((t) => t.id)).toEqual(['r', 'b']);
@@ -122,7 +122,7 @@ describe('TagManager', () => {
     expect(present().tags.map((t) => t.name)).toEqual(['Urgent', 'Backend', 'Design']);
     expect(screen.getByRole('textbox', { name: 'Rename Design' })).toBeInTheDocument();
     expect(screen.getByRole('textbox', { name: 'New tag name' })).toHaveValue('');
-    expect(useRoadmap.getState().history.past).toEqual([doc]);
+    expect(useRoadmap.getState().history.past).toEqual([{ default: doc }]);
   });
 
   it('shows a duplicate-name error when adding, and changes nothing', async () => {

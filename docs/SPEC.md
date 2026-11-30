@@ -17,13 +17,14 @@ plan and from tests, so each behaviour can be traced to the code that does it.
 | Area | What ships |
 |---|---|
 | Views | Horizontal timeline; Calendar (Week / Month / Year); Agenda (today's tasks) side panel; task preview side panel |
-| Timeline zoom | Daily, Weekly, Monthly |
+| Timeline zoom | Daily, Weekly, Monthly, Yearly |
 | Tasks | Title, details, start date, end date, tags; create / edit / move / resize / delete |
 | Row packing | Non-overlapping tasks share a row, grouped by primary tag (Dedicated or Compact); user can turn it off |
 | Tags | Notion-style: type to filter, Enter to create, colour per tag; tag manager (add, rename, recolour, reorder, delete) |
+| Calendars | Several calendars, each with its own tasks and tags; show / hide each (or all), colour, rename, add, delete (§2.4) |
 | Filter | Show only tasks with any of the selected tags |
 | History | Undo / redo |
-| Data | Saved automatically on the server (`data/roadmap.json`); Export / Import as JSON or iCalendar (`.ics`) |
+| Data | Saved automatically on the server (`data/calendars.json` + `data/calendars/<id>.json`); Export / Import as JSON or iCalendar (`.ics`) |
 | Run | `npm run dev`, `npm run build && npm start`, or Docker (`docker compose up`) |
 
 ### Later (not v1, but the design must not block them)
@@ -32,7 +33,6 @@ plan and from tests, so each behaviour can be traced to the code that does it.
 |---|---|
 | Vertical timeline | Layout math is axis-free (`DayIndex → px`); only the renderer is horizontal |
 | Desktop app (Tauri) | All persistence goes through one `StorageAdapter` interface |
-| Multiple roadmaps | The roadmap file is one self-contained JSON document |
 | Export to image | — |
 | Themes / dark mode | All colours are CSS custom properties in one file |
 | Localisation | Month/weekday names come from `Intl`, locale in one constant |
@@ -80,8 +80,41 @@ multi-user real-time sync, accounts.
 | `name` | string | Required, unique case-insensitively, 1–50 chars |
 | `color` | `TagColor` | One of: `gray`, `brown`, `orange`, `yellow`, `green`, `blue`, `purple`, `pink`, `red`, `teal`, `indigo`, `lime`, `magenta`, `cyan`, `olive` |
 
-A task bar is drawn in the colour of its **first** tag, or neutral grey with no
-tags.
+Tags belong to one calendar: each calendar has its own tag list.
+
+### 2.4 Calendar
+
+| Field | Type | Rules |
+|---|---|---|
+| `id` | string | Letters, digits, `-`, `_`; also the file name. Existing data lives in `default` |
+| `name` | string | Required, 1–50 chars; need not be unique |
+| `color` | `TagColor` | Same palette as tags; a new calendar gets the least-used colour |
+| `hidden` | boolean | Hidden calendars' tasks and tags are not shown anywhere |
+
+- **CALS-1** The **Calendars** toolbar popover lists every calendar: a checkbox
+  shows/hides it, the dot opens the colour palette, the name is edited in place,
+  **×** deletes it after a confirm (the last calendar can't be deleted).
+  **Show all** / **Hide all** toggle every calendar; a field at the bottom adds one.
+- **CALS-2** Calendar settings (show/hide, colour, name, add, delete) are saved on
+  the server, so every device sees the same list, and are **not** undoable.
+  Deleting a calendar removes it from undo history too.
+- **CALS-3** `Display → Bar colour` picks the task bar colour: **Tag colour**
+  (default; the first tag's colour, grey with no tags) or **Calendar colour**
+  (the task's calendar). Saved per browser with the other display options.
+- **CALS-3a** `Display → Group rows by` picks the timeline's row groups: **Tag**
+  (default; the task's first tag) or **Calendar** (one group per visible
+  calendar, in calendar order). Headers (TL-7a) then show the calendar name in
+  its colour. Saved per browser.
+- **CALS-4** Calendars are isolated: an edit, a save conflict, an unreadable file
+  or an import in one calendar never changes or blocks another. Task ids are
+  unique across calendars (an import re-ids clashes).
+- **CALS-5** A new task goes to the first visible calendar. The task dialog has a
+  **Calendar** field (when there are two or more); moving a task keeps tags whose
+  name exists in the target calendar and drops the rest. Saving into a hidden
+  calendar shows it, so the task doesn't vanish.
+- **CALS-6** The tag filter lists the visible calendars' tags, under each
+  calendar's name when more than one is visible. Tag manager, Export and Import
+  each work on one chosen calendar.
 
 ---
 
@@ -98,10 +131,12 @@ tags.
   | Daily | Month + year (`Jan 2026`) | day — day of month (`1`, `2`, … `31`) |
   | Weekly | Month + year, grouped by ISO-Thursday rule | ISO week — `W1`, `W2`, … |
   | Monthly | Year (`2026`) | month — `Jan`, `Feb`, … |
+  | Yearly | Year (`2026`) | month — `Jan`, `Feb`, … (narrow: for long timelines) |
 
 - **TL-3** Bars are placed by day in every zoom level: a task from Jan 3 to
   Jan 9 starts 2 days into January even in Monthly zoom. Zoom only changes how
-  many pixels one day takes (Daily 32 px, Weekly 16 px, Monthly 4 px).
+  many pixels one day takes (Daily 32 px, Weekly 16 px, Monthly 4 px, Yearly 1.5 px).
+  Short tasks may be only a few pixels wide in Yearly zoom; that is accepted.
 - **TL-4** A vertical line marks today. Weekends are shaded in Daily zoom.
 - **TL-5** Changing zoom keeps the date at the centre of the screen at the
   centre.
@@ -111,7 +146,7 @@ tags.
   on calendar bars).
 - **TL-7a** With Pack rows ON, One row per tag, and **Show tag headers** ON
   (default), a header with the tag's name sits above each tag's rows (`No tag`
-  for untagged). Toggled in the toolbar's Display popover; remembered.
+  for untagged); grouped by calendar (CALS-3a), the calendar's name instead. Toggled in the toolbar's Display popover; remembered.
 
 ### 3.2 Row packing (requirement 2.2)
 
@@ -141,6 +176,33 @@ tags.
 A finished move or resize is **one** undo step.
 
 ---
+
+### 3.4 Multi Calendar view
+
+A third view (toolbar `Timeline / Calendar / Multi`) for comparing calendars
+side by side, e.g. to assemble a new calendar from several others.
+
+- **MC-1** One lane per visible calendar (show/hide as CALS), named with its
+  colour dot. Inside a lane, tasks are packed into rows by date (TL-8 rules,
+  no tag grouping).
+- **MC-2** The date axis (the TL-2 header) sits **between** the lanes, not on
+  top; lanes before it are above, lanes after it below. It stays on screen
+  while the lanes scroll.
+- **MC-3** Dragging a lane's grip (or Up/Down on it) moves the **whole lane**;
+  moving it past the axis switches its side. The order is a view preference
+  (local, not shared, does not change the calendar list order). Newly shown
+  calendars go last; with no saved order, the axis splits the lanes in half.
+- **MC-4** Zoom, `‹ Today ›`, title, filters, and the TL-11…TL-16 gestures work
+  as on the Timeline. Creating in a lane puts the task in that lane's calendar
+  (quick-create and its More options). Moving a task to another calendar is
+  done in the Task dialog, not by dragging between lanes.
+- **MC-5** Direction `Horizontal / Vertical`: Vertical runs the days down the
+  middle with lanes to the left and right (Left/Right moves a lane). Switching
+  keeps the centre day. Remembered.
+- **MC-6** Display → lanes above / below the date axis, each `Top first`
+  (default: the longest row at the lane's top) or `Bottom first` (the longest
+  row at its bottom, e.g. against the axis for lanes above it). Vertical: top
+  is left, bottom is right. Remembered.
 
 ## 4. Calendar view
 
@@ -232,7 +294,7 @@ an existing task.
 | **UI-1** | View switch: `Timeline` / `Calendar` |
 | **UI-2** | Both views: `‹ Today ›` and a title (calendar: §4; timeline: the month at the centre, `‹ ›` move 1 week / 4 weeks / 3 months by zoom). Timeline: zoom `Day / Week / Month` |
 | **UI-3** | Calendar: navigation bar (§4) |
-| **UI-4** | `Display` popover: `Pack rows` (both views), tag rows (`One row per tag` / `Pack tags together`), `Show tag headers`. `Agenda` side panel toggle (`A`) |
+| **UI-4** | `Display` popover: `Group rows by` (Tag / Calendar), `Pack rows` (both views), tag rows (`One row per tag` / `Pack tags together`), `Show tag headers`. `Agenda` side panel toggle (`A`) |
 | **UI-5** | Tag filter: multi-select; shows tasks having **any** selected tag; empty = all tasks |
 | **UI-6** | `New task`, Undo, Redo (icon buttons) |
 | **UI-7** | Menu (`Manage tags`, `Mouse & drag` submenu, `Keyboard shortcuts`, `Export…`, `Import…`) |
@@ -257,7 +319,7 @@ Keyboard shortcuts (ignored while typing in a field):
 | `A` | Toggle the Agenda panel |
 | `Enter` | Edit the focused task |
 | `?` | Show keyboard shortcuts |
-| `1` / `2` / `3` | Timeline zoom Day / Week / Month |
+| `1` / `2` / `3` / `4` | Timeline zoom Day / Week / Month / Year |
 | `Ctrl+Z` | Undo |
 | `Ctrl+Shift+Z`, `Ctrl+Y` | Redo |
 | `Delete` / `Backspace` | Delete the selected task |
@@ -266,17 +328,29 @@ Keyboard shortcuts (ignored while typing in a field):
 ### 6.1 Undo / redo
 
 - **UR-1** Undo covers every change to tasks and tags (create, edit, move,
-  resize, delete, tag create/rename/recolour/delete, import).
-- **UR-2** It does **not** cover view state (zoom, scroll, filter, toggle).
+  resize, delete, tag create/rename/recolour/delete, import) in every calendar,
+  as one history.
+- **UR-2** It does **not** cover view state (zoom, scroll, filter, toggle) or
+  calendar settings (CALS-2).
 - **UR-3** History keeps the last 100 steps and is not saved between sessions.
 
 ---
 
 ## 7. Data and storage
 
-- **DATA-1** Every change is saved automatically to the server (`data/roadmap.json`)
-  (debounced 300 ms) and flushed when the page is hidden/closed.
-- **DATA-2** Roadmap file format:
+- **DATA-1** Every change is saved automatically to the server (debounced 300 ms)
+  and flushed when the page is hidden/closed. Only what changed is written:
+
+  ```
+  data/
+  ├─ calendars.json        calendar list (id, name, color, hidden; order = display order)
+  ├─ calendars/<id>.json   one roadmap file (DATA-2) per calendar
+  └─ backups/              unreadable data (DATA-5) and deleted calendars
+  ```
+
+  On first start after upgrading, an existing `data/roadmap.json` is moved to
+  `data/calendars/default.json` and becomes the **Default** calendar.
+- **DATA-2** Roadmap (= one calendar) file format:
 
   ```json
   {
@@ -292,24 +366,27 @@ Keyboard shortcuts (ignored while typing in a field):
 - **DATA-3** Export opens one dialog: format (JSON in this format, or iCalendar
   `.ics` with one all-day event per task), an optional From/To range (tasks
   overlapping it are kept) and tags (none = all; otherwise tasks with any
-  checked tag, pre-filled from the tag filter). It downloads
-  `roadmap-YYYY-MM-DD.json` or `.ics`. Filtered JSON keeps every tag.
-- **DATA-4** Import opens one dialog: mode **Add** (default) or **Replace**,
+  checked tag, pre-filled from the tag filter) for one chosen calendar. It
+  downloads `roadmap-YYYY-MM-DD.json` or `.ics` (`roadmap-<calendar>-YYYY-MM-DD.…`
+  with several calendars). Filtered JSON keeps every tag.
+- **DATA-4** Import opens one dialog: the target calendar (always shown, even
+  when there is only one), mode **Add** (default) or **Replace**,
   then one file, `.json` or `.ics`. Either mode is one undoable step. JSON is
   validated first; if invalid, nothing changes and the error says what's wrong
-  (e.g. `tasks[3].end is before start`). **Replace** swaps the whole roadmap for
+  (e.g. `tasks[3].end is before start`). **Replace** swaps the target calendar for
   the file's tasks and tags. **Add** merges: existing tags are never changed: an
   incoming tag (JSON tag or `.ics` CATEGORIES) maps onto the existing tag with
   the same id, else the same name, else is added. A task (or `.ics` event UID)
   whose id matches an existing task updates it; others are added. Unknown tag
   ids are dropped; invalid tasks and `.ics` events without a start date are
   skipped.
-- **DATA-5** If the saved data on the server can't be read, the raw text is
-  kept in `data/backups/`, the app starts empty, and a banner says so and
-  offers to download the backup. Data is never silently discarded.
+- **DATA-5** If a calendar's saved data on the server can't be read, the raw
+  text is kept in `data/backups/`, that calendar starts empty (others load
+  normally), and a banner names it and offers to download the backup. Data is
+  never silently discarded.
 - **DATA-6** View preferences (view, zoom, calendar mode, pack rows, tag display
-  mode, tag filter, click-to-create, drag behavior, Agenda panel open, tag headers
-  state) are saved separately per browser in `localStorage`.
+  mode, tag filter, click-to-create, drag behavior, Agenda panel open, tag headers,
+  group rows by) are saved separately per browser in `localStorage`.
 
 ---
 

@@ -4,8 +4,9 @@ import { selectTasks, toIcs } from '../domain/ics';
 import { serializeRoadmap } from '../domain/schema';
 import { downloadText } from '../storage/fileTransfer';
 import { usePrefs } from '../store/prefsStore';
-import { useDoc } from '../store/roadmapStore';
+import { defaultCalendarId, useCalendarDoc, useCalendars } from '../store/roadmapStore';
 import { useStatus } from '../store/statusStore';
+import { CalendarSelect } from './CalendarSelect';
 import { TagChip } from './TagChip';
 import styles from './ExportDialog.module.css';
 
@@ -15,7 +16,7 @@ const FORMATS = [
 ] as const;
 type Format = (typeof FORMATS)[number]['value'];
 
-/** Export dialog: JSON or .ics, filtered by date range and tags. */
+/** Export dialog: one calendar as JSON or .ics, filtered by date range and tags. */
 export function ExportDialog({ open, onClose }: { open: boolean; onClose(): void }) {
   const ref = useRef<HTMLDialogElement>(null);
 
@@ -34,10 +35,13 @@ export function ExportDialog({ open, onClose }: { open: boolean; onClose(): void
 }
 
 function ExportForm({ onClose }: { onClose(): void }) {
-  const doc = useDoc();
+  const calendars = useCalendars();
+  const [calendarId, setCalendarId] = useState(defaultCalendarId);
+  const doc = useCalendarDoc(calendarId);
   const [format, setFormat] = useState<Format>('json');
   const [from, setFrom] = useState('');
   const [to, setTo] = useState('');
+  // starts from the tag filter; picking another calendar clears it (tags are per calendar)
   const [tagIds, setTagIds] = useState(() => {
     const filter = usePrefs.getState().tagFilter;
     return doc.tags.filter((t) => filter.includes(t.id)).map((t) => t.id);
@@ -52,7 +56,9 @@ function ExportForm({ onClose }: { onClose(): void }) {
     setTagIds(tagIds.includes(id) ? tagIds.filter((x) => x !== id) : [...tagIds, id]);
 
   const exportFile = () => {
-    const name = `roadmap-${todayISO()}.${format}`;
+    const calName = calendars.find((c) => c.id === calendarId)?.name ?? '';
+    const calendar = calendars.length > 1 ? `${calName.replace(/[^\p{L}\p{N}_-]+/gu, '-')}-` : '';
+    const name = `roadmap-${calendar}${todayISO()}.${format}`;
     if (format === 'ics') downloadText(toIcs(doc, opts), name, 'text/calendar');
     // all tags are kept, so a filtered file still imports with every tag
     else downloadText(serializeRoadmap({ tasks, tags: doc.tags }), name);
@@ -63,6 +69,18 @@ function ExportForm({ onClose }: { onClose(): void }) {
   return (
     <div className={styles.body}>
       <h2 className={styles.heading}>Export</h2>
+      {calendars.length > 1 && (
+        <label className={styles.option}>
+          <span>Calendar</span>
+          <CalendarSelect
+            value={calendarId}
+            onChange={(id) => {
+              setCalendarId(id);
+              setTagIds([]);
+            }}
+          />
+        </label>
+      )}
       <div role="radiogroup" aria-label="Format" className={styles.formats}>
         {FORMATS.map((f) => (
           <label key={f.value} className={styles.option}>

@@ -16,13 +16,19 @@ interface Props {
   selectedDay?: number;
   /** Clicking anywhere on the header opens that day's agenda briefing. */
   onSelectDay(day: DayIndex): void;
+  /** Days run downwards: the two rows become two columns (Multi view). */
+  vertical?: boolean;
+  /** Extra class for the header box (Multi view places it between the lanes). */
+  className?: string;
 }
 
 /** Renders cell label with Today / selected Agenda pill formatting. */
 function cellContent(label: string, isDayZoom: boolean, isToday: boolean, isSelected: boolean) {
   if (isToday) {
     return (
-      <span className={`${styles.todayDate} ${isSelected ? styles.agendaActive : ''}`}>{label}</span>
+      <span className={`${styles.todayDate} ${isSelected ? styles.agendaActive : ''}`}>
+        {label}
+      </span>
     );
   }
   if (isSelected && isDayZoom) {
@@ -41,6 +47,8 @@ export function TimelineHeader({
   today,
   selectedDay,
   onSelectDay,
+  vertical = false,
+  className = '',
 }: Props) {
   const [hoverDay, setHoverDay] = useState<DayIndex | null>(null);
   const [prevDayZoom, setPrevDayZoom] = useState(isDayZoom);
@@ -48,13 +56,18 @@ export function TimelineHeader({
     setPrevDayZoom(isDayZoom);
     if (hoverDay !== null) setHoverDay(null);
   }
-  const place = (c: HeaderCell) => ({ left: (c.start - from) * px, width: c.days * px });
-  const dayFromEvent = (e: MouseEvent<HTMLDivElement>): DayIndex =>
-    dayAt(from, px, e.clientX - e.currentTarget.getBoundingClientRect().left);
+  const place = (c: HeaderCell) =>
+    vertical
+      ? { top: (c.start - from) * px, height: c.days * px }
+      : { left: (c.start - from) * px, width: c.days * px };
+  const dayFromEvent = (e: MouseEvent<HTMLDivElement>): DayIndex => {
+    const r = e.currentTarget.getBoundingClientRect();
+    return dayAt(from, px, vertical ? e.clientY - r.top : e.clientX - r.left);
+  };
 
   return (
     <div
-      className={`${styles.header} ${!isDayZoom ? styles.headerPickable : ''}`}
+      className={`${styles.header} ${!isDayZoom ? styles.headerPickable : ''} ${vertical ? styles.vertical : ''} ${className}`}
       onClick={(e) => {
         if (isDayZoom) return;
         onSelectDay(dayFromEvent(e));
@@ -97,7 +110,7 @@ export function TimelineHeader({
       {!isDayZoom && hoverDay !== null && (
         <div
           className={styles.hoverTip}
-          style={{ left: (hoverDay - from) * px + px / 2 }}
+          style={{ [vertical ? 'top' : 'left']: (hoverDay - from) * px + px / 2 }}
           aria-hidden="true"
         >
           {formatWeekday(hoverDay)}, {formatMonthDay(hoverDay)}

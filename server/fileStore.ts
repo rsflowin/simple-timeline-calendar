@@ -1,6 +1,8 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { serializeCalendarIndex } from '../src/domain/schema.ts';
+import { DEFAULT_CALENDAR } from '../src/domain/types.ts';
 import {
   assertValidRoadmapId,
   StoreConflictError,
@@ -17,16 +19,20 @@ function isNotFound(err: unknown): boolean {
   return (err as NodeJS.ErrnoException | null)?.code === 'ENOENT';
 }
 
+/**
+ * Layout under `dataDir`:
+ *   calendars.json        the calendar list
+ *   calendars/<id>.json   one roadmap file per calendar
+ *   backups/              unreadable data and deleted calendars
+ * A pre-calendars `roadmap.json` becomes the `default` calendar on first access.
+ */
 export function createFileStore(dataDir: string): RoadmapStore {
   const root = path.resolve(dataDir);
+  const indexFile = path.join(root, 'calendars.json');
   const locks = new Map<string, Promise<void>>();
 
-  const roadmapPath = (roadmapId: string) => {
-    const id = assertValidRoadmapId(roadmapId);
-    return id === 'default'
-      ? path.join(root, 'roadmap.json')
-      : path.join(root, 'roadmaps', `${id}.json`);
-  };
+  const roadmapPath = (roadmapId: string) =>
+    path.join(root, 'calendars', `${assertValidRoadmapId(roadmapId)}.json`);
 
   const withLock = async <T>(key: string, fn: () => Promise<T>): Promise<T> => {
     const prev = locks.get(key) ?? Promise.resolve();
@@ -55,6 +61,29 @@ export function createFileStore(dataDir: string): RoadmapStore {
     }
   };
 
+  const write = async (file: string, json: string, expectedRevision?: string | null) => {
+    if (expectedRevision !== undefined) {
+      const current = await readCurrent(file);
+      if (expectedRevision === null) {
+        if (current !== null) throw new StoreConflictError();
+      } else if (current === null || current.revision !== expectedRevision) {
+        throw new StoreConflictError();
+      }
+    }
+    await mkdir(path.dirname(file), { recursive: true });
+    const tmp = `${file}.${randomUUID()}.tmp`;
+    await writeFile(tmp, json, 'utf8');
+    await rename(tmp, file);
+    return { json, revision: computeRevision(json) };
+  };
+
+  const backupPath = async (id: string, suffix = '') => {
+    const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+    const dir = path.join(root, 'backups');
+    await mkdir(dir, { recursive: true });
+    return path.join(dir, `${id}-${stamp}-${randomUUID().slice(0, 8)}${suffix}.json`);
+  };
+
   return {
     async load(roadmapId) {
       const file = roadmapPath(roadmapId);
@@ -63,30 +92,44 @@ export function createFileStore(dataDir: string): RoadmapStore {
 
     async save(roadmapId, json, expectedRevision) {
       const file = roadmapPath(roadmapId);
-      return withLock(file, async () => {
-        if (expectedRevision !== undefined) {
-          const current = await readCurrent(file);
-          if (expectedRevision === null) {
-            if (current !== null) throw new StoreConflictError();
-          } else if (current === null || current.revision !== expectedRevision) {
-            throw new StoreConflictError();
-          }
-        }
-        await mkdir(path.dirname(file), { recursive: true });
-        const tmp = `${file}.${randomUUID()}.tmp`;
-        await writeFile(tmp, json, 'utf8');
-        await rename(tmp, file);
-        return { json, revision: computeRevision(json) };
-      });
+      return withLock(file, () => write(file, json, expectedRevision));
     },
 
     async backup(roadmapId, json) {
       const id = assertValidRoadmapId(roadmapId);
-      const stamp = new Date().toISOString().replace(/[:.]/g, '-');
-      const dir = path.join(root, 'backups');
-      await mkdir(dir, { recursive: true });
-      const file = path.join(dir, `${id}-${stamp}-${randomUUID().slice(0, 8)}.json`);
-      await writeFile(file, json, 'utf8');
+      await writeFile(await backupPath(id), json, 'utf8');
+    },
+
+    async remove(roadmapId) {
+      const file = roadmapPath(roadmapId);
+      await withLock(file, async () => {
+        try {
+          await rename(file, await backupPath(roadmapId, '-deleted'));
+        } catch (err) {
+          if (!isNotFound(err)) throw err;
+        }
+      });
+    },
+
+    async loadIndex() {
+      return withLock(indexFile, async () => {
+        const current = await readCurrent(indexFile);
+        if (current) return current;
+        // First start after the multi-calendar upgrade: the old single roadmap becomes Default.
+        const legacy = path.join(root, 'roadmap.json');
+        const target = roadmapPath(DEFAULT_CALENDAR.id);
+        await mkdir(path.dirname(target), { recursive: true });
+        try {
+          await rename(legacy, target);
+        } catch (err) {
+          if (!isNotFound(err)) throw err;
+        }
+        return write(indexFile, serializeCalendarIndex([DEFAULT_CALENDAR]), null);
+      });
+    },
+
+    async saveIndex(json, expectedRevision) {
+      return withLock(indexFile, () => write(indexFile, json, expectedRevision));
     },
   };
 }

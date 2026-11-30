@@ -4,12 +4,14 @@ import userEvent from '@testing-library/user-event';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { todayISO } from '../../domain/dates';
 import { addTask, createTag, EMPTY_DOC } from '../../domain/doc';
+import { DEFAULT_CALENDAR } from '../../domain/types';
 import { startAutosave } from '../../storage/autosave';
+import { testBackend } from '../../test/backend';
 import { useRoadmap } from '../../store/roadmapStore';
 import { useUi } from '../../store/uiStore';
 import { TaskDialog } from './TaskDialog';
 
-const tasks = () => useRoadmap.getState().history.present.tasks;
+const tasks = () => useRoadmap.getState().history.present.default.tasks;
 const save = () => screen.getByRole('button', { name: 'Save' });
 const existing = {
   title: 'Ship',
@@ -79,7 +81,7 @@ describe('TaskDialog', () => {
     await userEvent.type(screen.getByLabelText('Title'), 'Plan');
     await userEvent.type(screen.getByLabelText('End'), 'x{Enter}');
     expect(screen.getByLabelText('End')).toHaveAttribute('aria-invalid', 'true');
-    expect(useRoadmap.getState().history.present.tasks).toHaveLength(0);
+    expect(useRoadmap.getState().history.present.default.tasks).toHaveLength(0);
   });
 
   it('prefills an existing task and updates it as one undo step', async () => {
@@ -139,10 +141,7 @@ describe('TaskDialog', () => {
     useRoadmap.getState().reset(doc);
 
     const saveFn = vi.fn<(json: string) => Promise<void>>(async () => {});
-    const stop = startAutosave(
-      { load: async () => null, save: saveFn, backup: async () => {} },
-      () => {},
-    );
+    const stop = startAutosave(testBackend({ save: saveFn }), () => {});
     try {
       openWith(() => useUi.getState().openEdit('t1'));
       await userEvent.click(screen.getByRole('button', { name: 'Remove Part 4-2' }));
@@ -155,5 +154,24 @@ describe('TaskDialog', () => {
     } finally {
       stop();
     }
+  });
+
+  it('moves a task to another calendar, carrying tags by name, as one undo step', async () => {
+    const work = { id: 'work', name: 'Work', color: 'green' as const, hidden: true };
+    const home = createTag(createTag(EMPTY_DOC, 'Ops', 'o1'), 'Mine', 'm1');
+    useRoadmap.getState().load([DEFAULT_CALENDAR, work], {
+      default: addTask(home, { ...existing, tagIds: ['o1', 'm1'] }, 't1'),
+      work: createTag(EMPTY_DOC, 'Ops', 'o2'),
+    });
+    openWith(() => useUi.getState().openEdit('t1'));
+    await userEvent.selectOptions(screen.getByLabelText('Calendar'), 'work');
+    // the tag Work lacks is gone from the field before Save
+    expect(screen.queryByRole('button', { name: 'Remove Mine' })).not.toBeInTheDocument();
+    await userEvent.click(save());
+    const { history, calendars } = useRoadmap.getState();
+    expect(history.present.default.tasks).toEqual([]);
+    expect(history.present.work.tasks).toMatchObject([{ id: 't1', tagIds: ['o2'] }]);
+    expect(history.past).toHaveLength(1);
+    expect(calendars[1].hidden).toBe(false); // shown, so the task doesn't vanish
   });
 });
