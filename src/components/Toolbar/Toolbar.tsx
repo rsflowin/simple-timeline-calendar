@@ -8,6 +8,7 @@ import {
   type ColorBy,
   type GroupBy,
   type DragBehavior,
+  type RowStart,
   type ViewMode,
 } from '../../store/prefsStore';
 import { useRoadmap } from '../../store/roadmapStore';
@@ -82,6 +83,25 @@ const GROUP_BY_OPTIONS: readonly { value: GroupBy; label: string; description: s
   { value: 'tag', label: 'Tag', description: "Timeline rows grouped by each task's first tag." },
   { value: 'calendar', label: 'Calendar', description: 'Timeline rows grouped by calendar.' },
 ];
+
+const ROW_START_OPTIONS: readonly { value: RowStart; label: string; description: string }[] = [
+  {
+    value: 'top',
+    label: 'Top first',
+    description: 'The longest row at the top of the lane (left when vertical).',
+  },
+  {
+    value: 'bottom',
+    label: 'Bottom first',
+    description: 'The longest row at the bottom of the lane (right when vertical).',
+  },
+];
+
+/** Multi view: lanes on one side of the date axis. */
+const AXIS_SIDES = [
+  { key: 'multiRowsAbove', label: 'Lanes above the date axis' },
+  { key: 'multiRowsBelow', label: 'Lanes below the date axis' },
+] as const;
 
 const COLOR_BY_OPTIONS: readonly { value: ColorBy; label: string; description: string }[] = [
   { value: 'tag', label: 'Tag colour', description: "Bars use their first tag's colour." },
@@ -209,6 +229,11 @@ function DisplayButton() {
   const groupLabels = usePrefs((s) => s.groupLabels);
   const groupBy = usePrefs((s) => s.groupBy);
   const groupById = useId();
+  const sideId = useId();
+  const rowStart = {
+    multiRowsAbove: usePrefs((s) => s.multiRowsAbove),
+    multiRowsBelow: usePrefs((s) => s.multiRowsBelow),
+  };
   const setPrefs = usePrefs((s) => s.set);
   const [anchor, setAnchor] = useState<DOMRect | null>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -236,6 +261,36 @@ function DisplayButton() {
       {anchor && (
         <Popover anchor={anchor} label="Display" onClose={close}>
           <div className={cx(styles.panel, styles.submenu)}>
+            {view === 'multi' && (
+              <>
+                {AXIS_SIDES.map(({ key, label }) => (
+                  <div key={key}>
+                    <div id={`${sideId}${key}`} className={styles.sectionLabel}>
+                      {label}
+                    </div>
+                    <div
+                      role="radiogroup"
+                      aria-labelledby={`${sideId}${key}`}
+                      className={styles.radioGroup}
+                    >
+                      {ROW_START_OPTIONS.map((opt) => (
+                        <Option
+                          key={opt.value}
+                          type="radio"
+                          name={key}
+                          checked={rowStart[key] === opt.value}
+                          label={opt.label}
+                          description={opt.description}
+                          onChange={() => setPrefs({ [key]: opt.value })}
+                        />
+                      ))}
+                    </div>
+                  </div>
+                ))}
+                <p className={styles.note}>Vertical: above is left of the axis, below is right.</p>
+                <hr className={styles.sep} />
+              </>
+            )}
             <div id={groupById} className={styles.sectionLabel}>
               Group rows by
             </div>

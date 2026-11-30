@@ -309,4 +309,16 @@ describe('Toolbar view controls', () => {
     await user.click(within(direction).getByRole('button', { name: 'Vertical' }));
     expect(usePrefs.getState().multiVertical).toBe(true);
   });
+
+  it('Display sets each side of the Multi view axis to Top first or Bottom first', async () => {
+    const user = userEvent.setup();
+    usePrefs.setState({ view: 'multi', multiRowsAbove: 'top', multiRowsBelow: 'top' });
+    render(<Toolbar onToday={() => {}} onStep={() => {}} />);
+    await user.click(screen.getByRole('button', { name: /Display/ }));
+    const above = screen.getByRole('radiogroup', { name: 'Lanes above the date axis' });
+    await user.click(within(above).getByRole('radio', { name: /^Bottom first/ }));
+    expect(usePrefs.getState()).toMatchObject({ multiRowsAbove: 'bottom', multiRowsBelow: 'top' });
+    act(() => usePrefs.setState({ view: 'timeline' }));
+    expect(screen.queryByRole('radiogroup', { name: 'Lanes above the date axis' })).toBeNull();
+  });
 });

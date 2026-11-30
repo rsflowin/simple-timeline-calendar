@@ -199,6 +199,10 @@ side by side, e.g. to assemble a new calendar from several others.
 - **MC-5** Direction `Horizontal / Vertical`: Vertical runs the days down the
   middle with lanes to the left and right (Left/Right moves a lane). Switching
   keeps the centre day. Remembered.
+- **MC-6** Display → lanes above / below the date axis, each `Top first`
+  (default: the longest row at the lane's top) or `Bottom first` (the longest
+  row at its bottom, e.g. against the axis for lanes above it). Vertical: top
+  is left, bottom is right. Remembered.
 
 ## 4. Calendar view
 

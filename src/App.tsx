@@ -1,4 +1,5 @@
-import { createRef } from 'react';
+import { createRef, type CSSProperties } from 'react';
+import { PanelResizer } from './components/PanelResizer';
 import { Toolbar } from './components/Toolbar/Toolbar';
 import { QuickCreate } from './components/QuickCreate';
 import { ShortcutsDialog } from './components/ShortcutsDialog';
@@ -76,12 +77,16 @@ export default function App() {
   const view = usePrefs((s) => s.view);
   const agendaOpen = usePrefs((s) => s.agendaOpen);
   const peekId = useUi((s) => s.peekId);
+  const panelWidth = usePrefs((s) => s.panelWidth);
   useShortcuts(SHORTCUTS);
   return (
     <div className={styles.app}>
       <Toolbar onToday={goToToday} onStep={step} />
       <StatusBanner />
-      <div className={styles.row}>
+      <div
+        className={styles.row}
+        style={{ '--panel-width': `${panelWidth}px` } as CSSProperties}
+      >
         <main className={styles.body}>
           {view === 'calendar' ? (
             <CalendarView ref={calendar} />
@@ -91,6 +96,7 @@ export default function App() {
             <TimelineView ref={timeline} />
           )}
         </main>
+        {(peekId || agendaOpen) && <PanelResizer />}
         {peekId ? <TaskPeek id={peekId} onDeleted={focusView} /> : agendaOpen && <TodayPanel />}
       </div>
       <TaskDialog onDeleted={focusView} />

@@ -46,6 +46,8 @@ describe('MultiCalendarView', () => {
       zoom: 'day',
       multiOrder: [],
       multiVertical: false,
+      multiRowsAbove: 'top',
+      multiRowsBelow: 'top',
       tagFilter: [],
       clickCreate: true,
       dragBehavior: 'task',
@@ -76,6 +78,18 @@ describe('MultiCalendarView', () => {
       '28px',
     ]);
     expect(lane('Work')).toContainElement(bar('w'));
+  });
+
+  it('stacks rows from the bottom on the side of the axis set to Bottom first', () => {
+    usePrefs.setState({ multiRowsAbove: 'bottom', multiRowsBelow: 'top' });
+    render(<MultiCalendarView />);
+    // Default is above the axis: its longest row (a) moves to the bottom slot
+    expect([bar('a').style.top, bar('b').style.top]).toEqual(['60px', '28px']);
+    // move Default below the axis, where rows still start at the top
+    act(() => usePrefs.setState({ multiOrder: ['work', MULTI_AXIS, 'default', 'home'] }));
+    expect([bar('a').style.top, bar('b').style.top]).toEqual(['28px', '60px']);
+    act(() => usePrefs.setState({ multiRowsBelow: 'bottom' }));
+    expect([bar('a').style.top, bar('b').style.top]).toEqual(['60px', '28px']);
   });
 
   it('moves a whole lane past the axis with the keyboard', async () => {

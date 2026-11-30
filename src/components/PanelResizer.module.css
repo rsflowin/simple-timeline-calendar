@@ -1,0 +1,22 @@
+.handle {
+  flex-shrink: 0;
+  width: 6px;
+  margin-right: -6px; /* overlaps the panel's border instead of adding a gap */
+  position: relative;
+  z-index: 1;
+  cursor: col-resize;
+  touch-action: none;
+}
+
+.handle:hover,
+.handle:focus-visible {
+  background: var(--color-border);
+  outline: none;
+}
+
+/* Narrow screens: the panel overlays the view, so there is nothing to resize against. */
+@media (max-width: 700px) {
+  .handle {
+    display: none;
+  }
+}

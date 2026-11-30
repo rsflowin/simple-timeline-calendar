@@ -1,0 +1,376 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//timeline-calendar//portfolio waves//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:포트폴리오 파동 W01~W32 (2027~2036)
+X-WR-CALDESC:포트폴리오 비중 가이드 용어 정의 (전체 시장 
+ 위험자산 익스포저 기준):\n- 초공격 (Max Risk-On\, 100~120%): 
+ 강한 추세장 — 핵심 주도주 풀베팅 및 변동성 대비 우
+ 위 시 알파 극대화 구간\n- 공격 (Risk-On\, 80~100%): 표준 강
+ 세장 — 추세추종·모멘텀 중심 적극 운용\n- 중립·선별 
+ (Neutral / Barbell\, 40~65%): 박스권·중간 조정·양극화 — 현
+ 금 버퍼 확보 및 평균회귀/롱숏/선별 대형주 운용\n- 수
+ 비 (Risk-Off\, 15~30%): 중기 하락장·신용 경색 — 현금·단
+ 기채 중심 + 인플레이션/방어주/롱숏으로 원금 보호\n- 
+ 초수비 (Max Defense / Cash Lock\, 0~15%): 패닉 폭락·구조적 대
+ 붕괴 — 위험자산 전면 철수(현금·단기국채·금·테일헤
+ 지 극대화)
+BEGIN:VEVENT
+UID:wave-W01-20270101@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270316
+SUMMARY:W01 연초 랠리 후 정책·일식 단기 급락/휩소 (-8~-12%)
+DESCRIPTION:✅ A·B 공통.\n연초 랠리 후 정책·일식 단기 급
+ 락/휩소 (-8~-12%)\n\n목표 위험비중: 70% → 40~50%\n\n핵심 타
+ 이밍 액션:\n01.15~02.03 단기 현금확보(Scale-Out) → 2월 말~3
+ 월 초 관망
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W02-20270316@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270521
+SUMMARY:W02 봄 추세 복귀 vs 4월 중순 금리 쌍바닥 눌림
+DESCRIPTION:⚡ 분기 (B·A 절충).\n봄 추세 복귀 vs 4월 중순 금
+ 리 쌍바닥 눌림\n\n목표 위험비중: 50% → 90%\n\n핵심 타이
+ 밍 액션:\n★ 상승장 사전 매집: 03.16~22 1차 Scale-In(70%) + 04
+ .13~25 눌림 2차 Scale-In(90%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W03-20270521@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270816
+SUMMARY:W03 천왕성 회귀 AI·전력·방산 돌파 강세장
+DESCRIPTION:✅ A·B 공통.\n천왕성 회귀 AI·전력·방산 돌파 
+ 강세장\n\n목표 위험비중: 90~100% (공격)\n\n핵심 타이밍 액
+ 션:\n강세 추세 홀딩 (6월 공포 착시 조기 매도 금지!) → 
+ 08.02~12 소폭 Scale-Out(70%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W04-20270816@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20271101
+SUMMARY:W04 강세장 중간 고변동성 가을 흔들기 (-10~-14%)
+DESCRIPTION:⚡ 분기 (A안 75% 우세).\n강세장 중간 고변동성 
+ 가을 흔들기 (-10~-14%)\n\n목표 위험비중: 70% → 95%\n\n핵심 
+ 타이밍 액션:\n9~10월 흔들기 인내 후 10.25~11.02 패닉 저점 
+ 역추세 Scale-In(95~100%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W05-20271101@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280121
+SUMMARY:W05 산타 랠리 & 내담자 재물운 1차 피크 슈팅
+DESCRIPTION:✅ A·B 공통.\n산타 랠리 & 내담자 재물운 1차 피
+ 크 슈팅\n\n목표 위험비중: 95~100% (공격)\n\n핵심 타이밍 
+ 액션:\n연말~1월 초 공격 수익 극대화 → 28.01.10~18 고점 
+ 과열분 1차 Scale-Out(75%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W06-20280121@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280413
+SUMMARY:W06 1월 말 흔들림 후 3월 고점 쌍봉(분배 국면)
+DESCRIPTION:✅ A·B 공통.\n1월 말 흔들림 후 3월 고점 쌍봉(분
+ 배 국면)\n\n목표 위험비중: 75% → 20~25%\n\n핵심 타이밍 액
+ 션:\n★★ 1차 하락 대비 현금 확보: 28.03.16~04.10 공격적 Sc
+ ale-Out 완료(현금 75%+ 확보!)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W07-20280413@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280729
+SUMMARY:W07 제1차 신용 경색 급락장 (토성□명왕성 1차)
+DESCRIPTION:✅ A·B 공통.\n제1차 신용 경색 급락장 (토성□명
+ 왕성 1차)\n\n목표 위험비중: 15~25% (수비)\n\n핵심 타이밍 
+ 액션:\n06/23~25 급락 직격 회피 → 07.18~28 일식 진바닥에서
+  1차 사전 매집 개시(50%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W08-20280729@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20280729
+DTEND;VALUE=DATE:20281106
+SUMMARY:W08 🔥 AI 상방 디커플링 랠리 vs 베어마켓 랠리
+DESCRIPTION:⚡ 최대분기 (B 75%).\n🔥 AI 상방 디커플링 랠리 v
+ s 베어마켓 랠리\n\n목표 위험비중: 50% → 85% → 60%\n\n핵
+ 심 타이밍 액션:\n07.30~08.15 확인 후 Scale-In(85%) → 10.24~11.0
+ 2 고점 일부 Scale-Out(60%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W09-20281106@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20281106
+DTEND;VALUE=DATE:20290401
+SUMMARY:W09 11/15 지지 테스트 후 고점 양극화 연장 파동
+DESCRIPTION:⚡ 분기 (조건부 판별).\n11/15 지지 테스트 후 고
+ 점 양극화 연장 파동\n\n목표 위험비중: 조건A: 75% / B: 20%\
+ n\n핵심 타이밍 액션:\n11/15 50일선 사수 시 빅테크 홀딩\, 
+ 이탈 시 즉시 수비(20%) 전환
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W10-20290401@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290521
+SUMMARY:W10 사이클 대천장(Macro Top) 형성 & 최후 분배
+DESCRIPTION:⚡ 분기 (B 천장 합류).\n사이클 대천장(Macro Top) 
+ 형성 & 최후 분배\n\n목표 위험비중: 75% → 10~15%\n\n핵심 
+ 타이밍 액션:\n★★★ 대약세장 대비 현금 확보 데드라
+ 인: 29.04.02~05.15 전량 Scale-Out (현금 85%+!)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W11-20290521@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290521
+DTEND;VALUE=DATE:20290901
+SUMMARY:W11 나스닥 2차 토성 회귀 개막 & 1차 디레이팅 하락
+DESCRIPTION:✅ A·B 공통.\n나스닥 2차 토성 회귀 개막 & 1차 
+ 디레이팅 하락\n\n목표 위험비중: 15~25% (수비)\n\n핵심 타
+ 이밍 액션:\n5~7월 멀티플 붕괴 회피\, 8월 약한 기술적 반
+ 등 추격매수 금지
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W12-20290901@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20300121
+SUMMARY:W12 약세장 클라이맥스 — 29년 12월 6중 패닉 폭락!
+DESCRIPTION:✅ A·B 공통.\n약세장 클라이맥스 — 29년 12월 6
+ 중 패닉 폭락!\n\n목표 위험비중: 0~15% (초수비)\n\n핵심 타
+ 이밍 액션:\n10년 최대 급락 방어 구간! 29.12.20~30.01.05 패
+ 닉 절정에서 숏/헤지 이익실현(현금화)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W13-20300121@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300121
+DTEND;VALUE=DATE:20300516
+SUMMARY:W13 진바닥 쌍바닥 다지기 (02/22 1차 · 04/25 2차)
+DESCRIPTION:⚡ 분기 (A안 85% 우세).\n진바닥 쌍바닥 다지기 (0
+ 2/22 1차 · 04/25 2차)\n\n목표 위험비중: 15% → 55% → 80%\n\n
+ 핵심 타이밍 액션:\n★★★ 슈퍼사이클 사전 매집: 30.02.2
+ 5~03.20 1차 매집(55%) + 04.24~05.12 2차 매집(80%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W14-20300516@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300516
+DTEND;VALUE=DATE:20300621
+SUMMARY:W14 토성 쌍둥이 입성 & 대세 상승장 초기 점화
+DESCRIPTION:✅ A·B 공통.\n토성 쌍둥이 입성 & 대세 상승장 
+ 초기 점화\n\n목표 위험비중: 85~95% (공격)\n\n핵심 타이밍 
+ 액션:\n2년 하락 추세선 돌파 확인 추세 진입
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W15-20300621@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20300621
+DTEND;VALUE=DATE:20301001
+SUMMARY:W15 여름 지정학/사이버 V자 급락 (-10~-15% 눌림목)
+DESCRIPTION:✅ A·B 공통.\n여름 지정학/사이버 V자 급락 (-10~-
+ 15% 눌림목)\n\n목표 위험비중: 80% → 105%\n\n핵심 타이밍 
+ 액션:\n★ 강세장 최고의 눌림목! 07.25~08.20 공포 스파이
+ 크 시 적극 Scale-In(100%+)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W16-20301001@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20301001
+DTEND;VALUE=DATE:20310321
+SUMMARY:W16 나스닥 목성 회귀 & 에어 트라인 대분출 폭등
+DESCRIPTION:✅ A·B 공통.\n나스닥 목성 회귀 & 에어 트라인 
+ 대분출 폭등\n\n목표 위험비중: 100~120% (초공격)\n\n핵심 
+ 타이밍 액션:\n공격 풀베팅 유지 → 31.03.10~20 봄 횡보 대
+ 비 초과 레버리지만 소폭 Scale-Out(75~80%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W17-20310321@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310321
+DTEND;VALUE=DATE:20310616
+SUMMARY:W17 봄 화성·수성 역행 10주 기간조정 박스권
+DESCRIPTION:✅ A·B 공통.\n봄 화성·수성 역행 10주 기간조정 
+ 박스권\n\n목표 위험비중: 75~85%\n\n핵심 타이밍 액션:\n-7~-
+ 10% 얕은 숨고르기 소화 → 06.11~18 화성 순행·그랜드트라
+ 인 완성 시 재확대(105%+)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W18-20310616@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20310616
+DTEND;VALUE=DATE:20311001
+SUMMARY:W18 삼중 그랜드 에어 트라인 골디락스 대세 상승
+DESCRIPTION:✅ A·B 공통.\n삼중 그랜드 에어 트라인 골디락
+ 스 대세 상승\n\n목표 위험비중: 100~120% (초공격)\n\n핵심 
+ 타이밍 액션:\n10년 중 최고 샤프지수 추세 주행 → 09.24~3
+ 0 단기 흔들기 대비 소폭 완충(80%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W19-20311001@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20311001
+DTEND;VALUE=DATE:20311126
+SUMMARY:W19 가을 중기 밸류에이션 흔들기 (-10~-12%)
+DESCRIPTION:✅ A·B 공통.\n가을 중기 밸류에이션 흔들기 (-10~
+ -12%)\n\n목표 위험비중: 75% → 100%\n\n핵심 타이밍 액션:\n10
+ /30~11/14 식 통로 눌림목 통과 직후 11.16~25 마지막 상승파 
+ Scale-In(100%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W20-20311126@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20311126
+DTEND;VALUE=DATE:20320421
+SUMMARY:W20 슈퍼사이클 클라이맥스 유포리아 & 분할 출구
+DESCRIPTION:✅ A·B 공통.\n슈퍼사이클 클라이맥스 유포리아 
+ & 분할 출구\n\n목표 위험비중: 100% → 40%\n\n핵심 타이밍 
+ 액션:\n★★ 여름 크래시 대비 현금 확보 1단계: 32.02.15~28
+  1차 Scale-Out(70%) → 04.04~20 2차 Scale-Out(40%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W21-20320421@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320421
+DTEND;VALUE=DATE:20320601
+SUMMARY:W21 05/09 황소 일식 고점 균열 & 최후 현금화 창
+DESCRIPTION:⚡ 분기 (B 고점 정교).\n05/09 황소 일식 고점 균
+ 열 & 최후 현금화 창\n\n목표 위험비중: 40% → 15~25%\n\n핵
+ 심 타이밍 액션:\n05.18~26 황제 길일에 잔여 위험비중 최
+ 종 Scale-Out 완료(현금 75~85% 확보!)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W22-20320601@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320601
+DTEND;VALUE=DATE:20320901
+SUMMARY:W22 45년 주기 토성☌천왕성 플래시 유동성 폭락!
+DESCRIPTION:✅ A·B 공통.\n45년 주기 토성☌천왕성 플래시 유
+ 동성 폭락!\n\n목표 위험비중: 10~25% (초수비)\n\n핵심 타이
+ 밍 액션:\n06.04~08.15 -20~-35% 디레버리징 급락 완벽 회피 (
+ 옵션 매도·섣부른 물타기 엄금!)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W23-20320901@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20320901
+DTEND;VALUE=DATE:20321229
+SUMMARY:W23 🔥 4분기 조기 회복(1987형) vs 침체 연장(2008형)
+DESCRIPTION:⚡ 제2최대분기 (조건부).\n🔥 4분기 조기 회복(1
+ 987형) vs 침체 연장(2008형)\n\n목표 위험비중: 25% → 85%\n\n
+ 핵심 타이밍 액션:\n신용 정상화 시 10.18~28 1차 매집(60%)\,
+  신용 경색 시 12.15~28 바닥 매집(85%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W24-20321229@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20321229
+DTEND;VALUE=DATE:20330316
+SUMMARY:W24 목성☌명왕성·태양 초대형 유동성 V자 피날레 
+ 슈팅
+DESCRIPTION:✅ A·B 공통.\n목성☌명왕성·태양 초대형 유동
+ 성 V자 피날레 슈팅\n\n목표 위험비중: 90~100% → 50%\n\n핵
+ 심 타이밍 액션:\n1~2월 메가캡 폭등 수확 → 33.02.15~03.10 
+ 유포리아 피크 자동 1차 Scale-Out(50%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W25-20330316@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330316
+DTEND;VALUE=DATE:20330526
+SUMMARY:W25 고점 상단 분배(Distribution) & 추세 이탈
+DESCRIPTION:✅ A·B 공통.\n고점 상단 분배(Distribution) & 추세 
+ 이탈\n\n목표 위험비중: 50% → 20~25%\n\n핵심 타이밍 액션:\
+ n★ 스태그플레이션 약세장 대비 현금 확보: 33.04.05~05.20 
+ 잔여 베타 Scale-Out 완료
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W26-20330526@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20330526
+DTEND;VALUE=DATE:20340216
+SUMMARY:W26 연준 마비·스태그플레이션 & 명왕성□NDX토성 
+ 하락장
+DESCRIPTION:⚡ 분기 (B 강도 우세).\n연준 마비·스태그플레
+ 이션 & 명왕성□NDX토성 하락장\n\n목표 위험비중: 15~25% (
+ 수비)\n\n핵심 타이밍 액션:\n9개월간 성장주 멀티플 압축
+ (-18~-25%) 방어 — 현금·금·에너지/실물·마켓뉴트럴 집
+ 중
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W27-20340216@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340216
+DTEND;VALUE=DATE:20340601
+SUMMARY:W27 봄 베어마켓 기술적 반등 후 05/16 상단 저항
+DESCRIPTION:✅ A·B 공통.\n봄 베어마켓 기술적 반등 후 05/16 
+ 상단 저항\n\n목표 위험비중: 25~35%\n\n핵심 타이밍 액션:\n
+ 박스권 제한 대응 (05/16 토성☍NDX MC 3차 저항선 돌파 실
+ 패 시 현금 유지)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W28-20340601@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340601
+DTEND;VALUE=DATE:20340929
+SUMMARY:W28 06/25 최종 발작 & 내담자 토성회귀 진바닥 완성
+DESCRIPTION:✅ A·B 공통.\n06/25 최종 발작 & 내담자 토성회귀 
+ 진바닥 완성\n\n목표 위험비중: 25% → 65%\n\n핵심 타이밍 
+ 액션:\n★ 상승장 사전 매집: 06/25 투매 금지 → 34.08.20~09.
+ 25 1차 분할 매집(Scale-In → 65%)
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W29-20340929@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20340929
+DTEND;VALUE=DATE:20350509
+SUMMARY:W29 10월 눌림 후 목성☌해왕성 최후의 버블 멜트업!
+DESCRIPTION:✅ A·B 공통.\n10월 눌림 후 목성☌해왕성 최후의
+  버블 멜트업!\n\n목표 위험비중: 65% → 95~100%\n\n핵심 타
+ 이밍 액션:\n34.11.15 2차 Scale-In(95%) → 2035 봄 바이오·핵융
+ 합·AI 마지막 광풍 수확!
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W30-20350509@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350509
+DTEND;VALUE=DATE:20350717
+SUMMARY:W30 ⚠️ 세기적 대폭락 직전 최후의 출구(Final Exit)
+DESCRIPTION:⚡ 분기 (조기청산 우세).\n⚠️ 세기적 대폭락 
+ 직전 최후의 출구(Final Exit)\n\n목표 위험비중: 95% → 0~10%\
+ n\n핵심 타이밍 액션:\n★★★ 10년 최대 생존 현금화: 35.0
+ 5.01~05.12 1차 대량 Scale-Out(30%) → 06.23~07.12 전량 현금화(0%)
+ !
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W31-20350717@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20350717
+DTEND;VALUE=DATE:20360808
+SUMMARY:W31 ☠️ 토성☍명왕성 나스닥 왕조 교체 대붕괴 (-3
+ 5~-45%)
+DESCRIPTION:✅ A·B 공통.\n☠️ 토성☍명왕성 나스닥 왕조 
+ 교체 대붕괴 (-35~-45%)\n\n목표 위험비중: 0~10% → 55%\n\n핵
+ 심 타이밍 액션:\n12개월 철벽 현금/국채/금 방어 후 36.07.
+ 20~08.07 역사적 항복 투매 극점에 1차 대매집(55%)!
+END:VEVENT
+BEGIN:VEVENT
+UID:wave-W32-20360808@timeline-calendar
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20360808
+DTEND;VALUE=DATE:20370101
+SUMMARY:W32 목성△명왕성 대반전 & 차세대 20년 대세장 개막
+ !
+DESCRIPTION:✅ A·B 공통.\n목성△명왕성 대반전 & 차세대 20
+ 년 대세장 개막!\n\n목표 위험비중: 55% → 80% → 100%+\n\n핵
+ 심 타이밍 액션:\n08.08~20 V자 반전 확인 → 36.09.22~10.22 9월
+  눌림 통과 후 풀베팅 Scale-In(100%) 완성!
+END:VEVENT
+END:VCALENDAR

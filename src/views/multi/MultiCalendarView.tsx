@@ -68,6 +68,8 @@ function Lanes({ ref, vertical }: { ref?: Ref<TimelineHandle>; vertical: boolean
   const taskColor = useTaskColor();
   const zoom = usePrefs((s) => s.zoom);
   const savedOrder = usePrefs((s) => s.multiOrder);
+  const rowsAbove = usePrefs((s) => s.multiRowsAbove);
+  const rowsBelow = usePrefs((s) => s.multiRowsBelow);
   const tagFilter = usePrefs((s) => s.tagFilter);
   const clickCreate = usePrefs((s) => s.clickCreate);
   const dragBehavior = usePrefs((s) => s.dragBehavior);
@@ -301,6 +303,10 @@ function Lanes({ ref, vertical }: { ref?: Ref<TimelineHandle>; vertical: boolean
     const rows = rowsByLane.get(id) ?? [];
     const slots = Math.max(rows.length, 1);
     const size = strip + slots * thick;
+    const above = shownOrder.indexOf(id) < shownOrder.indexOf(MULTI_AXIS);
+    // 'bottom': the first (longest) row sits at the lane's far end, e.g. against the axis
+    const flip = (above ? rowsAbove : rowsBelow) === 'bottom';
+    const slotOf = (r: number) => (flip ? slots - 1 - r : r);
     return (
       <div
         key={id}
@@ -341,7 +347,7 @@ function Lanes({ ref, vertical }: { ref?: Ref<TimelineHandle>; vertical: boolean
             const b = box(
               m(start),
               (end - start + 1) * px,
-              strip + r * thick + INSET,
+              strip + slotOf(r) * thick + INSET,
               thick - 2 * INSET,
             );
             return (
